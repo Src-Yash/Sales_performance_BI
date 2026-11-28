@@ -4,12 +4,14 @@
 > project demonstrating the full Data Analyst workflow using Python, Oracle SQL,
 > and Power BI.
 
+[![Streamlit App](https://img.shields.io/badge/Streamlit_App-Live_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/)
 [![Live Demo](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-blue?style=for-the-badge&logo=github)](https://src-yash.github.io/Sales_performance_BI/)
 [![Power BI](https://img.shields.io/badge/Power_BI-Desktop_%26_Service-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://src-yash.github.io/Sales_performance_BI/)
 [![Python](https://img.shields.io/badge/Python-3.14+-3776AB?style=for-the-badge&logo=python&logoColor=white)](python/)
 [![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-19c_%2F_21c-F80000?style=for-the-badge&logo=oracle&logoColor=white)](sql/)
 
-🔗 **Live Interactive Web Dashboard:** [https://src-yash.github.io/Sales_performance_BI/](https://src-yash.github.io/Sales_performance_BI/)
+🚀 **Streamlit Web App:** Run locally via `streamlit run app.py` or deploy directly to [Streamlit Community Cloud](https://share.streamlit.io/)  
+🔗 **Live GitHub Pages Dashboard:** [https://src-yash.github.io/Sales_performance_BI/](https://src-yash.github.io/Sales_performance_BI/)
 
 ---
 
