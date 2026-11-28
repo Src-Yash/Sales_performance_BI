@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.out
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Power BI (keep .pbix but not temp files)
+*.pbix.lock
+
+# Data - keep raw and processed, but not temp
+data/temp/
+
+# Reports temp
+*.tmp

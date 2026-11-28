@@ -1,0 +1,1531 @@
+OrderID,OrderDate,CustomerID,CustomerName,ProductID,ProductName,Category,Region,Quantity,UnitPrice,Discount,PaymentMethod
+ORD01150,04-14-2024,CUST0240,Suresh Mehta,G0057,Cashews 250g,Groceries,North,5,106.66,0,Debit Card
+ORD01254,16-Nov-2023,CUST0035,Sneha Pandey,E0001,Smartphone,Electronics,EAST,4,23104.98,0.05,Credit Card
+ORD00810,2023-11-28,CUST0212,Pooja Das,G0058,Honey 500g,Groceries,North,5,803.0,0.2,Credit Card
+ORD00055,10/10/2024,CUST0073,Rekha Banerjee,S&F0048,Cycling Helmet,Sports & Fitness,West,1,7954.23,0,Cash on Delivery
+ORD00478,24/04/2024,CUST0179,Rohit Iyer,H&K0021,Mixer Grinder,Home & Kitchen,South,5,11702.7,,Credit Card
+ORD00926,10-Oct-2024,CUST0165,Rahul Pandey,E0002,Laptop,Electronics,East,6,38557.78,0,UPI
+ORD00741,2023-04-26,CUST0235,  Pooja Joshi  ,B0032,Python Crash Course,Books,West,3,806.79,0,UPI
+ORD01011,2024-09-14,CUST0202,Vijay Tiwari,S&F0044,Skipping Rope,Sports & Fitness,East,4,8624.15,0,Debit Card
+ORD01326,2024-08-05,CUST0128,Karan Banerjee,C0011,Men's T-Shirt,Clothing,North,8,3494.96,0,UPI
+ORD01195,2023-11-30,CUST0122,Ananya Patel,C0014,Formal Shirt,Clothing,Central,10,4755.8,0.15,Net Banking
+ORD00863,12-23-2024,CUST0141,Anjali Chopra,C0013,Jeans,Clothings,Central,10,4093.48,0,Cash on Delivery
+ORD00775,2024-09-17,CUST0055,Gaurav Singh,G0051,Basmati Rice 5kg,Groceries,East,10,237.93,0,Cash on Delivery
+ORD00785,07-22-2023,CUST0208,Swati Nair,S&F0050,Water Bottle,Sports & Fitness,Central,5,8078.28,0,Credit Card
+ORD01481,04-10-2024,CUST0177,Pooja Iyer,S&F0041,Yoga Mat,Sports & Fitness,East,8,,0,Net Banking
+ORD00395,18/10/2024,CUST0114,Vivaan Tiwari,S&F0046,Football,Sports & Fitness,North,7,2487.55,,UPI
+ORD00751,13-Jan-2024,CUST0217,Rohit Verma,G0052,Toor Dal 1kg, Groceries,South,10,159.04,0,Net Banking
+ORD00347,04/05/2024,CUST0198,Rahul Banerjee,S&F0045,Cricket Bat,Sports & Fitness,west,7,897.56,0,Credit Card
+ORD01451,19/01/2024,CUST0080,Aditya Banerjee,B0039,Database Design,Books,South,10,873.84,,Net Banking
+ORD01268,17/04/2023,CUST0280,Mohit Sharma,G0052,Toor Dal 1kg,Groceries,North,1,159.04,0.15,Credit Card
+ORD01234,07-23-2023,CUST0186,Neha Agarwal,B0035,Machine Learning A-Z,Books,South,3,401.86,0.2,Debit Card
+ORD00440,2024-06-22,CUST0066,Ritika Kumar,E0004,Smartwatch,Electronics,South,7,77257.06,0.25,Cash on Delivery
+ORD01178,12-15-2024,CUST0137,Aditya Chopra,H&K0021,Mixer Grinder,Home & Kitchen,East,9,11702.7,0,Credit Card
+ORD00816,11-27-2024,CUST0129,Nikhil Das,G0054,Whole Wheat Flour 5kg, Groceries,East,7,191.54,0.15,Debit Card
+ORD00175,25/09/2023,CUST0075,Aditya Reddy,E0002,Laptop,Electronics,North,9,38557.78,0.2,UPI
+ORD00872,2023-07-30,CUST0198,Rahul Banerjee,C0019,Winter Coat,Clothing,West,4,3061.41,0.1,Cash on Delivery
+ORD00472,23-Feb-2023,CUST0102,Arjun Chopra,H&K0024,Water Purifier,Home & Kitchen,Central,4,4671.09,0,Debit Card
+ORD00031,28/04/2023,CUST0174,Nikhil Reddy,G0052,Toor Dal 1kg,Groceries,Central,8,159.04,0,Debit Card
+ORD01074,21-Oct-2024,CUST0099,Sneha Iyer,B0040,AI Fundamentals, Books,North,7,643.41,0,Cash on Delivery
+ORD00996,13-Jul-2024,CUST0051,Ritika Reddy,E0005,Earphones,Electronics,North,10,20572.03,0.15,UPI
+ORD00728,02-15-2024,CUST0087,Rohit Chopra,E0004,Smartwatch, Electronics,West,10,77257.06,0.2,Cash on Delivery
+ORD01039,2024-05-10,CUST0289,Pooja Singh,G0051,Basmati Rice 5kg,Groceries,CENTRAL,1,237.93,0,UPI
+ORD00172,14/07/2023,CUST0008,Aarav Das,C0014,Formal Shirt,Clothing,South,2,4755.8,0.25,Debit Card
+ORD00589,06-21-2023,CUST0060,Karan Reddy,E0004,Smartwatch,Electronics,West,8,77257.06,0.2,Net Banking
+ORD00059,09-05-2024,CUST0113,Ravi Pandey,H&K0026,Dinner Set,Home & Kitchen,Central,1,6603.8,0,Debit Card
+ORD00174,04-11-2023,CUST0255,Mohit Singh,H&K0030,Wall Clock,Home & Kitchen,central,,1758.73,0.15,Debit Card
+ORD01031,24-May-2023,CUST0241,Ritika Verma,S&F0048,Cycling Helmet,Sports & Fitness,North,9,7954.23,0.1,Net Banking
+ORD00215,16-Oct-2024,CUST0251,Nikhil Iyer,B0034,SQL Pocket Guide,Books,West,6,235.25,0.2,Cash on Delivery
+ORD00772,30-May-2024,CUST0082,Vijay Kumar,C0012,Women's Kurti,CLOTHING,central,1,928.29,0,UPI
+ORD00547,09-Jun-2023,CUST0070,Sneha Das,B0031,Data Science Handbook,Books,South ,,950.87,0.15,Net Banking
+ORD00542,09/10/2024,CUST0255,Mohit Singh,B0034,SQL Pocket Guide,Books,Central,8,235.25,0.25,Debit Card
+ORD00374,21-Aug-2024,CUST0067,Nikhil Agarwal,C0011,Men's T-Shirt,Clothing,Central,5,3494.96,0,UPI
+ORD01042,2023-06-15,CUST0020,Swati Tiwari,C0019,Winter Coat,Clothing,East,3,3061.41,0.25,Credit Card
+ORD01056,02-25-2023,CUST0243,Karan Kumar,C0014,Formal Shirt,Clothing,South,4,4755.8,0,Net Banking
+ORD00330,21-Sep-2024,CUST0046,Karan Patel,E0009,Webcam,Electronics,West,7,39593.85,0.2,Net Banking
+ORD00995,06/10/2024,CUST0055,Gaurav Singh,E0009,Webcam,Electronics,East,10,39593.85,0,Credit Card
+ORD00752,2023-08-18,CUST0238,Swati Patel,S&F0044,Skipping Rope,Sports & Fitness,,3,8624.15,0.25,Cash on Delivery
+ORD01275,23-Jun-2023,CUST0011,Kavya Sharma,S&F0050,Water Bottle,sports & fitness,South,1,8078.28,0.05,UPI
+ORD00908,27-May-2024,CUST0003,Ravi Kumar,E0001,Smartphone,Electronics,North,6,23104.98,0.25,Net Banking
+ORD00957,08-09-2023,CUST0154,Mohit Mehta,G0055,Green Tea 100g,Groceries,East,3,302.35,0.05,Cash on Delivery
+ORD00324,26/07/2024,CUST0133,Kavya Pillai,S&F0047,Badminton Racket,Sports & Fitness,Central,3,2792.64,0.15,Credit Card
+ORD00362,2024-06-04,CUST0300,Ananya Sharma,B0031,Data Science Handbook,Books,Central,3,950.87,0,Debit Card
+ORD00862,12-08-2023,CUST0280,Mohit Sharma,C0013,Jeans,Clothing,North,4,4093.48,0.15,UPI
+ORD00135,06-27-2023,CUST0193,  Divya Chopra  ,H&K0021,Mixer Grinder,Home & Kitchen,Central,8,11702.7,0.15,Cash on Delivery
+ORD00962,12-04-2023,CUST0209,Amit Mehta,E0005,Earphones,ELECTRONICS,East,2,20572.03,0.15,UPI
+ORD00058,20-Dec-2023,CUST0263,Deepa Nair,E0008,USB Hub,Electronics,Central,7,5694.8,0,UPI
+ORD00707,11-Jul-2023,CUST0265,  Divya Chopra  ,G0056,Almonds 500g,Groceries,Central,10,185.12,0.25,Debit Card
+ORD00242,08/12/2024,CUST0146,Priya Verma,S&F0050,Water Bottle,Sports & Fitness,East,1,8078.28,0.1,Debit Card
+ORD00432,11-Aug-2024,CUST0276,Sneha Patel,G0053,Mustard Oil 1L,Groceries,South,5,263.57,0.25,Net Banking
+ORD00998,2024-01-10,CUST0287,Kavya Pillai,H&K0023,Non-Stick Pan,Home & Kitchen,East,8,13655.01,0,Net Banking
+ORD00152,06-Jun-2023,CUST0069,Ajay Tiwari,B0031,Data Science Handbook,Books,West,8,950.87,0.15,Net Banking
+ORD00354,25-May-2024,CUST0230,Gaurav Iyer,E0006,Bluetooth Speaker,Electronics,CENTRAL,8,69006.98,0.15,Credit Card
+ORD00743,03-20-2023,CUST0214,Meera Kumar,G0059,Olive Oil 500ml, Groceries,South,4,615.29,0.25,Credit Card
+ORD00484,2023-08-02,CUST0007,Ravi Banerjee,G0060,Oats 1kg,Groceries,Central,8,833.03,0,Net Banking
+ORD00451,21-Jun-2023,CUST0075,Aditya Reddy,G0056,Almonds 500g,Groceries,north,6,185.12,0.2,Cash on Delivery
+ORD00780,24-Feb-2024,CUST0212,,G0059,Olive Oil 500ml,groceries,North,8,615.29,0.15,Credit Card
+ORD00493,2024-07-20,CUST0142,Aarav Singh,G0059,Olive Oil 500ml,Groceries,North,9,615.29,0,Credit Card
+ORD01055,07-Aug-2023,CUST0075,Aditya Reddy,S&F0041,Yoga Mat,SPORTS & FITNESS,North,6,519.87,0,Cash on Delivery
+ORD00061,2024-07-26,CUST0118,Kavya Iyer,B0033,Business Analytics,Books,South,6,427.88,0,Net Banking
+ORD00302,13-Jun-2024,CUST0258,Aditya Banerjee,B0037,Power BI Guide,Books,East,10,314.36,0,Credit Card
+ORD00268,28/06/2023,CUST0134,,G0053,Mustard Oil 1L,groceries,South,1,263.57,0.2,Net Banking
+ORD00323,18/11/2024,CUST0244,Priya Agarwal,G0059,Olive Oil 500ml,Groceries,North,6,615.29,0.1,Debit Card
+ORD00305,10-Oct-2023,CUST0167,Rohit Rao,G0055,Green Tea 100g,groceries, East,9,302.35,0.25,Credit Card
+ORD01493,2024-12-21,CUST0244,Priya Agarwal,H&K0022,Pressure Cooker,Home & Kitchen,North,3,5891.56,0.1,UPI
+ORD00008,28/03/2024,CUST0256,Mohit Verma,S&F0041,Yoga Mat,Sports & Fitness,East,1,519.87,,UPI
+ORD01374,12-05-2023,CUST0078,Aditya Verma,S&F0042,Resistance Bands,Sports & Fitness,South,2,3023.43,0,Cash on Delivery
+ORD00799,2023-05-06,CUST0251,Nikhil Iyer,E0001,Smartphone,Electronics,West,9,23104.98,0.15,Credit Card
+ORD01155,26/11/2024,CUST0256,Mohit Verma,G0060,Oats 1kg,groceries,East,8,833.03,0.15,Debit Card
+ORD01265,03-28-2024,CUST0006,Aarav Patel,C0013,Jeans,Clothing,South,6,,0.05,Credit Card
+ORD00382,02-Dec-2024,CUST0110,Ajay Gupta,G0056,Almonds 500g,Groceries,North,-7,185.12,0,Debit Card
+ORD00860,2024-05-24,CUST0210,Divya Patel,H&K0024,Water Purifier,Home & Kitchen,East,6,4671.09,0.1,Net Banking
+ORD00893,10-Mar-2023,CUST0189,Aditya Mehta,E0003,Tablet,Electronics, East,4,27586.12,0.2,UPI
+ORD00739,13/07/2023,CUST0226,Amit Sharma,E0004,Smartwatch, Electronics,West,3,77257.06,0,Debit Card
+ORD00690,2023-04-12,CUST0069,Ajay Tiwari,E0002,Laptop,Electronics,West,1,38557.78,0,Net Banking
+ORD00459,22-Dec-2023,CUST0159,Ravi Sharma,G0059,Olive Oil 500ml,Groceries,South,8,615.29,0.05,Credit Card
+ORD01398,05/02/2023,CUST0297,Priya Nair,S&F0048,Cycling Helmet,Sports,North,7,7954.23,0,Debit Card
+ORD00586,02/04/2024,CUST0078,Aditya Verma,S&F0043,Dumbbell Set,Sports & Fitness,South,6,2970.64,0,UPI
+ORD00407,15/10/2023,CUST0264,Mohit Das,S&F0042,Resistance Bands,Sports & Fitness,West,4,3023.43,0,Debit Card
+ORD01435,01-Feb-2024,CUST0295,Ravi Rao,G0057,Cashews 250g,Groceries,South,5,106.66,0.15,UPI
+ORD00889,16/07/2023,CUST0008,Aarav Das,H&K0022,Pressure Cooker,Home & Kitchen,South ,2,5891.56,0.05,Credit Card
+ORD00674,27/12/2024,CUST0176,Neha Pillai,C0012,Women's Kurti,CLOTHING,West,5,928.29,0,Credit Card
+ORD00830,2023-01-06,CUST0230,Gaurav Iyer,H&K0021,Mixer Grinder,Home & Kitchen,Central,7,11702.7,0.05,UPI
+ORD00952,01-May-2023,CUST0107,Vivaan Pandey,S&F0043,Dumbbell Set,Sports & Fitness,west,3,2970.64,0,Credit Card
+ORD00776,30-Jul-2023,CUST0061,Aarav Singh,G0056,Almonds 500g,Groceries,East,6,185.12,0,UPI
+ORD00518,03-11-2023,CUST0081,Kavya Agarwal,H&K0021,Mixer Grinder,Home & Kitchen,south,9,11702.7,0,Debit Card
+ORD00114,07/11/2023,CUST0065,Swati Patel,S&F0041,Yoga Mat,Sports & Fitness,Central,10,519.87,0,Cash on Delivery
+ORD01286,28-Aug-2023,CUST0021,Sunita Joshi,G0060,Oats 1kg,Groceries,North,9,833.03,0,Net Banking
+ORD00969,2023-04-03,CUST0161,Ajay Patel,G0055,Green Tea 100g,Groceries, East,2,302.35,0,Debit Card
+ORD01041,22/02/2024,CUST0050,Nikhil Das,H&K0022,Pressure Cooker,HOME & KITCHEN,East,9,5891.56,0,Cash on Delivery
+ORD00985,2024-05-06,CUST0005,Sunita Chopra,H&K0028,Curtain Pair,Home & Kitchen,North,5,1185.39,0.1,Net Banking
+ORD00418,04/09/2024,CUST0043,Neha Agarwal,C0019,Winter Coat,clothing,North,9,3061.41,0.2,UPI
+ORD00806,2023-03-28,CUST0297,Priya Nair,H&K0029,Storage Box,Home & Kitchen,North,9,14413.6,0.15,Net Banking
+ORD00532,10/12/2023,CUST0088,Ajay Verma,G0059,Olive Oil 500ml,Groceries,North,10,615.29,0,Debit Card
+ORD01359,05-29-2023,CUST0156,Ajay Verma,H&K0024,Water Purifier,Home & Kitchen,West,5,4671.09,0.15,UPI
+ORD00093,17/01/2023,CUST0130,Gaurav Singh,S&F0048,Cycling Helmet,Sports & Fitness,South,6,7954.23,0,UPI
+ORD01125,2023-07-31,CUST0221,Amit Sharma,H&K0024,Water Purifier,Home & Kitchen,East,2,4671.09,0.05,Net Banking
+ORD01277,07-12-2023,CUST0212,Pooja Das,C0015,Jacket,Clothing,North,5,608.87,0.05,Debit Card
+ORD00570,17-Aug-2024,CUST0072,Nikhil Rao,G0057,Cashews 250g,Groceries,West,1,106.66,0,Debit Card
+ORD00139,10-22-2023,CUST0149,Suresh Das,E0003,Tablet,Electronics,West,2,27586.12,0.15,Net Banking
+ORD00649,01/09/2023,CUST0079,Aditya Verma,C0011,Men's T-Shirt,Clothing,East,2,3494.96,0,UPI
+ORD00802,2023-08-27,CUST0210,Divya Patel,H&K0025,Air Fryer,Home & Kitchen,East,7,8951.32,0.15,Cash on Delivery
+ORD00513,12-27-2023,CUST0178,Vijay Kumar,S&F0044,Skipping Rope,Sports & Fitness,South,6,8624.15,0.1,Debit Card
+ORD01204,04/03/2024,CUST0118,Kavya Iyer,H&K0029,Storage Box,Home & Kitchen,South,4,14413.6,0,Cash on Delivery
+ORD00627,03/01/2024,CUST0100,Rahul Iyer,S&F0041,Yoga Mat,Sports,North,5,519.87,0.05,UPI
+ORD00725,31-Aug-2024,CUST0067,Nikhil Agarwal,G0055,Green Tea 100g,Groceries,central,7,302.35,0.15,Net Banking
+ORD00216,06-26-2023,CUST0235,Pooja Joshi,B0040,AI Fundamentals,BOOKS,WEST,5,643.41,0,Debit Card
+ORD00932,2024-12-09,CUST0252,Anjali Joshi,E0006,Bluetooth Speaker,Electronics,North,6,69006.98,0.05,Cash on Delivery
+ORD00100,07-Nov-2024,CUST0041,Rekha Pandey,H&K0021,Mixer Grinder,Home & Kitchen,West,5,11702.7,0.1,Net Banking
+ORD00394,02-Aug-2024,CUST0300,Ananya Sharma,E0010,Monitor,Electronics,Central,10,46373.18,0.15,UPI
+ORD01105,05-09-2024,CUST0144,Vivaan Rao,H&K0021,Mixer Grinder,Home & Kitchen,Central,4,11702.7,0,UPI
+ORD01153,11-05-2024,CUST0242,Ravi Joshi,B0039,Database Design,Books,North,3,873.84,0.1,Debit Card
+ORD00297,29-Apr-2023,CUST0042,Suresh Mehta,B0031,Data Science Handbook,Books,South,5,950.87,0.2,Net Banking
+ORD00387,07/11/2024,CUST0196,Deepa Sharma,H&K0026,Dinner Set,HOME & KITCHEN,North,1,6603.8,0.25,Debit Card
+ORD01467,2023-07-14,CUST0194,  Sneha Iyer  ,C0018,Sports Shorts,Clothing,West,8,2197.64,0.1,Cash on Delivery
+ORD00355,07-24-2024,CUST0212,Pooja Das,E0003,Tablet,Electronics,North,9,27586.12,0,Credit Card
+ORD00353,17/08/2023,CUST0026,Suresh Rao,B0033,Business Analytics,BOOKS,South,9,427.88,0.2,Net Banking
+ORD00460,01-11-2023,CUST0080,Aditya Banerjee,C0020,Dupatta,Clothing,SOUTH,1,3168.41,0,UPI
+ORD00341,2024-05-07,CUST0107,Vivaan Pandey,S&F0045,Cricket Bat,Sports & Fitness,West,6,897.56,0.05,Credit Card
+ORD00180,14-May-2024,CUST0248,Sanjay Singh,S&F0043,Dumbbell Set,SPORTS & FITNESS,South,1,2970.64,0,Cash on Delivery
+ORD00595,2023-10-18,CUST0180,Karan Pandey,C0015,Jacket,Clothing, East,5,608.87,0.05,Credit Card
+ORD00527,10-26-2023,CUST0026,Suresh Rao,C0013,Jeans,Clothing,South,8,4093.48,0.2,UPI
+ORD00343,2023-10-31,CUST0119,Nikhil Pillai,H&K0030,Wall Clock,Home & Kitchen,West,5,1758.73,0.25,Credit Card
+ORD00370,13-Dec-2024,CUST0122,Ananya Patel,B0033,Business Analytics,Books,Central,5,427.88,0,Net Banking
+ORD00206,2024-10-22,CUST0023,Aditya Mehta,B0037,Power BI Guide,BOOKS,North,7,314.36,0.15,Net Banking
+ORD00348,27-Aug-2024,CUST0054,Neha Gupta,H&K0027,Bedsheet Set,Home & Kitchen,Central,8,8658.85,0.25,Debit Card
+ORD01135,01/11/2023,CUST0157,Ravi Joshi,E0006,Bluetooth Speaker,Electronics,West,10,69006.98,0.25,Cash on Delivery
+ORD00021,30/05/2023,CUST0192,Amit Tiwari,H&K0028,Curtain Pair,Home & Kitchen,NORTH,4,1185.39,0.2,Cash on Delivery
+ORD00342,2024-05-20,CUST0294,Swati Joshi,S&F0043,Dumbbell Set,Sports & Fitness,EAST,3,2970.64,0,Cash on Delivery
+ORD00127,10-Jan-2024,CUST0174,  Nikhil Reddy  ,B0036,Statistics Textbook,Books,central,3,729.59,0.05,Cash on Delivery
+ORD01469,03-Jul-2024,CUST0035,Sneha Pandey,C0012,Women's Kurti,Clothing,East,6,928.29,,UPI
+ORD00909,2024-05-16,CUST0192,Amit Tiwari,H&K0025,Air Fryer,Home & Kitchen, North ,5,8951.32,0,Net Banking
+ORD00489,03-29-2024,CUST0274,Kavya Tiwari,B0039,Database Design,Books,East,6,873.84,0.15,Cash on Delivery
+ORD00147,04-14-2024,CUST0170,Sneha Nair,C0011,Men's T-Shirt,Clothing,North,5,3494.96,0,Credit Card
+ORD01355,2024-03-29,CUST0156,Ajay Verma,E0007,Power Bank,Electronics,West,6,9569.93,0,Debit Card
+ORD00683,2023-02-11,CUST0148,Sneha Mehta,B0036,Statistics Textbook,Books,North,2,729.59,0.15,Net Banking
+ORD01457,11/08/2024,CUST0270,Karan Iyer,B0037,Power BI Guide,Books,east,9,314.36,0.2,Cash on Delivery
+ORD00042,01/09/2023,CUST0184,Deepa Reddy,G0051,Basmati Rice 5kg,Groceries,WEST,10,237.93,0.15,Credit Card
+ORD00017,11-01-2024,CUST0210,Divya Patel,G0056,Almonds 500g,Groceries,East,3,185.12,0,Net Banking
+ORD00317,16-Sep-2023,CUST0005,Sunita Chopra,C0015,Jacket,Clothing,North,10,608.87,0.1,UPI
+ORD00054,14/12/2023,CUST0159,Ravi Sharma,G0059,Olive Oil 500ml,Groceries,South,6,615.29,0,Debit Card
+ORD00066,2023-12-24,CUST0100,Rahul Iyer,G0058,Honey 500g,groceries,North,6,803.0,0,Debit Card
+ORD00201,15/10/2023,CUST0167,Rohit Rao,H&K0025,Air Fryer,Home & Kitchen,East,7,8951.32,0.15,Credit Card
+ORD01295,21/03/2023,CUST0204,Swati Banerjee,G0059,Olive Oil 500ml,GROCERIES,West,4,615.29,0,Net Banking
+ORD00591,2024-04-04,CUST0148,Sneha Mehta,G0060,Oats 1kg, Groceries,North,7,833.03,0.15,Cash on Delivery
+ORD00039,11-09-2024,CUST0233,Ajay Malhotra,E0006,Bluetooth Speaker,Electronics,South ,4,69006.98,0,Credit Card
+ORD00377,18/02/2024,CUST0279,Deepa Agarwal,B0035,Machine Learning A-Z,Books,West,2,401.86,0.15,Debit Card
+ORD00883,08/02/2023,CUST0100,Rahul Iyer,H&K0026,Dinner Set,Home & Kitchen,North,1,6603.8,0.1,Credit Card
+ORD00146,10-Jul-2024,CUST0233,Ajay Malhotra,S&F0042,Resistance Bands,Sports & Fitness,South,9,3023.43,0.25,Debit Card
+ORD01284,13-Jul-2024,CUST0084,Mohit Agarwal,H&K0030,Wall Clock,Home & Kitchen,West,3,1758.73,0,Net Banking
+ORD00824,20-May-2024,CUST0114,Vivaan Tiwari,C0015,Jacket,Clothing,North,6,608.87,0,UPI
+ORD00320,29/11/2023,CUST0142,Aarav Singh,S&F0041,Yoga Mat,sports & fitness,North,5,,0.1,UPI
+ORD01104,28/02/2024,CUST0300,Ananya Sharma,G0057,Cashews 250g,Groceries,Central,8,106.66,0,Cash on Delivery
+ORD00078,12/05/2024,CUST0110,Ajay Gupta,H&K0022,Pressure Cooker,home & kitchen,North,4,5891.56,0.05,Debit Card
+ORD00729,15-Jan-2023,CUST0291,Sneha Agarwal,E0008,USB Hub,ELECTRONICS,East,9,5694.8,0.2,Net Banking
+ORD00626,10-Aug-2023,CUST0224,Rekha Mehta,E0010,Monitor,Electronics,West,10,46373.18,0.25,Debit Card
+ORD01241,03-15-2024,CUST0193,  Divya Chopra  ,C0019,Winter Coat,Clothing,Central,2,3061.41,0.05,Net Banking
+ORD00368,2023-06-14,CUST0103,Nikhil Agarwal,C0018,Sports Shorts,Clothing,South,5,2197.64,0.1,Debit Card
+ORD00914,07-13-2023,CUST0042,  Suresh Mehta  ,B0034,SQL Pocket Guide,Books,South,7,235.25,0,Net Banking
+ORD00255,02/11/2024,CUST0019,Aditya Das,B0036,Statistics Textbook,Books,East,7,729.59,0.05,UPI
+ORD00158,12-Mar-2023,CUST0278,Vijay Mehta,E0004,Smartwatch,Electronics,West ,8,77257.06,0,UPI
+ORD00723,01/12/2023,CUST0281,  Arjun Mehta  ,S&F0048,Cycling Helmet,Sports & Fitness,West,8,7954.23,0,Credit Card
+ORD00051,2023-02-22,CUST0217,Rohit Verma,G0056,Almonds 500g,Groceries,South,5,185.12,0.1,UPI
+ORD00173,10-17-2023,CUST0165,Rahul Pandey,S&F0050,Water Bottle,Sports & Fitness,East,7,8078.28,0.25,Cash on Delivery
+ORD01471,2023-02-06,CUST0066,Ritika Kumar,B0034,SQL Pocket Guide,Books,South,8,235.25,,Credit Card
+ORD00861,26/03/2023,CUST0039,Sanjay Das,H&K0023,Non-Stick Pan,home & kitchen,Central,5,13655.01,0,UPI
+ORD00163,2023-07-31,CUST0009,Anjali Das,C0016,Saree,Clothing,West,-2,1391.32,,Cash on Delivery
+ORD00874,31-Jul-2023,CUST0036,  Sneha Agarwal  ,H&K0025,Air Fryer,Home & Kitchen,West,3,8951.32,0.05,UPI
+ORD00528,2024-06-13,CUST0028,Karan Gupta,S&F0045,Cricket Bat,Sports & Fitness, Central,3,897.56,0.25,Net Banking
+ORD01052,01/07/2024,CUST0240,Suresh Mehta,S&F0042,Resistance Bands,Sports & Fitness,North,8,3023.43,0,Credit Card
+ORD00944,2023-08-12,CUST0075,Aditya Reddy,C0014,Formal Shirt,Clothing,North,4,,0,UPI
+ORD01203,2024-02-24,CUST0228,  Swati Malhotra  ,S&F0047,Badminton Racket,Sports & Fitness,South,6,2792.64,0,UPI
+ORD01274,19/04/2024,CUST0045,Priya Gupta,B0037,Power BI Guide,Books,West,2,314.36,0,Credit Card
+ORD01037,2023-04-20,CUST0084,Mohit Agarwal,B0035,Machine Learning A-Z,Books,West,2,401.86,0.05,Cash on Delivery
+ORD00145,2023-02-08,CUST0149,Suresh Das,G0057,Cashews 250g,Groceries,West,1,,0.1,Cash on Delivery
+ORD01283,2024-03-07,CUST0005,Sunita Chopra,C0011,Men's T-Shirt,Clothing,North,8,,0.15,UPI
+ORD00171,16/03/2023,CUST0021,Sunita Joshi,G0056,Almonds 500g,Groceries,North,,185.12,0.05,Net Banking
+ORD00770,27-Jun-2023,CUST0248,Sanjay Singh,E0009,Webcam,electronic,South,4,39593.85,0,Cash on Delivery
+ORD00244,13-Jan-2023,CUST0271,Aarav Agarwal,G0057,Cashews 250g,Groceries,East,6,106.66,0.15,Debit Card
+ORD00833,15/12/2023,CUST0243,Karan Kumar,C0016,Saree,Clothing,South,1,1391.32,0.15,Cash on Delivery
+ORD00508,19/08/2024,CUST0010,Ravi Malhotra,H&K0025,Air Fryer,Home&Kitchen,Central,9,8951.32,0,UPI
+ORD01152,15-Apr-2024,CUST0289,Pooja Singh,H&K0022,Pressure Cooker,HOME & KITCHEN,Central,3,5891.56,0.1,UPI
+ORD00923,2023-09-03,CUST0176,Neha Pillai,H&K0021,Mixer Grinder,Home & Kitchen,West,6,11702.7,0.2,Net Banking
+ORD01381,02-Aug-2023,CUST0228,  Swati Malhotra  ,G0056,Almonds 500g,Groceries,South,7,185.12,0,Net Banking
+ORD00133,27-Feb-2024,CUST0215,  Aditya Chopra  ,E0010,Monitor,Electronics,West,4,46373.18,0.2,Cash on Delivery
+ORD00553,15/12/2023,CUST0079,Aditya Verma,C0013,Jeans,Clothing, East,8,4093.48,0.1,UPI
+ORD00952,01-May-2023,CUST0107,Vivaan Pandey,S&F0043,Dumbbell Set,Sports & Fitness,west,3,2970.64,0,Credit Card
+ORD00860,2024-05-24,CUST0210,Divya Patel,H&K0024,Water Purifier,Home & Kitchen,East,6,4671.09,0.1,Net Banking
+ORD00514,31/01/2023,CUST0199,  Vivaan Das  ,G0057,Cashews 250g,Groceries,South,9,106.66,0.1,Debit Card
+ORD01487,08/04/2024,CUST0278,Vijay Mehta,S&F0042,Resistance Bands,Sports & Fitness,West,5,3023.43,0.2,Credit Card
+ORD01223,23-Jul-2023,CUST0145,Vijay Kumar,E0009,Webcam,ELECTRONICS,West,2,39593.85,0.05,Credit Card
+ORD00388,2024-10-11,CUST0280,Mohit Sharma,C0019,Winter Coat,Clothing,North,3,-3061.41,0.1,UPI
+ORD00157,2023-09-18,CUST0012,Anjali Chopra,H&K0026,Dinner Set, Home & Kitchen,East,1,6603.8,0.05,Cash on Delivery
+ORD00623,2023-04-17,CUST0233,Ajay Malhotra,E0003,Tablet,Electronics,south,1,27586.12,0,Debit Card
+ORD01461,02-18-2023,CUST0274,Kavya Tiwari,E0002,Laptop,Electronics, East,5,38557.78,0.2,Debit Card
+ORD00558,2023-05-25,CUST0164,Aarav Singh,C0018,Sports Shorts,Clothing,East,5,2197.64,0.05,Debit Card
+ORD00654,18-Jul-2024,CUST0072,  Nikhil Rao  ,S&F0044,Skipping Rope,Sports & Fitness,West,2,8624.15,0.1,Credit Card
+ORD00665,07-May-2024,CUST0186,  Neha Agarwal  ,B0038,Excel Mastery,Books,South,10,578.94,0.2,UPI
+ORD00736,24-Apr-2024,CUST0174,Nikhil Reddy,G0057,Cashews 250g,groceries,Central,3,106.66,0,UPI
+ORD00283,22-Jun-2024,CUST0057,Sneha Kumar,G0055,Green Tea 100g,Groceries,East,6,302.35,0,UPI
+ORD00573,16-Oct-2023,CUST0184,Deepa Reddy,E0008,USB Hub,Electronics,West,1,5694.8,0.05,Net Banking
+ORD01470,2023-04-22,CUST0292,Sanjay Pandey,C0017,Leggings,Clothing,Central,2,2878.75,0.2,Debit Card
+ORD01414,24-Mar-2024,CUST0119,Nikhil Pillai,S&F0043,Dumbbell Set,Sports & Fitness,West,5,2970.64,0,Cash on Delivery
+ORD01358,31/10/2024,CUST0265,Divya Chopra,B0031,Data Science Handbook,Books,Central,10,950.87,0.2,UPI
+ORD00380,2024-06-13,CUST0013,Kavya Kumar,G0059,Olive Oil 500ml,Groceries,South,6,615.29,0.25,Net Banking
+ORD00847,2023-03-17,CUST0186,Neha Agarwal,E0001,Smartphone,electronic,South,6,23104.98,0,Cash on Delivery
+ORD00183,2023-08-20,CUST0125,Rekha Mehta,S&F0045,Cricket Bat,Sports & Fitness,East,5,897.56,0,Credit Card
+ORD00980,03-25-2024,CUST0138,Vivaan Sharma,E0007,Power Bank,Electronics, East,8,9569.93,0,Debit Card
+ORD01350,13-Apr-2023,CUST0244,Priya Agarwal,C0013,Jeans,Clothing,NORTH,9,4093.48,0.05,Cash on Delivery
+ORD01482,21-Sep-2023,CUST0090,Mohit Singh,H&K0025,Air Fryer,Home & Kitchen,SOUTH,3,8951.32,0.15,Credit Card
+ORD00003,22-Jan-2023,CUST0295,Ravi Rao,B0038,Excel Mastery,Books,South,5,578.94,0,Debit Card
+ORD00572,08-19-2024,CUST0177,Pooja Iyer,E0006,Bluetooth Speaker,electronics, East,1,69006.98,0.2,Debit Card
+ORD00306,04-13-2023,CUST0299,Anjali Kumar,S&F0049,Running Shoes,Sports & Fitness,West,2,5979.94,0,UPI
+ORD00377,18/02/2024,CUST0279,Deepa Agarwal,B0035,Machine Learning A-Z,Books,West,2,401.86,0.15,Debit Card
+ORD00966,06-09-2023,CUST0263,Deepa Nair,S&F0046,Football,SPORTS & FITNESS,Central,3,2487.55,0,Net Banking
+ORD00951,20-Feb-2024,CUST0276,Sneha Patel,C0012,Women's Kurti,clothing,South,1,928.29,0.2,Cash on Delivery
+ORD01500,2023-01-25,CUST0144,Vivaan Rao,B0034,SQL Pocket Guide,Books,Central,8,235.25,0.15,Debit Card
+ORD00540,2024-06-23,CUST0141,Anjali Chopra,H&K0022,Pressure Cooker,home & kitchen,Central,-7,5891.56,0.05,Debit Card
+ORD00276,2023-11-26,CUST0290,Ritika Gupta,B0033,Business Analytics,Books,South,7,427.88,0.1,Debit Card
+ORD00372,08-25-2024,CUST0189,Aditya Mehta,S&F0049,Running Shoes,Sports & Fitness,East,9,5979.94,0.05,Debit Card
+ORD00866,15-Dec-2024,CUST0097,Aditya Mehta,H&K0028,Curtain Pair,Home & Kitchen,south,7,1185.39,0.05,Net Banking
+ORD00675,2023-08-03,CUST0158,Suresh Pillai,E0009,Webcam,electronic,South,3,39593.85,0,Net Banking
+ORD01480,03/12/2024,CUST0198,Rahul Banerjee,C0019,Winter Coat,Clothing,West,10,3061.41,0.2,Net Banking
+ORD00142,17-Jul-2024,CUST0071,Anjali Pillai,E0001,Smartphone,Electronics,West,3,23104.98,0.2,Net Banking
+ORD00922,30-Sep-2023,CUST0267,Swati Patel,S&F0049,Running Shoes,Sports & Fitness,East,,5979.94,0.25,UPI
+ORD01369,2024-11-24,CUST0171,Anjali Chopra,C0013,Jeans, clothing ,North,5,4093.48,0.1,Cash on Delivery
+ORD00843,2023-12-19,CUST0028,Karan Gupta,H&K0028,Curtain Pair,Home & Kitchen,Central,4,1185.39,0.05,Debit Card
+ORD00249,2023-03-30,CUST0030,Divya Iyer,C0016,Saree,Clothing,East,7,1391.32,0,Net Banking
+ORD00737,10-15-2023,CUST0066,Ritika Kumar,B0032,Python Crash Course,Books,South,6,806.79,0.2,UPI
+ORD00020,06-20-2023,CUST0052,Arjun Chopra,H&K0029,Storage Box,Home & Kitchen,South,5,,0,Credit Card
+ORD00279,2023-08-31,CUST0089,Vivaan Iyer,C0012,Women's Kurti,Clothing,East,10,928.29,0.15,UPI
+ORD01166,01-31-2023,CUST0135,  Nikhil Nair  ,S&F0042,Resistance Bands,Sports & Fitness,Central,1,3023.43,0.15,Net Banking
+ORD01064,01-15-2024,CUST0296,Arjun Sharma,E0001,Smartphone,Electronics,Central,6,23104.98,0,UPI
+ORD00228,16/05/2023,CUST0065,Swati Patel,S&F0045,Cricket Bat,Sports & Fitness,Central,4,897.56,0,UPI
+ORD00927,03-14-2024,CUST0042,Suresh Mehta,H&K0023,Non-Stick Pan,Home & Kitchen,South,8,13655.01,0,Net Banking
+ORD01068,27-Oct-2024,CUST0054,Neha Gupta,E0006,Bluetooth Speaker,Electronics,Central,1,69006.98,0.2,Credit Card
+ORD00120,09-11-2023,CUST0137,Aditya Chopra,H&K0029,Storage Box,Home & Kitchen,East,3,14413.6,0,Credit Card
+ORD01490,2023-05-14,CUST0126,  Arjun Gupta  ,G0056,Almonds 500g,Groceries,West,8,185.12,0.15,Cash on Delivery
+ORD00014,10/07/2024,CUST0283,Nikhil Pandey,S&F0049,Running Shoes,Sports & Fitness,East,7,5979.94,0.25,UPI
+ORD00497,2024-03-20,CUST0172,Neha Das,H&K0023,Non-Stick Pan,Home & Kitchen,South,7,13655.01,0,Debit Card
+ORD00537,2024-09-09,CUST0296,Arjun Sharma,G0054,Whole Wheat Flour 5kg,groceries,Central,5,191.54,0.15,Credit Card
+ORD01393,2024-07-03,CUST0238,Swati Patel,H&K0027,Bedsheet Set,Home & Kitchen,West,8,8658.85,0,Cash on Delivery
+ORD00898,29-Jul-2023,CUST0078,Aditya Verma,H&K0025,Air Fryer,Home & Kitchen,South,1,8951.32,0.05,Cash on Delivery
+ORD00164,15/02/2023,CUST0025,  Deepa Rao  ,C0016,Saree,Clothing,South,7,1391.32,0.25,Debit Card
+ORD01062,09/05/2023,CUST0002,Sanjay Nair,H&K0029,Storage Box,Home & Kitchen,South,8,14413.6,0,Credit Card
+ORD01397,04-18-2024,CUST0169,Ananya Iyer,S&F0046,Football,Sports & Fitness,Central,10,2487.55,0.1,Debit Card
+ORD01302,25-Dec-2024,CUST0173,  Suresh Chopra  ,G0060,Oats 1kg,Groceries,North,10,833.03,0.1,Debit Card
+ORD00415,28-Jun-2024,CUST0020,Swati Tiwari,G0057,Cashews 250g,Groceries,East,9,106.66,0,Credit Card
+ORD00617,01-08-2023,CUST0042,Suresh Mehta,E0001,Smartphone,Electronics,South,3,23104.98,0,Cash on Delivery
+ORD01021,29/09/2023,CUST0189,Aditya Mehta,G0060,Oats 1kg,Groceries,East,2,833.03,0,Debit Card
+ORD00822,12-14-2024,CUST0091,Sneha Joshi,G0054,Whole Wheat Flour 5kg,Groceries,Central,1,191.54,0,Net Banking
+ORD00516,11/09/2024,CUST0160,  Meera Reddy  ,G0059,Olive Oil 500ml,Groceries, East,6,615.29,0.25,Cash on Delivery
+ORD00105,29-Jul-2024,CUST0199,Vivaan Das,G0059,Olive Oil 500ml,Groceries,South,2,615.29,0.1,UPI
+ORD01463,10/07/2023,CUST0051,Ritika Reddy,H&K0030,Wall Clock,Home & Kitchen,North,4,1758.73,0.15,Credit Card
+ORD01353,2023-12-16,CUST0273,Suresh Nair,C0016,Saree,Clothing,East,5,1391.32,0.1,Net Banking
+ORD01118,2023-11-09,CUST0245,Sunita Joshi,S&F0048,Cycling Helmet,Sports & Fitness,West,4,7954.23,0,UPI
+ORD00205,07/02/2023,CUST0215,Aditya Chopra,B0035,Machine Learning A-Z,Books,West,6,401.86,0,Credit Card
+ORD01367,13/07/2024,CUST0168,Rohit Tiwari,B0037,Power BI Guide,Books, Central,5,314.36,0.1,Credit Card
+ORD01122,12-10-2023,CUST0052,Arjun Chopra,C0020,Dupatta,Clothing,South,8,3168.41,0.25,UPI
+ORD00225,28/12/2024,CUST0180,Karan Pandey,G0056,Almonds 500g,Groceries,East,10,185.12,0.2,Debit Card
+ORD00117,11-06-2023,CUST0149,Suresh Das,S&F0042,Resistance Bands,Sports & Fitness,West,8,3023.43,0.05,Net Banking
+ORD00280,05-26-2023,CUST0291,Sneha Agarwal,B0037,Power BI Guide,Books,east,10,314.36,0.05,Net Banking
+ORD01455,2023-09-03,CUST0188,Neha Tiwari,E0010,Monitor,Electronics,East,8,46373.18,0.05,Net Banking
+ORD01403,2023-05-10,CUST0014,Ritika Reddy,B0035,Machine Learning A-Z, Books,North,2,401.86,0.05,Net Banking
+ORD00333,02-16-2023,CUST0086,  Nikhil Chopra  ,E0005,Earphones,Electronics,East,5,20572.03,0.1,Net Banking
+ORD00155,27-Nov-2024,CUST0227,Pooja Iyer,E0008,USB Hub,Electronics,South,4,,0.25,Credit Card
+ORD01112,17-Mar-2024,CUST0044,Ritika Verma,H&K0023,Non-Stick Pan,Home & Kitchen,NORTH,4,13655.01,0,Net Banking
+ORD01468,2024-11-09,CUST0230,Gaurav Iyer,E0009,Webcam,Electronics,Central,4,39593.85,0,Credit Card
+ORD00076,2024-12-16,CUST0159,Ravi Sharma,S&F0042,Resistance Bands,Sports & Fitness,South,7,3023.43,0,Cash on Delivery
+ORD00223,08-12-2023,CUST0226,Amit Sharma,B0035,Machine Learning A-Z,Books,WEST,7,401.86,0,Debit Card
+ORD00445,18/03/2024,CUST0121,Divya Tiwari,B0036,Statistics Textbook,Books,CENTRAL,7,729.59,0.05,Debit Card
+ORD00369,03/01/2024,CUST0278,Vijay Mehta,E0003,Tablet,Electronics,West,8,27586.12,0,Cash on Delivery
+ORD01475,01/06/2024,CUST0079,Aditya Verma,C0019,Winter Coat,Clothing,East,2,3061.41,0.05,Debit Card
+ORD00766,20-Nov-2023,CUST0217,Rohit Verma,B0037,Power BI Guide,Books,South ,9,314.36,0,UPI
+ORD00710,14/06/2023,CUST0147,Suresh Verma,S&F0042,Resistance Bands,sports & fitness,,5,3023.43,0.05,Net Banking
+ORD00453,24/08/2024,CUST0186,Neha Agarwal,S&F0048,Cycling Helmet,Sports & Fitness,South ,9,7954.23,0.25,Net Banking
+ORD00807,07-04-2023,CUST0175,Pooja Singh,H&K0028,Curtain Pair,Home & Kitchen,east,7,1185.39,0,Cash on Delivery
+ORD00154,05/03/2023,CUST0289,Pooja Singh,E0008,USB Hub,Electronics,Central,9,5694.8,0.05,Cash on Delivery
+ORD00638,2023-02-11,CUST0239,Aarav Das,B0040,AI Fundamentals,Books,North,6,643.41,0.15,Debit Card
+ORD00412,13/08/2023,CUST0247,Rahul Tiwari,C0011,Men's T-Shirt,Clothing,Central,7,3494.96,0,Cash on Delivery
+ORD00212,26-Aug-2023,CUST0219,Rekha Pandey,H&K0030,Wall Clock,Home & Kitchen,North,7,1758.73,0,Debit Card
+ORD01225,04-Nov-2023,CUST0093,Rahul Nair,G0057,Cashews 250g,Groceries,West,4,106.66,0.1,Net Banking
+ORD00153,11-Sep-2023,CUST0112,Meera Singh,S&F0049,Running Shoes,Sports & Fitness,Central,,5979.94,0,Cash on Delivery
+ORD00652,05-Jan-2023,CUST0164,Aarav Singh,E0010,Monitor,Electronics,East,9,46373.18,0.15,UPI
+ORD00038,12-Jan-2024,CUST0051,Ritika Reddy,S&F0044,Skipping Rope,Sports & Fitness,North,9,8624.15,0.15,Credit Card
+ORD00480,06-Mar-2023,CUST0123,Sneha Banerjee,H&K0021,Mixer Grinder,Home & Kitchen,East,9,11702.7,0.2,Debit Card
+ORD01430,03/04/2023,CUST0102,  Arjun Chopra  ,E0006,Bluetooth Speaker,Electronics,Central,10,69006.98,0.2,UPI
+ORD01088,10-15-2023,CUST0102,Arjun Chopra,S&F0044,Skipping Rope,Sports & Fitness,Central,7,8624.15,0,Cash on Delivery
+ORD01097,2024-08-13,CUST0197,Ritika Chopra,C0016,Saree,Clothing,South,1,1391.32,0.1,Credit Card
+ORD00661,29/06/2023,CUST0140,Rahul Malhotra,H&K0027,Bedsheet Set,Home & Kitchen,Central,9,8658.85,0.25,Cash on Delivery
+ORD01189,03-Jul-2023,CUST0136,Amit Nair,G0055,Green Tea 100g,groceries,North,8,302.35,0.25,Credit Card
+ORD00541,09-15-2024,CUST0148,Sneha Mehta,H&K0028,Curtain Pair,Home & Kitchen,North,6,1185.39,0.1,Cash on Delivery
+ORD00857,13-Aug-2023,CUST0019,Aditya Das,C0014,Formal Shirt,Clothing,East,4,4755.8,0.25,Debit Card
+ORD01453,13/04/2023,CUST0086,Nikhil Chopra,G0058,Honey 500g,Groceries,East,8,803.0,0.05,Cash on Delivery
+ORD00894,15/09/2023,CUST0292,Sanjay Pandey,C0011,Men's T-Shirt,Clothing,Central,2,3494.96,0.15,Net Banking
+ORD00695,22/11/2024,CUST0057,Sneha Kumar,B0037,Power BI Guide,Books,East,8,314.36,0.25,Net Banking
+ORD01103,16-Dec-2024,CUST0195,Meera Mehta,C0018,Sports Shorts,Clothings,South,3,2197.64,0,Cash on Delivery
+ORD00888,22/01/2024,CUST0025,Deepa Rao,S&F0050,Water Bottle,Sports & Fitness,south,4,8078.28,0.05,UPI
+ORD00239,27/06/2024,CUST0074,Ananya Mehta,E0005,Earphones,Electronics,South,10,20572.03,0,Cash on Delivery
+ORD00650,25/12/2024,CUST0106,Vivaan Reddy,B0036,Statistics Textbook,Books,North,1,729.59,0.15,UPI
+ORD00468,14/12/2024,CUST0191,  Aarav Verma  ,H&K0030,Wall Clock,HOME & KITCHEN,SOUTH,1,1758.73,0.15,Credit Card
+ORD00501,20/03/2024,CUST0205,Swati Das,B0033,Business Analytics,Books,West,3,427.88,0,Net Banking
+ORD01365,2023-10-19,CUST0190,Ravi Joshi,H&K0029,Storage Box,Home & Kitchen,South,,14413.6,0.25,Debit Card
+ORD00203,05-26-2024,CUST0210,Divya Patel,S&F0044,Skipping Rope,Sports & Fitness,East,3,8624.15,0.1,Debit Card
+ORD00251,2024-01-16,CUST0133,Kavya Pillai,C0011,Men's T-Shirt,Clothing,Central,3,3494.96,0.1,Credit Card
+ORD01077,24-Sep-2024,CUST0079,Aditya Verma,E0002,Laptop,ELECTRONICS,East,9,38557.78,0,Cash on Delivery
+ORD00236,04-Apr-2023,CUST0220,Ajay Pandey,S&F0042,Resistance Bands,sports & fitness,West,2,3023.43,0,Debit Card
+ORD00375,11-27-2023,CUST0079,Aditya Verma,G0060,Oats 1kg,Groceries,East,10,833.03,0,Cash on Delivery
+ORD01176,20/03/2023,CUST0063,Vivaan Mehta,S&F0043,Dumbbell Set,Sports & Fitness,Central,2,2970.64,0.1,Cash on Delivery
+ORD00029,30/10/2023,CUST0047,Meera Tiwari,G0059,Olive Oil 500ml, Groceries,West,6,615.29,0.2,Debit Card
+ORD00529,2024-02-07,CUST0280,Mohit Sharma,E0009,Webcam,Electronics,North,7,39593.85,0.15,Net Banking
+ORD00364,05-17-2023,CUST0232,Deepa Chopra,G0052,Toor Dal 1kg,Groceries,South,3,159.04,0.2,Cash on Delivery
+ORD00839,07-18-2023,CUST0035,Sneha Pandey,B0038,Excel Mastery,Books,East,10,578.94,0,Cash on Delivery
+ORD01251,11-23-2024,CUST0223,Vijay Das,C0019,Winter Coat,Clothing,Central,5,3061.41,0.15,Cash on Delivery
+ORD01262,11/09/2024,CUST0272,Rahul Agarwal,E0006,Bluetooth Speaker,Electronics,South,4,69006.98,0,UPI
+ORD01046,04-07-2023,CUST0045,Priya Gupta,B0032,Python Crash Course,Books,West,8,806.79,0.15,Debit Card
+ORD00057,29-Mar-2024,CUST0042,Suresh Mehta,C0018,Sports Shorts,Clothing,South,7,2197.64,0.25,Cash on Delivery
+ORD00906,20-Jul-2024,CUST0276,Sneha Patel,E0010,Monitor,Electronics,South,3,46373.18,0.1,Net Banking
+ORD00233,29-Nov-2024,CUST0176,Neha Pillai,G0058,Honey 500g,groceries,West,,803.0,0,Credit Card
+ORD01051,13-Feb-2024,CUST0082,Vijay Kumar,B0037,Power BI Guide,Books,Central,2,314.36,0.05,Net Banking
+ORD00581,2024-10-07,CUST0126,Arjun Gupta,B0031,Data Science Handbook,Books,West,2,950.87,0.1,Cash on Delivery
+ORD00409,25/02/2024,CUST0083,,S&F0042,Resistance Bands,Sports & Fitness,South,1,,0.05,Credit Card
+ORD00835,05-11-2023,CUST0034,Meera Nair,G0051,Basmati Rice 5kg,Groceries,North,1,237.93,0.25,Credit Card
+ORD00356,01-08-2024,CUST0234,Vivaan Nair,H&K0022,Pressure Cooker,Home & Kitchen,West,1,5891.56,0.05,Net Banking
+ORD00310,2024-03-29,CUST0154,Mohit Mehta,S&F0048,Cycling Helmet,Sports & Fitness,East,6,7954.23,0.1,Net Banking
+ORD01065,04-11-2024,CUST0256,Mohit Verma,S&F0042,Resistance Bands,Sports & Fitness,East,7,3023.43,0.2,UPI
+ORD01479,2024-08-03,CUST0199,Vivaan Das,S&F0050,Water Bottle,sports,South,2,8078.28,0.05,Credit Card
+ORD00080,2024-12-10,CUST0093,Rahul Nair,G0054,Whole Wheat Flour 5kg,Groceries,West,10,191.54,0,Net Banking
+ORD00373,2023-06-27,CUST0039,Sanjay Das,C0012,Women's Kurti,Clothing,Central,9,928.29,0,Net Banking
+ORD00703,03-19-2023,CUST0255,Mohit Singh,S&F0041,Yoga Mat,sports,Central,9,519.87,0.05,UPI
+ORD00563,2023-11-29,CUST0170,Sneha Nair,G0051,Basmati Rice 5kg,Groceries,North,8,237.93,0.25,Credit Card
+ORD00744,18/01/2024,CUST0063,Vivaan Mehta,H&K0026,Dinner Set,HOME & KITCHEN,Central,10,6603.8,0,UPI
+ORD01337,06-18-2024,CUST0072,Nikhil Rao,E0010,Monitor,Electronics,West,5,46373.18,0,Debit Card
+ORD01147,2024-05-02,CUST0280,Mohit Sharma,C0013,Jeans,Clothing,North,8,4093.48,0.1,UPI
+ORD00677,09/04/2023,CUST0006,Aarav Patel,S&F0049,Running Shoes,Sports & Fitness,South,2,5979.94,0.05,Cash on Delivery
+ORD00257,03-12-2023,CUST0024,Meera Nair,H&K0026,Dinner Set,HOME & KITCHEN,west,8,6603.8,0.1,UPI
+ORD01128,22-Dec-2023,CUST0291,Sneha Agarwal,G0051,Basmati Rice 5kg,Groceries, East,5,237.93,0,Credit Card
+ORD01476,03-27-2024,CUST0013,Kavya Kumar,G0056,Almonds 500g,Groceries,SOUTH,2,185.12,0.05,Cash on Delivery
+ORD00499,2024-11-20,CUST0079,Aditya Verma,E0004,Smartwatch,Electronics,East,7,77257.06,0.25,Cash on Delivery
+ORD01392,2023-04-13,CUST0087,Rohit Chopra,C0011,Men's T-Shirt,Clothing,WEST,1,3494.96,0.15,Debit Card
+ORD00891,08-26-2023,CUST0220,Ajay Pandey,E0008,USB Hub,Electronics,West,4,5694.8,0,UPI
+ORD00005,06-14-2023,CUST0054,Neha Gupta,G0055,Green Tea 100g,Groceries,Central,6,302.35,0.2,Net Banking
+ORD01459,10-May-2024,CUST0165,Rahul Pandey,B0036,Statistics Textbook,Books,East,10,729.59,0.2,UPI
+ORD01405,05-26-2023,CUST0262,Rohit Gupta,C0013,Jeans,Clothing,Central,4,4093.48,,Debit Card
+ORD00965,03-Feb-2024,CUST0088,Ajay Verma,H&K0021,Mixer Grinder,Home & Kitchen,north,3,11702.7,0.15,Cash on Delivery
+ORD00881,01-13-2024,CUST0284,  Amit Das  ,E0008,USB Hub,Electronics,Central,2,5694.8,0,Cash on Delivery
+ORD01434,25/03/2024,CUST0248,Sanjay Singh,G0054,Whole Wheat Flour 5kg,Groceries,South,7,-191.54,0.05,Net Banking
+ORD01312,06-Jan-2023,CUST0146,  Priya Verma  ,C0018,Sports Shorts,Clothing,East,7,2197.64,0.05,Credit Card
+ORD00931,2023-10-15,CUST0197,Ritika Chopra,S&F0050,Water Bottle,Sports & Fitness,South,4,8078.28,0.1,Net Banking
+ORD00973,19/08/2023,CUST0269,Ritika Malhotra,G0058,Honey 500g,Groceries,Central,3,803.0,0,UPI
+ORD01332,13-Sep-2024,CUST0276,Sneha Patel,E0008,USB Hub,Electronics,SOUTH,9,5694.8,0,Net Banking
+ORD00550,02-03-2024,CUST0293,Karan Pillai,B0039,Database Design,Books,North,3,873.84,0,UPI
+ORD00092,05-Jan-2024,CUST0044,Ritika Verma,B0034,SQL Pocket Guide,BOOKS,North,2,235.25,0,Net Banking
+ORD00426,05-21-2024,CUST0090,Mohit Singh,S&F0041,Yoga Mat,Sports & Fitness,South,8,519.87,0,Debit Card
+ORD01380,2023-12-30,CUST0112,Meera Singh,S&F0050,Water Bottle,Sports & Fitness,Central,1,8078.28,0,Net Banking
+ORD00722,2024-03-08,CUST0171,Anjali Chopra,S&F0046,Football,Sports & Fitness,North,2,2487.55,0,UPI
+ORD00689,10-Apr-2024,CUST0076,Sunita Das,S&F0050,Water Bottle,Sports & Fitness,South,2,8078.28,0,UPI
+ORD01334,04-25-2023,CUST0297,Priya Nair,S&F0049,Running Shoes,sports & fitness,North,3,5979.94,0.15,Net Banking
+ORD00309,2023-11-07,CUST0011,Kavya Sharma,H&K0022,Pressure Cooker,Home & Kitchen,South,5,5891.56,0.1,Net Banking
+ORD00414,2023-07-27,CUST0056,Swati Banerjee,E0002,Laptop,Electronics,Central,9,38557.78,0.2,Debit Card
+ORD01058,02-25-2023,CUST0133,Kavya Pillai,C0012,Women's Kurti,Clothing,Central,2,928.29,0.2,UPI
+ORD00624,08-16-2024,CUST0228,Swati Malhotra,B0038,Excel Mastery,Books,south,6,578.94,0.2,Debit Card
+ORD00986,2024-06-07,CUST0079,Aditya Verma,S&F0047,Badminton Racket,Sports & Fitness,East,3,2792.64,0.05,UPI
+ORD00217,02-Feb-2024,CUST0073,Rekha Banerjee,B0033,Business Analytics,Books,West,7,,0,Cash on Delivery
+ORD00454,15-Sep-2023,CUST0121,Divya Tiwari,S&F0043,Dumbbell Set,Sports,Central,2,2970.64,0.05,Debit Card
+ORD00281,08-13-2023,CUST0120,Pooja Patel,B0039,Database Design,Books,North,1,873.84,0.25,Credit Card
+ORD01315,07-25-2024,CUST0200,Gaurav Singh,B0031,Data Science Handbook,Books,West,1,950.87,0.15,UPI
+ORD01110,2024-08-14,CUST0158,Suresh Pillai,G0056,Almonds 500g,Groceries,South,2,185.12,0,Net Banking
+ORD01244,2023-11-15,CUST0056,Swati Banerjee,S&F0042,Resistance Bands,Sports & Fitness,Central,6,3023.43,0,Credit Card
+ORD01421,08-Apr-2023,CUST0051,Ritika Reddy,B0037,Power BI Guide,Books,North,2,314.36,0.05,UPI
+ORD01495,2024-11-10,CUST0128,Karan Banerjee,E0008,USB Hub,electronic,North,3,5694.8,0.25,Credit Card
+ORD01361,10-08-2023,CUST0234,Vivaan Nair,S&F0050,Water Bottle,Sports & Fitness,West,1,8078.28,0.05,Debit Card
+ORD01448,2023-03-02,CUST0032,Nikhil Reddy,B0036,Statistics Textbook,Books,North,6,729.59,0,Debit Card
+ORD01416,2024-12-27,CUST0087,Rohit Chopra,G0057,Cashews 250g, Groceries,West,8,106.66,0.1,Debit Card
+ORD00829,2024-01-06,CUST0239,Aarav Das,B0032,Python Crash Course,Books,North,9,806.79,0,Debit Card
+ORD00267,12-02-2023,CUST0021,Sunita Joshi,C0014,Formal Shirt,Clothing,NORTH,3,4755.8,0,Debit Card
+ORD01060,03/09/2024,CUST0006,Aarav Patel,B0036,Statistics Textbook,Books,South,4,729.59,0,Cash on Delivery
+ORD01456,2024-11-06,CUST0246,Anjali Nair,G0052,Toor Dal 1kg,Groceries,East,10,159.04,0,Cash on Delivery
+ORD00568,2024-05-13,CUST0294,Swati Joshi,G0054,Whole Wheat Flour 5kg,Groceries,East,2,191.54,0.25,UPI
+ORD00408,24-Aug-2023,CUST0061,Aarav Singh,S&F0043,Dumbbell Set,Sports & Fitness,East,7,2970.64,0.15,Credit Card
+ORD00096,14-Nov-2023,CUST0022,Vivaan Mehta,H&K0021,Mixer Grinder,Home & Kitchen,East,9,11702.7,0.2,Cash on Delivery
+ORD00967,15-Sep-2024,CUST0128,Karan Banerjee,S&F0044,Skipping Rope,Sports & Fitness,North,7,8624.15,0.25,Debit Card
+ORD00483,09-30-2024,CUST0251,Nikhil Iyer,B0034,SQL Pocket Guide,Books,West,10,235.25,0.1,Credit Card
+ORD00750,05-16-2024,CUST0263,Deepa Nair,C0013,Jeans,Clothing,Central,8,4093.48,0.2,Net Banking
+ORD01436,07-07-2024,CUST0121,Divya Tiwari,H&K0021,Mixer Grinder,Home & Kitchen,Central,6,11702.7,0,Debit Card
+ORD00705,12-22-2023,CUST0219,  Rekha Pandey  ,C0014,Formal Shirt,Clothing,North,2,4755.8,0.1,Cash on Delivery
+ORD01133,02-13-2024,CUST0198,Rahul Banerjee,H&K0028,Curtain Pair,Home & Kitchen,West,2,1185.39,0.1,UPI
+ORD01489,27/11/2024,CUST0089,Vivaan Iyer,C0018,Sports Shorts,Clothing,East,10,2197.64,0,Net Banking
+ORD00841,20-Aug-2024,CUST0184,Deepa Reddy,C0020,Dupatta,Clothing,West,9,3168.41,0,Debit Card
+ORD01362,27-Jan-2024,CUST0165,Rahul Pandey,H&K0028,Curtain Pair,Home & Kitchen,east,6,,0.05,Debit Card
+ORD00129,23-Sep-2024,CUST0084,  Mohit Agarwal  ,H&K0026,Dinner Set,Home & Kitchen,West,5,6603.8,0.15,Cash on Delivery
+ORD01199,2024-11-03,CUST0299,Anjali Kumar,E0003,Tablet,Electronics,West,3,27586.12,0.2,Credit Card
+ORD01328,12-30-2024,CUST0242,Ravi Joshi,G0060,Oats 1kg,groceries,North,4,833.03,0.15,Debit Card
+ORD00648,06-20-2023,CUST0146,Priya Verma,H&K0030,Wall Clock,Home & Kitchen,East,10,1758.73,0,Cash on Delivery
+ORD01346,08/09/2023,CUST0268,Rekha Malhotra,C0016,Saree,Clothing,South,5,1391.32,0,Debit Card
+ORD00048,03-01-2024,CUST0233,Ajay Malhotra,H&K0026,Dinner Set,Home & Kitchen,South,,6603.8,0.15,Net Banking
+ORD00082,07-18-2023,CUST0241,Ritika Verma,G0058,Honey 500g,Groceries,North,6,803.0,0.25,Net Banking
+ORD01494,01-Mar-2024,CUST0078,Aditya Verma,C0011,Men's T-Shirt,Clothing,South,2,3494.96,0.2,Debit Card
+ORD01139,2024-06-14,CUST0004,Nikhil Das,H&K0030,Wall Clock,Home & Kitchen,North,8,1758.73,0,Credit Card
+ORD00427,12-16-2024,CUST0262,Rohit Gupta,B0034,SQL Pocket Guide,Books,central,4,235.25,0,Credit Card
+ORD00961,2024-09-10,CUST0195,Meera Mehta,E0002,Laptop,Electronics,South,-4,38557.78,0,UPI
+ORD01271,2023-01-15,CUST0188,Neha Tiwari,B0034,SQL Pocket Guide,Books,East,7,235.25,0.2,Credit Card
+ORD00187,08-24-2024,CUST0009,Anjali Das,C0014,Formal Shirt,Clothing,West,3,4755.8,0.2,Credit Card
+ORD00808,2023-10-20,CUST0278,Vijay Mehta,C0011,Men's T-Shirt,Clothing,West,3,3494.96,0,UPI
+ORD00019,01-Dec-2024,CUST0121,Divya Tiwari,S&F0041,Yoga Mat,Sports & Fitness,Central,5,519.87,0.05,Credit Card
+ORD01418,10-10-2023,CUST0144,Vivaan Rao,G0054,Whole Wheat Flour 5kg,Groceries,central,5,191.54,0.15,Net Banking
+ORD00272,01-31-2023,CUST0203,Ritika Malhotra,B0032,Python Crash Course,Books,,7,806.79,0.2,Debit Card
+ORD00307,09-15-2024,CUST0249,Arjun Singh,B0037,Power BI Guide,Books,Central,8,314.36,0,Debit Card
+ORD00265,04-19-2023,CUST0056,Swati Banerjee,E0010,Monitor,Electronics,Central,3,46373.18,0.25,Net Banking
+ORD00784,18-Feb-2024,CUST0076,Sunita Das,S&F0045,Cricket Bat,Sports & Fitness,South,8,897.56,0.05,Cash on Delivery
+ORD01408,2024-09-16,CUST0078,Aditya Verma,B0035,Machine Learning A-Z,Books,South,7,401.86,0.05,UPI
+ORD01082,03-20-2023,CUST0250,Aarav Pillai,S&F0041,Yoga Mat,Sports & Fitness,Central,4,519.87,0.2,Net Banking
+ORD00470,04/02/2023,CUST0127,Swati Das,S&F0048,Cycling Helmet,Sports & Fitness,East,4,7954.23,0.25,Credit Card
+ORD01325,26-Sep-2024,CUST0071,Anjali Pillai,B0040,AI Fundamentals,Books,West,9,643.41,0,Cash on Delivery
+ORD01269,2024-03-05,CUST0068,Rahul Nair,E0006,Bluetooth Speaker,Electronics,Central,2,69006.98,0,Net Banking
+ORD01134,15/08/2024,CUST0166,Vivaan Singh,G0052,Toor Dal 1kg,Groceries,Central,3,159.04,0.05,UPI
+ORD00618,10-May-2023,CUST0244,Priya Agarwal,S&F0045,Cricket Bat,Sports & Fitness,North,4,897.56,0,UPI
+ORD01426,26/05/2024,CUST0089,Vivaan Iyer,G0055,Green Tea 100g,Groceries,East,2,302.35,0.15,UPI
+ORD00118,03-01-2024,CUST0081,Kavya Agarwal,H&K0029,Storage Box,Home & Kitchen,South,8,14413.6,0.25,Debit Card
+ORD00895,2024-11-13,CUST0163,Nikhil Das,G0055,Green Tea 100g,Groceries,East,8,302.35,0,UPI
+ORD00565,23-Jul-2024,CUST0055,Gaurav Singh,H&K0021,Mixer Grinder,Home & Kitchen,East,2,11702.7,0.1,Cash on Delivery
+ORD00639,02/09/2023,CUST0071,Anjali Pillai,H&K0022,Pressure Cooker,Home & Kitchen,West,9,5891.56,0,Net Banking
+ORD01160,2023-05-24,CUST0105,Vivaan Pandey,E0003,Tablet,Electronics,Central,1,27586.12,0.15,Net Banking
+ORD01044,17/03/2024,CUST0185,Divya Malhotra,B0040,AI Fundamentals,Books,South,1,643.41,0.2,Debit Card
+ORD01376,17-Aug-2023,CUST0078,Aditya Verma,C0017,Leggings,Clothing,South,,2878.75,0.15,Cash on Delivery
+ORD00803,04-01-2023,CUST0143,Rekha Kumar,S&F0042,Resistance Bands,Sports & Fitness, Central,3,3023.43,0,Cash on Delivery
+ORD01486,04-19-2024,CUST0187,Nikhil Patel,G0058,Honey 500g,Groceries,east,9,803.0,0.2,UPI
+ORD00495,21-Mar-2023,CUST0112,Meera Singh,S&F0047,Badminton Racket,Sports & Fitness,Central,6,2792.64,0.25,Debit Card
+ORD00590,24/01/2024,CUST0273,Suresh Nair,C0015,Jacket,Clothing,East,-7,608.87,0.25,UPI
+ORD01102,2024-07-04,CUST0189,Aditya Mehta,G0053,Mustard Oil 1L,GROCERIES,EAST,1,263.57,0,UPI
+ORD00185,08/04/2023,CUST0170,Sneha Nair,B0037,Power BI Guide,Books,North,9,314.36,0,Debit Card
+ORD01345,2024-06-03,CUST0051,,H&K0022,Pressure Cooker,Home & Kitchen, North ,2,5891.56,0.1,Cash on Delivery
+ORD00293,20/09/2024,CUST0174,Nikhil Reddy,B0039,Database Design,Books,Central,8,873.84,0,Net Banking
+ORD01170,2024-05-04,CUST0180,Karan Pandey,H&K0028,Curtain Pair,Home&Kitchen,East,5,1185.39,0.05,Credit Card
+ORD01356,11-24-2023,CUST0257,Vijay Chopra,C0020,Dupatta,Clothing,East,9,3168.41,0.25,Credit Card
+ORD01214,12-22-2023,CUST0161,  Ajay Patel  ,E0007,Power Bank,Electronics,East,5,9569.93,0,Credit Card
+ORD00366,10-27-2024,CUST0068,Rahul Nair,S&F0046,Football,Sports & Fitness,Central,3,2487.55,0.15,Credit Card
+ORD00232,02/10/2023,CUST0109,Vivaan Banerjee,B0032,Python Crash Course,Books,North,6,806.79,0.1,UPI
+ORD01025,24-Aug-2023,CUST0275,Vijay Sharma,G0053,Mustard Oil 1L,Groceries,Central,7,263.57,0,Cash on Delivery
+ORD00473,2023-05-03,CUST0142,Aarav Singh,B0038,Excel Mastery,Books,North,7,578.94,0.05,Credit Card
+ORD01101,11-Jan-2023,CUST0025,Deepa Rao,G0053,Mustard Oil 1L,Groceries,South ,3,263.57,0,UPI
+ORD01394,2023-11-27,CUST0132,Sanjay Das,E0009,Webcam,Electronics,South,9,39593.85,0.15,Cash on Delivery
+ORD00289,20-Sep-2023,CUST0035,Sneha Pandey,H&K0023,Non-Stick Pan,Home & Kitchen,East,2,13655.01,0,Credit Card
+ORD01108,2023-11-17,CUST0271,Aarav Agarwal,B0033,Business Analytics,Books,East,5,427.88,0.25,Debit Card
+ORD00777,2024-10-24,CUST0051,Ritika Reddy,E0010,Monitor,Electronics,North,6,46373.18,0.15,Debit Card
+ORD00241,03-15-2024,CUST0197,Ritika Chopra,H&K0023,Non-Stick Pan,Home & Kitchen,South,6,13655.01,0,Debit Card
+ORD00450,06-Jun-2024,CUST0167,Rohit Rao,S&F0044,Skipping Rope,Sports & Fitness,East,8,8624.15,0.25,Credit Card
+ORD00911,30-Jan-2024,CUST0030,Divya Iyer,S&F0042,Resistance Bands,SPORTS & FITNESS,East,7,3023.43,0.05,Debit Card
+ORD00896,2024-10-17,CUST0196,Deepa Sharma,B0033,Business Analytics,Books,North,4,427.88,0,Debit Card
+ORD00869,04/08/2024,CUST0079,Aditya Verma,H&K0022,Pressure Cooker,Home & Kitchen,EAST,10,5891.56,0.2,Net Banking
+ORD00745,2024-10-05,CUST0246,Anjali Nair,H&K0030,Wall Clock,Home & Kitchen,East,5,1758.73,0,UPI
+ORD00818,11-22-2023,CUST0259,Aarav Chopra,G0052,Toor Dal 1kg,Groceries,West,6,159.04,0.1,Net Banking
+ORD01290,30/08/2023,CUST0042,Suresh Mehta,C0012,Women's Kurti,Clothing,South,4,928.29,0.2,Credit Card
+ORD00672,07-Dec-2024,CUST0287,Kavya Pillai,B0040,AI Fundamentals,Books,east,9,643.41,0,Net Banking
+ORD00788,03-03-2023,CUST0057,Sneha Kumar,S&F0047,Badminton Racket,Sports,East,6,2792.64,0.1,Cash on Delivery
+ORD00870,2023-04-22,CUST0097,Aditya Mehta,B0031,Data Science Handbook,Books,,6,950.87,0.25,UPI
+ORD00161,04-Jan-2023,CUST0115,Rohit Pandey,G0054,Whole Wheat Flour 5kg,Groceries,Central,1,191.54,0.1,Net Banking
+ORD01207,26-Apr-2024,CUST0284,Amit Das,S&F0046,Football,sports & fitness,Central,2,2487.55,0,Credit Card
+ORD00107,11-29-2024,CUST0045,Priya Gupta,G0052,Toor Dal 1kg,Groceries,West,6,159.04,0.15,Credit Card
+ORD00207,08-17-2024,CUST0266,Kavya Reddy,B0036,Statistics Textbook,Books,South,10,729.59,0.05,Net Banking
+ORD00404,28/11/2023,CUST0021,Sunita Joshi,S&F0042,Resistance Bands,Sports & Fitness,North,2,3023.43,0.1,UPI
+ORD01017,03-13-2024,CUST0013,Kavya Kumar,C0015,Jacket,Clothing,South,7,608.87,0,UPI
+ORD01366,05/06/2023,CUST0212,Pooja Das,G0053,Mustard Oil 1L,Groceries,North,3,263.57,0.1,Cash on Delivery
+ORD01425,12-16-2024,CUST0167,Rohit Rao,H&K0030,Wall Clock,Home & Kitchen,East,5,1758.73,0,Debit Card
+ORD01148,31-Jan-2024,CUST0141,Anjali Chopra,H&K0026,Dinner Set, Home & Kitchen,Central,2,6603.8,0.25,Net Banking
+ORD01222,20-Jul-2023,CUST0113,Ravi Pandey,S&F0044,Skipping Rope,Sports & Fitness,Central,5,8624.15,0.25,Debit Card
+ORD00786,07-07-2024,CUST0065,Swati Patel,B0034,SQL Pocket Guide,Books,Central,5,235.25,0.05,Credit Card
+ORD00960,17/01/2024,CUST0099,Sneha Iyer,S&F0046,Football,Sports & Fitness,North,10,2487.55,0,Net Banking
+ORD00361,2024-04-06,CUST0064,Aditya Patel,S&F0050,Water Bottle,Sports & Fitness,WEST,-8,8078.28,0,Net Banking
+ORD00605,2024-11-29,CUST0184,Deepa Reddy,H&K0022,Pressure Cooker,Home & Kitchen,West,5,5891.56,0.2,Credit Card
+ORD01020,03-11-2024,CUST0093,Rahul Nair,S&F0044,Skipping Rope,Sports & Fitness,WEST,3,8624.15,0.1,Cash on Delivery
+ORD00536,26/09/2024,CUST0281,Arjun Mehta,C0018,Sports Shorts,Clothings,,9,2197.64,0.05,Credit Card
+ORD01054,20-Dec-2024,CUST0249,Arjun Singh,C0014,Formal Shirt,CLOTHING,Central,8,4755.8,0,UPI
+ORD01444,07-Sep-2024,CUST0100,Rahul Iyer,C0016,Saree,Clothing,North,3,1391.32,0,Credit Card
+ORD00430,2023-07-19,CUST0116,Neha Reddy,B0039,Database Design,Books,East,8,873.84,0.2,Cash on Delivery
+ORD00199,10-28-2024,CUST0172,Neha Das,H&K0028,Curtain Pair,Home & Kitchen,South,10,1185.39,0,UPI
+ORD00521,23-Mar-2023,CUST0014,Ritika Reddy,H&K0023,Non-Stick Pan,Home & Kitchen,North,8,13655.01,0,Cash on Delivery
+ORD00901,2024-03-28,CUST0165,Rahul Pandey,C0012,Women's Kurti,Clothing,east,1,928.29,0,Net Banking
+ORD00877,12-Aug-2024,CUST0236,Pooja Reddy,H&K0030,Wall Clock,Home & Kitchen,West,1,1758.73,0,UPI
+ORD01407,19/01/2024,CUST0272,Rahul Agarwal,C0011,Men's T-Shirt,Clothing,South,3,3494.96,0,Debit Card
+ORD01442,05-Jul-2024,CUST0232,Deepa Chopra,C0020,Dupatta,Clothings,South,5,3168.41,0.15,Debit Card
+ORD00543,25-Jan-2023,CUST0001,Deepa Singh,E0008,USB Hub,Electronics,North,8,5694.8,0,Debit Card
+ORD01310,07-Sep-2023,CUST0264,Mohit Das,B0035,Machine Learning A-Z,Books,West,1,401.86,0.15,Cash on Delivery
+ORD00195,28/03/2023,CUST0199,Vivaan Das,S&F0050,Water Bottle,Sports & Fitness,South,9,8078.28,0.05,Cash on Delivery
+ORD00838,10-28-2024,CUST0052,Arjun Chopra,H&K0022,Pressure Cooker,Home & Kitchen,south,1,5891.56,0.25,Cash on Delivery
+ORD00224,31/03/2023,CUST0179,Rohit Iyer,G0056,Almonds 500g,Groceries,South,8,185.12,0,Debit Card
+ORD00964,06-25-2024,CUST0251,Nikhil Iyer,E0007,Power Bank,Electronics,West,6,9569.93,0.1,Cash on Delivery
+ORD00345,22-May-2023,CUST0005,Sunita Chopra,G0055,Green Tea 100g,Groceries,North,3,302.35,0.15,UPI
+ORD00452,18-Nov-2023,CUST0176,Neha Pillai,C0015,Jacket,Clothing,West,6,608.87,0.1,UPI
+ORD00106,06/05/2023,CUST0252,Anjali Joshi,C0013,Jeans,Clothing,North,3,4093.48,0,Net Banking
+ORD01263,14/09/2023,CUST0251,Nikhil Iyer,S&F0045,Cricket Bat,SPORTS & FITNESS,West,2,897.56,0.2,UPI
+ORD01061,06-04-2023,CUST0163,Nikhil Das,E0001,Smartphone,electronic,East,8,23104.98,0,Net Banking
+ORD01003,2023-08-18,CUST0061,Aarav Singh,C0011,Men's T-Shirt,Clothing,East,1,3494.96,0.05,UPI
+ORD00781,28/03/2023,CUST0265,Divya Chopra,E0005,Earphones,Electronics,Central,6,20572.03,0.15,Net Banking
+ORD00634,2024-05-06,CUST0047,Meera Tiwari,E0002,Laptop,Electronics,West,5,38557.78,0,Net Banking
+ORD00385,2024-11-20,CUST0009,Anjali Das,H&K0025,Air Fryer,Home & Kitchen,West,2,8951.32,0,Cash on Delivery
+ORD00315,29/01/2023,CUST0047,Meera Tiwari,C0019,Winter Coat,Clothing,West,7,3061.41,0,Debit Card
+ORD01246,05-20-2024,CUST0120,Pooja Patel,E0004,Smartwatch,Electronics, North ,5,77257.06,0.2,UPI
+ORD01343,2023-08-18,CUST0159,Ravi Sharma,C0014,Formal Shirt,Clothing,South,3,4755.8,0.1,Cash on Delivery
+ORD01187,13-Sep-2023,CUST0141,Anjali Chopra,E0006,Bluetooth Speaker, Electronics,Central,9,69006.98,0.1,UPI
+ORD01309,30/10/2024,CUST0132,Sanjay Das,S&F0047,Badminton Racket,Sports & Fitness,South,2,2792.64,0.2,Credit Card
+ORD00920,17-Dec-2023,CUST0142,,E0005,Earphones,Electronics,north,1,20572.03,0.05,Net Banking
+ORD01295,21/03/2023,CUST0204,Swati Banerjee,G0059,Olive Oil 500ml,GROCERIES,West,4,615.29,0,Net Banking
+ORD00455,2023-02-25,CUST0243,Karan Kumar,B0036,Statistics Textbook, Books,South,1,729.59,0.2,Cash on Delivery
+ORD01383,11/09/2024,CUST0251,Nikhil Iyer,S&F0048,Cycling Helmet,Sports & Fitness,West ,6,7954.23,0.15,Net Banking
+ORD00084,2023-04-16,CUST0284,Amit Das,G0060,Oats 1kg,Groceries,Central,9,833.03,0,UPI
+ORD01179,22/03/2023,CUST0249,Arjun Singh,C0018,Sports Shorts,Clothing,Central,4,-2197.64,0,Cash on Delivery
+ORD00972,2024-07-01,CUST0218,Swati Chopra,S&F0045,Cricket Bat,Sports & Fitness,West,6,897.56,0.05,Cash on Delivery
+ORD01172,13-Mar-2024,CUST0221,Amit Sharma,S&F0045,Cricket Bat,SPORTS & FITNESS,East,,897.56,0,Credit Card
+ORD00968,2023-10-10,CUST0258,Aditya Banerjee,C0019,Winter Coat,Clothing,East,7,3061.41,0.05,UPI
+ORD01188,10-30-2024,CUST0129,Nikhil Das,G0051,Basmati Rice 5kg,Groceries,East,10,237.93,0,Credit Card
+ORD00446,10-07-2024,CUST0256,Mohit Verma,E0009,Webcam,Electronics,East,9,39593.85,0.15,Net Banking
+ORD00774,16-Nov-2024,CUST0264,Mohit Das,B0039,Database Design,Books,West,2,873.84,0,Net Banking
+ORD01228,14-Dec-2024,CUST0059,Ritika Banerjee,H&K0023,Non-Stick Pan,Home & Kitchen,North,7,13655.01,0,Net Banking
+ORD01087,29-Oct-2023,CUST0283,  Nikhil Pandey  ,S&F0042,Resistance Bands,Sports & Fitness,East,8,3023.43,0.25,Net Banking
+ORD01169,2024-07-18,CUST0042,Suresh Mehta,G0057,Cashews 250g,GROCERIES,South,8,106.66,0,UPI
+ORD01318,19/11/2023,CUST0156,Ajay Verma,C0019,Winter Coat,Clothing,West,8,3061.41,0.25,Credit Card
+ORD01012,2024-06-23,CUST0207,  Divya Nair  ,E0007,Power Bank,Electronics,south,3,9569.93,0,Cash on Delivery
+ORD00625,2024-02-27,CUST0051,Ritika Reddy,C0016,Saree,Clothing,North,4,1391.32,0.2,Debit Card
+ORD00170,01-15-2024,CUST0231,Sunita Sharma,G0055,Green Tea 100g,Groceries,North,2,302.35,0.05,Credit Card
+ORD01327,06-07-2024,CUST0200,Gaurav Singh,B0036,Statistics Textbook,Books,West,4,729.59,0,Net Banking
+ORD00709,21/03/2024,CUST0154,Mohit Mehta,G0055,Green Tea 100g,Groceries,East,7,302.35,0.15,Credit Card
+ORD00227,01-Oct-2023,CUST0149,Suresh Das,B0037,Power BI Guide,Books,West,9,314.36,0,Debit Card
+ORD00713,07-Mar-2023,CUST0153,Rahul Reddy,G0056,Almonds 500g,Groceries,West,7,185.12,0.15,Credit Card
+ORD01175,25/12/2023,CUST0023,,H&K0021,Mixer Grinder,Home & Kitchen,North,10,11702.7,0.05,UPI
+ORD01226,2024-05-07,CUST0183,Rohit Pandey,B0035,Machine Learning A-Z,Books,Central,5,401.86,0,Debit Card
+ORD00603,04-Jan-2023,CUST0201,Priya Malhotra,B0037,Power BI Guide,Books,Central,9,314.36,0.25,Net Banking
+ORD00878,19/09/2024,CUST0153,Rahul Reddy,H&K0026,Dinner Set,Home & Kitchen,West,3,6603.8,0.2,Debit Card
+ORD00277,28/04/2024,CUST0144,Vivaan Rao,E0004,Smartwatch,Electronics, Central,9,77257.06,0.15,Cash on Delivery
+ORD01333,2024-02-14,CUST0021,Sunita Joshi,H&K0024,Water Purifier, Home & Kitchen,North,9,4671.09,0.25,Net Banking
+ORD00165,10-24-2023,CUST0072,,B0033,Business Analytics,Books,West,4,427.88,0.15,Cash on Delivery
+ORD00018,03-Dec-2023,CUST0042,Suresh Mehta,G0055,Green Tea 100g,Groceries,south,9,302.35,0.2,UPI
+ORD00209,26-May-2023,CUST0060,Karan Reddy,G0054,Whole Wheat Flour 5kg,Groceries,West,6,191.54,0.1,UPI
+ORD00975,05-01-2023,CUST0277,Sanjay Chopra,G0055,Green Tea 100g,Groceries,West ,5,302.35,,Net Banking
+ORD00176,09-Sep-2023,CUST0292,Sanjay Pandey,G0054,Whole Wheat Flour 5kg,Groceries,Central,8,191.54,0.15,UPI
+ORD01406,06-27-2024,CUST0289,Pooja Singh,G0056,Almonds 500g,Groceries,Central,9,185.12,0,Cash on Delivery
+ORD01492,11-11-2023,CUST0078,Aditya Verma,C0014,Formal Shirt,Clothing,South,2,4755.8,0.15,Cash on Delivery
+ORD00024,10/03/2024,CUST0154,Mohit Mehta,S&F0041,Yoga Mat,Sports & Fitness,East,5,519.87,0.25,UPI
+ORD01163,05-01-2023,CUST0153,Rahul Reddy,E0007,Power Bank, Electronics,West,8,9569.93,0.05,Credit Card
+ORD00243,03/09/2023,CUST0028,Karan Gupta,G0051,Basmati Rice 5kg,Groceries,Central,8,237.93,0.2,Credit Card
+ORD00363,29-Jan-2024,CUST0165,Rahul Pandey,B0033,Business Analytics,Books,East,,427.88,0.05,UPI
+ORD00274,14/10/2023,CUST0032,Nikhil Reddy,E0006,Bluetooth Speaker,Electronics,North,7,69006.98,0,Net Banking
+ORD00226,26/12/2023,CUST0031,Gaurav Das,B0037,Power BI Guide,Books,South,9,314.36,0.1,Cash on Delivery
+ORD01291,03-May-2024,CUST0192,Amit Tiwari,E0001,Smartphone,Electronics,North,3,23104.98,0.15,Credit Card
+ORD01409,06-18-2024,CUST0152,Rekha Chopra,H&K0025,Air Fryer, Home & Kitchen,NORTH,7,8951.32,0.25,Net Banking
+ORD00840,06/09/2023,CUST0228,  Swati Malhotra  ,C0012,Women's Kurti,Clothing,South,3,928.29,0,Credit Card
+ORD00292,18-Apr-2023,CUST0164,Aarav Singh,C0017,Leggings,Clothing,east,2,2878.75,0.15,Debit Card
+ORD00592,10-29-2024,CUST0222,Arjun Iyer,B0040,AI Fundamentals,Books,West,5,643.41,0.15,UPI
+ORD01191,03-27-2024,CUST0161,Ajay Patel,E0005,Earphones,Electronics, East,3,20572.03,0.1,UPI
+ORD01400,04-07-2024,CUST0296,  Arjun Sharma  ,H&K0026,Dinner Set,Home & Kitchen,CENTRAL,4,6603.8,0.25,Cash on Delivery
+ORD01300,10-11-2024,CUST0133,Kavya Pillai,S&F0048,Cycling Helmet,Sports & Fitness,Central,2,7954.23,0.25,Cash on Delivery
+ORD01412,24/05/2023,CUST0116,Neha Reddy,C0018,Sports Shorts,Clothing,EAST,7,2197.64,0,Cash on Delivery
+ORD01491,01-09-2023,CUST0044,Ritika Verma,E0002,Laptop,Electronics,North,1,38557.78,0.15,Credit Card
+ORD00927,03-14-2024,CUST0042,Suresh Mehta,H&K0023,Non-Stick Pan,Home & Kitchen,South,8,13655.01,0,Net Banking
+ORD00434,12-19-2024,CUST0113,Ravi Pandey,S&F0044,Skipping Rope,Sports & Fitness,CENTRAL,4,8624.15,0.15,Net Banking
+ORD00099,26/03/2023,CUST0266,Kavya Reddy,C0018,Sports Shorts,Clothing,South,7,2197.64,0,Net Banking
+ORD00717,11-30-2024,CUST0217,Rohit Verma,B0031,Data Science Handbook,Books,South,4,950.87,0.1,Debit Card
+ORD01433,2023-08-20,CUST0113,Ravi Pandey,C0016,Saree,Clothing,Central,8,1391.32,0.05,Debit Card
+ORD00685,14-Jan-2023,CUST0189,Aditya Mehta,C0012,Women's Kurti,Clothing,East,8,928.29,0,Net Banking
+ORD01177,08-14-2023,CUST0183,Rohit Pandey,G0058,Honey 500g,Groceries,Central,8,803.0,0.1,UPI
+ORD00583,06-21-2023,CUST0151,Ajay Gupta,C0019,Winter Coat, clothing ,South,1,3061.41,0.1,Cash on Delivery
+ORD01293,01-Dec-2023,CUST0069,Ajay Tiwari,H&K0026,Dinner Set,Home & Kitchen,West,5,,0.2,Cash on Delivery
+ORD01474,14/09/2023,CUST0175,Pooja Singh,G0056,Almonds 500g,Groceries,EAST,3,185.12,0.15,Net Banking
+ORD00988,05-04-2023,CUST0077,Sunita Mehta,C0015,Jacket,Clothing,North,3,608.87,0.2,Credit Card
+ORD00056,16/11/2023,CUST0081,Kavya Agarwal,H&K0024,Water Purifier,Home & Kitchen,South,6,4671.09,0,Credit Card
+ORD00633,01-13-2023,CUST0286,Pooja Rao,S&F0049,Running Shoes,Sports & Fitness,West,7,5979.94,0.05,Debit Card
+ORD00126,2024-04-06,CUST0198,Rahul Banerjee,B0033,Business Analytics,books,West,-9,427.88,0.1,Cash on Delivery
+ORD01174,2023-02-16,CUST0275,Vijay Sharma,B0037,Power BI Guide,BOOKS,Central,1,314.36,0.05,Credit Card
+ORD00144,29-Jun-2023,CUST0020,Swati Tiwari,G0059,Olive Oil 500ml,Groceries,East,7,615.29,0,Credit Card
+ORD00782,10-18-2024,CUST0019,Aditya Das,S&F0043,Dumbbell Set,Sports & Fitness,East,3,2970.64,0,Cash on Delivery
+ORD00653,2023-05-31,CUST0294,  Swati Joshi  ,S&F0043,Dumbbell Set,Sports & Fitness,East,,2970.64,0.25,UPI
+ORD01109,08/04/2024,CUST0187,Nikhil Patel,H&K0025,Air Fryer,HOME & KITCHEN,East,10,8951.32,0.05,Net Banking
+ORD00448,12-09-2023,CUST0231,Sunita Sharma,S&F0048,Cycling Helmet,Sports & Fitness,North,5,7954.23,0.15,UPI
+ORD00488,17-Apr-2023,CUST0219,Rekha Pandey,G0057,Cashews 250g,Groceries,North,3,106.66,0,Cash on Delivery
+ORD00111,27/11/2024,CUST0231,Sunita Sharma,H&K0030,Wall Clock,Home & Kitchen, North ,9,1758.73,0.15,Debit Card
+ORD00668,26/10/2023,CUST0025,Deepa Rao,C0019,Winter Coat,Clothing,South,9,3061.41,0,Cash on Delivery
+ORD00438,01-07-2023,CUST0253,Sunita Mehta,B0040,AI Fundamentals,Books,North,9,643.41,0,Net Banking
+ORD01340,13-Jan-2023,CUST0076,Sunita Das,B0038,Excel Mastery,Books,South,5,578.94,0.15,Cash on Delivery
+ORD01347,30/09/2023,CUST0021,Sunita Joshi,B0039,Database Design,Books,North,9,873.84,0.1,Credit Card
+ORD00880,05/10/2024,CUST0141,Anjali Chopra,G0057,Cashews 250g,Groceries,Central,9,106.66,0.1,Credit Card
+ORD00431,2023-03-16,CUST0055,Gaurav Singh,B0036,Statistics Textbook,Books,East,9,729.59,,UPI
+ORD01385,01-05-2024,CUST0052,Arjun Chopra,H&K0023,Non-Stick Pan,Home & Kitchen,South,-5,13655.01,0,Net Banking
+ORD00762,30-Mar-2023,CUST0276,Sneha Patel,C0013,Jeans,Clothing,south,5,4093.48,0.25,Debit Card
+ORD00284,11/06/2023,CUST0166,Vivaan Singh,E0009,Webcam,Electronics,Central,7,39593.85,0.25,UPI
+ORD00601,2023-09-23,CUST0227,Pooja Iyer,S&F0046,Football,Sports & Fitness,South,2,2487.55,0,Credit Card
+ORD00943,25/02/2023,CUST0298,Vivaan Das,G0056,Almonds 500g,Groceries,East,5,185.12,0.25,Debit Card
+ORD00507,28-Jul-2023,CUST0276,Sneha Patel,C0014,Formal Shirt,Clothing,South,9,4755.8,0.1,Cash on Delivery
+ORD01395,09/05/2023,CUST0293,  Karan Pillai  ,C0013,Jeans,Clothing,North,4,4093.48,0,Debit Card
+ORD00873,2023-12-01,CUST0006,Aarav Patel,C0011,Men's T-Shirt, clothing ,South,7,3494.96,0.2,Debit Card
+ORD00797,05-01-2023,CUST0268,Rekha Malhotra,E0010,Monitor,Electronics,south,6,46373.18,0.1,UPI
+ORD01111,01-Oct-2023,CUST0236,Pooja Reddy,C0012,Women's Kurti,Clothing,West ,1,-928.29,0.25,Cash on Delivery
+ORD00691,07-Nov-2023,CUST0168,Rohit Tiwari,E0010,Monitor,Electronics,Central,10,46373.18,0,Credit Card
+ORD00564,24/06/2023,CUST0237,Kavya Chopra,G0055,Green Tea 100g,Groceries,East,5,302.35,0.15,Cash on Delivery
+ORD00868,2024-12-08,CUST0207,Divya Nair,S&F0049,Running Shoes,Sports & Fitness,south,9,5979.94,0.1,UPI
+ORD01301,25-Apr-2023,CUST0274,Kavya Tiwari,H&K0024,Water Purifier,Home & Kitchen,east,3,4671.09,0.2,Cash on Delivery
+ORD01264,03-10-2024,CUST0178,Vijay Kumar,S&F0047,Badminton Racket,Sports & Fitness,South,4,2792.64,0.05,Net Banking
+ORD01016,01-22-2023,CUST0279,Deepa Agarwal,E0008,USB Hub,electronic,west,1,5694.8,0,Cash on Delivery
+ORD01452,09-29-2024,CUST0228,Swati Malhotra,E0002,Laptop,ELECTRONICS,South,1,38557.78,0,UPI
+ORD00987,15/03/2024,CUST0127,Swati Das,S&F0043,Dumbbell Set,Sports & Fitness,East,4,2970.64,0.25,Credit Card
+ORD00687,18-Feb-2024,CUST0103,Nikhil Agarwal,B0039,Database Design,Books,South,2,873.84,0.05,Net Banking
+ORD00551,01/09/2023,CUST0045,Priya Gupta,B0032,Python Crash Course,Books,West,6,806.79,0.25,UPI
+ORD01206,12-Aug-2024,CUST0259,Aarav Chopra,E0010,Monitor,electronics,West,8,46373.18,0.05,Debit Card
+ORD00582,04-09-2024,CUST0006,Aarav Patel,B0031,Data Science Handbook,Books,South,9,950.87,0.25,Cash on Delivery
+ORD00658,2023-12-26,CUST0146,Priya Verma,H&K0023,Non-Stick Pan,Home & Kitchen,East,5,13655.01,0.25,Cash on Delivery
+ORD01032,24/04/2023,CUST0007,Ravi Banerjee,C0019,Winter Coat,Clothing,CENTRAL,3,3061.41,0,Credit Card
+ORD00402,10-May-2024,CUST0075,Aditya Reddy,S&F0048,Cycling Helmet,Sports & Fitness,North,6,7954.23,0,Debit Card
+ORD01260,06-07-2024,CUST0027,Nikhil Nair,E0009,Webcam,Electronics,North,8,39593.85,0.2,Net Banking
+ORD00306,04-13-2023,CUST0299,Anjali Kumar,S&F0049,Running Shoes,Sports & Fitness,West,2,5979.94,0,UPI
+ORD00844,12-10-2024,CUST0240,Suresh Mehta,B0039,Database Design,Books,North,6,873.84,0.15,Cash on Delivery
+ORD00865,08-28-2023,CUST0108,Neha Banerjee,B0031,Data Science Handbook,Books,South,9,950.87,0.25,Net Banking
+ORD00871,06/12/2024,CUST0091,Sneha Joshi,E0003,Tablet,Electronics,Central,10,27586.12,0.25,Credit Card
+ORD00640,2023-10-01,CUST0165,Rahul Pandey,H&K0023,Non-Stick Pan, Home & Kitchen,East,9,13655.01,0.2,UPI
+ORD00211,18/12/2023,CUST0059,Ritika Banerjee,E0002,Laptop,Electronics,North,2,38557.78,0,Debit Card
+ORD01083,2023-11-02,CUST0083,Sunita Agarwal,C0012,Women's Kurti,Clothings,South,1,928.29,0,Cash on Delivery
+ORD01096,09-Oct-2023,CUST0256,Mohit Verma,E0003,Tablet,Electronics,East,7,27586.12,0,Credit Card
+ORD00899,2024-10-21,CUST0143,Rekha Kumar,H&K0021,Mixer Grinder,Home & Kitchen,Central,1,11702.7,0.2,UPI
+ORD01081,21-Mar-2023,CUST0093,Rahul Nair,E0006,Bluetooth Speaker,electronics,West,8,69006.98,0.15,Debit Card
+ORD00533,2023-11-13,CUST0215,Aditya Chopra,C0020,Dupatta,Clothing,West,8,3168.41,0.1,Debit Card
+ORD00596,15/10/2024,CUST0112,Meera Singh,B0039,Database Design,Books,Central,2,873.84,0,Credit Card
+ORD00474,2023-04-02,CUST0080,Aditya Banerjee,H&K0024,Water Purifier,Home & Kitchen,South,4,4671.09,0,Net Banking
+ORD01316,05-25-2024,CUST0237,Kavya Chopra,G0055,Green Tea 100g,Groceries,East,4,302.35,0,Net Banking
+ORD00727,22-Jan-2023,CUST0293,Karan Pillai,C0015,Jacket,Clothing,North,1,608.87,0.05,Credit Card
+ORD01213,02-Jul-2023,CUST0197,Ritika Chopra,H&K0021,Mixer Grinder,Home & Kitchen,South,-3,11702.7,0,Debit Card
+ORD00556,07-25-2023,CUST0108,Neha Banerjee,H&K0021,Mixer Grinder,Home & Kitchen,South,4,11702.7,0.1,UPI
+ORD00734,12-29-2023,CUST0242,  Ravi Joshi  ,G0059,Olive Oil 500ml,Groceries,North,10,615.29,0,Credit Card
+ORD00195,28/03/2023,CUST0199,Vivaan Das,S&F0050,Water Bottle,Sports & Fitness,South,9,8078.28,0.05,Cash on Delivery
+ORD00890,01/12/2023,CUST0056,Swati Banerjee,G0053,Mustard Oil 1L,Groceries,Central,6,263.57,0.05,Cash on Delivery
+ORD01429,02/06/2024,CUST0159,Ravi Sharma,G0059,Olive Oil 500ml,Groceries,South,9,615.29,0.1,Cash on Delivery
+ORD01391,28-May-2023,CUST0018,Vijay Singh,S&F0048,Cycling Helmet,Sports & Fitness,West,7,7954.23,0,Cash on Delivery
+ORD00193,16-May-2023,CUST0139,Ritika Kumar,E0007,Power Bank,Electronics,East,2,9569.93,0,Net Banking
+ORD00435,06/04/2023,CUST0128,Karan Banerjee,C0019,Winter Coat,Clothing,North,7,3061.41,0.15,Credit Card
+ORD00613,19/04/2023,CUST0033,Ravi Verma,G0053,Mustard Oil 1L,groceries,East,2,263.57,0.25,Cash on Delivery
+ORD01322,07-Jan-2024,CUST0143,Rekha Kumar,H&K0021,Mixer Grinder,Home & Kitchen,Central,2,11702.7,0.15,Cash on Delivery
+ORD01205,05-22-2023,CUST0300,  Ananya Sharma  ,S&F0043,Dumbbell Set,Sports & Fitness,CENTRAL,10,2970.64,0.1,UPI
+ORD01066,30/06/2023,CUST0172,Neha Das,E0008,USB Hub,Electronics,South,8,5694.8,0.2,UPI
+ORD00531,07/01/2024,CUST0231,Sunita Sharma,S&F0041,Yoga Mat,Sports & Fitness,North,2,519.87,0.2,Cash on Delivery
+ORD00344,2024-11-24,CUST0149,Suresh Das,H&K0024,Water Purifier,Home & Kitchen,West,6,4671.09,0.2,Credit Card
+ORD00197,20-Mar-2023,CUST0248,Sanjay Singh,G0051,Basmati Rice 5kg,Groceries,South,6,237.93,0.1,Debit Card
+ORD01136,05-22-2023,CUST0224,Rekha Mehta,E0007,Power Bank,Electronics,West,9,9569.93,0.25,UPI
+ORD01092,09-09-2023,CUST0096,Vivaan Das,H&K0023,Non-Stick Pan, Home & Kitchen,NORTH,2,13655.01,0.05,UPI
+ORD01437,05-Jul-2024,CUST0127,Swati Das,G0051,Basmati Rice 5kg,Groceries, East,10,237.93,0,Credit Card
+ORD01209,2023-12-11,CUST0151,Ajay Gupta,E0008,USB Hub,Electronics,South,6,5694.8,0,Credit Card
+ORD01157,2024-10-08,CUST0192,Amit Tiwari,B0039,Database Design,Books,North,1,873.84,0,UPI
+ORD00332,2024-12-11,CUST0128,Karan Banerjee,C0015,Jacket,Clothing,North,6,608.87,0.1,Debit Card
+ORD00321,11-24-2023,CUST0207,Divya Nair,S&F0043,Dumbbell Set,Sports & Fitness,South,3,2970.64,0,Net Banking
+ORD00234,07-27-2023,CUST0001,Deepa Singh,H&K0028,Curtain Pair, Home & Kitchen,North,3,1185.39,0.1,Debit Card
+ORD00903,22/07/2023,CUST0085,Sneha Singh,S&F0047,Badminton Racket,Sports & Fitness,North,4,2792.64,0.2,Debit Card
+ORD00609,06-30-2024,CUST0158,Suresh Pillai,B0032,Python Crash Course, Books,south,8,806.79,0,Credit Card
+ORD01035,21-Mar-2023,CUST0287,Kavya Pillai,B0039,Database Design,Books,East,8,873.84,0.25,UPI
+ORD00278,30-Jun-2024,CUST0124,Priya Rao,C0018,Sports Shorts,Clothing,North,1,2197.64,0.05,Cash on Delivery
+ORD00275,10-Jul-2024,CUST0128,Karan Banerjee,S&F0041,Yoga Mat,Sports & Fitness,North,1,519.87,0.2,UPI
+ORD00645,07-13-2023,CUST0011,Kavya Sharma,C0019,Winter Coat,Clothing,South,2,3061.41,0,Debit Card
+ORD00258,11-08-2023,CUST0150,Karan Kumar,B0037,Power BI Guide,Books,South,10,314.36,0.05,Net Banking
+ORD00065,2023-12-14,CUST0159,,S&F0048,Cycling Helmet,Sports & Fitness,South ,4,7954.23,0.15,Debit Card
+ORD00946,11-Jun-2024,CUST0027,  Nikhil Nair  ,E0008,USB Hub,Electronics,NORTH,6,5694.8,0.2,Debit Card
+ORD00632,2024-03-11,CUST0259,Aarav Chopra,E0003,Tablet,Electronics,West,9,27586.12,0.2,Net Banking
+ORD00897,14/03/2024,CUST0159,Ravi Sharma,C0016,Saree,Clothing,South,4,1391.32,0,Credit Card
+ORD00546,29-Jun-2023,CUST0015,Aditya Iyer,G0054,Whole Wheat Flour 5kg,Groceries,North,4,191.54,0.15,UPI
+ORD00351,2024-11-10,CUST0247,Rahul Tiwari,H&K0023,Non-Stick Pan,Home&Kitchen,Central,7,13655.01,0,Cash on Delivery
+ORD00502,2024-09-22,CUST0101,Meera Nair,B0036,Statistics Textbook,Books,West,9,729.59,0.05,Debit Card
+ORD00094,12-07-2023,CUST0298,Vivaan Das,S&F0048,Cycling Helmet,Sports & Fitness,East,3,7954.23,0,UPI
+ORD00940,02-23-2023,CUST0116,Neha Reddy,S&F0045,Cricket Bat,Sports & Fitness,East,3,897.56,0.25,Net Banking
+ORD00937,08-13-2023,CUST0152,Rekha Chopra,G0054,Whole Wheat Flour 5kg, Groceries,North,8,191.54,0.25,Debit Card
+ORD00941,15-Jul-2024,CUST0082,Vijay Kumar,E0002,Laptop,Electronics,Central,7,38557.78,0.15,Net Banking
+ORD00588,10-14-2024,CUST0226,Amit Sharma,S&F0047,Badminton Racket,SPORTS & FITNESS,West,3,2792.64,0.05,Cash on Delivery
+ORD00708,02-Aug-2024,CUST0223,Vijay Das,G0060,Oats 1kg,groceries,Central,1,833.03,0.05,UPI
+ORD00748,22-Jan-2023,CUST0205,Swati Das,E0006,Bluetooth Speaker,Electronics,West,4,69006.98,0,Net Banking
+ORD00791,2023-04-11,CUST0185,Divya Malhotra,H&K0030,Wall Clock,HOME & KITCHEN,South,3,1758.73,0.2,Net Banking
+ORD00994,01-05-2024,CUST0067,Nikhil Agarwal,H&K0022,Pressure Cooker,Home & Kitchen,Central,6,5891.56,0.15,Debit Card
+ORD01423,01-27-2023,CUST0222,Arjun Iyer,S&F0043,Dumbbell Set,sports,West,4,2970.64,0,Credit Card
+ORD00959,05-27-2023,CUST0218,Swati Chopra,S&F0045,Cricket Bat,Sports & Fitness,West,9,897.56,0.05,Credit Card
+ORD00524,29-Nov-2023,CUST0251,Nikhil Iyer,S&F0045,Cricket Bat,Sports & Fitness,West,8,897.56,0.05,Net Banking
+ORD01313,12/10/2024,CUST0237,Kavya Chopra,B0039,Database Design,BOOKS,East,6,873.84,0,Debit Card
+ORD00316,29-Oct-2024,CUST0106,Vivaan Reddy,C0018,Sports Shorts,Clothing,North,,2197.64,0,Credit Card
+ORD01314,30-Dec-2024,CUST0148,Sneha Mehta,S&F0047,Badminton Racket,Sports & Fitness,North,10,2792.64,0.25,Cash on Delivery
+ORD01129,24-Oct-2023,CUST0077,Sunita Mehta,B0034,SQL Pocket Guide,Books,North,10,235.25,0,UPI
+ORD00905,19-Mar-2024,CUST0259,Aarav Chopra,B0040,AI Fundamentals,Books,WEST,3,643.41,0.25,Credit Card
+ORD01342,21-Jun-2024,CUST0087,  Rohit Chopra  ,G0056,Almonds 500g,groceries,West,8,185.12,0,Net Banking
+ORD00350,2024-08-13,CUST0269,  Ritika Malhotra  ,S&F0050,Water Bottle,Sports & Fitness,Central,10,8078.28,0.05,UPI
+ORD00666,2024-08-12,CUST0192,Amit Tiwari,B0033,Business Analytics,BOOKS,North,1,427.88,0.1,Debit Card
+ORD00476,03-25-2024,CUST0178,Vijay Kumar,G0052,Toor Dal 1kg,Groceries,South,4,159.04,0,Net Banking
+ORD00288,2024-10-13,CUST0164,Aarav Singh,C0011,Men's T-Shirt,Clothing,East,2,3494.96,0.15,Net Banking
+ORD00403,15-Nov-2024,CUST0120,Pooja Patel,E0003,Tablet,Electronics,North,4,27586.12,0.15,Net Banking
+ORD00285,11-12-2024,CUST0183,Rohit Pandey,C0015,Jacket,Clothing,Central,10,,0,Net Banking
+ORD01220,2023-03-17,CUST0263,Deepa Nair,S&F0044,Skipping Rope,Sports & Fitness,Central,6,8624.15,0,Net Banking
+ORD00790,05-24-2023,CUST0294,Swati Joshi,S&F0044,Skipping Rope,Sports & Fitness,East,7,8624.15,0.05,Credit Card
+ORD01095,10-23-2024,CUST0039,Sanjay Das,B0037,Power BI Guide,Books,CENTRAL,7,314.36,0.2,UPI
+ORD00749,02/11/2023,CUST0079,Aditya Verma,E0008,USB Hub,Electronics,EAST,8,5694.8,0.2,UPI
+ORD01280,17/12/2023,CUST0148,Sneha Mehta,C0014,Formal Shirt,Clothing,North,9,4755.8,0.1,Credit Card
+ORD01121,18/01/2023,CUST0057,Sneha Kumar,E0003,Tablet,Electronics,East,10,27586.12,0.1,Debit Card
+ORD00068,01/08/2024,CUST0230,Gaurav Iyer,S&F0044,Skipping Rope,Sports & Fitness,Central,10,8624.15,0.15,UPI
+ORD01258,2024-09-22,CUST0142,Aarav Singh,G0052,Toor Dal 1kg,Groceries,North,8,159.04,0.05,Debit Card
+ORD01370,02-19-2023,CUST0250,Aarav Pillai,G0052,Toor Dal 1kg,GROCERIES,Central,9,159.04,0,Cash on Delivery
+ORD00615,04/05/2023,CUST0172,  Neha Das  ,E0005,Earphones,Electronics,South,5,20572.03,0,Net Banking
+ORD01198,09-15-2024,CUST0014,Ritika Reddy,E0007,Power Bank,Electronics,North,4,9569.93,0.15,Cash on Delivery
+ORD01130,2023-02-11,CUST0008,,H&K0030,Wall Clock, Home & Kitchen,SOUTH,4,1758.73,0.1,Cash on Delivery
+ORD00510,21/04/2023,CUST0185,Divya Malhotra,G0056,Almonds 500g,Groceries,South,1,185.12,0.1,Net Banking
+ORD00295,2024-02-07,CUST0050,Nikhil Das,E0004,Smartwatch,Electronics,East,10,-77257.06,0.25,Debit Card
+ORD01230,02-05-2024,CUST0163,Nikhil Das,H&K0027,Bedsheet Set,Home & Kitchen,East,8,8658.85,0.2,Net Banking
+ORD00614,04/05/2023,CUST0206,Rekha Gupta,H&K0021,Mixer Grinder,Home & Kitchen,West,10,11702.7,0,UPI
+ORD00939,21/01/2024,CUST0150,,S&F0046,Football,Sports & Fitness,South,1,2487.55,0.15,Debit Card
+ORD01375,22-Jan-2023,CUST0222,Arjun Iyer,G0057,Cashews 250g,groceries,West,7,106.66,0.1,Credit Card
+ORD01093,12-03-2023,CUST0006,Aarav Patel,S&F0046,Football,Sports & Fitness,South,4,2487.55,0.25,Cash on Delivery
+ORD01273,06-27-2023,CUST0259,Aarav Chopra,H&K0027,Bedsheet Set,HOME & KITCHEN,West,1,8658.85,0.1,UPI
+ORD00291,2024-12-04,CUST0296,Arjun Sharma,S&F0042,Resistance Bands,Sports & Fitness,central,4,3023.43,0,Net Banking
+ORD01057,08-Oct-2023,CUST0073,Rekha Banerjee,E0005,Earphones,Electronics,West,7,20572.03,0,UPI
+ORD00990,11-Dec-2023,CUST0119,Nikhil Pillai,C0015,Jacket,Clothing,West,7,608.87,0.25,Credit Card
+ORD00849,28/06/2023,CUST0135,Nikhil Nair,S&F0047,Badminton Racket,SPORTS & FITNESS,Central,6,2792.64,0.05,Debit Card
+ORD00747,26/01/2024,CUST0281,Arjun Mehta,B0039,Database Design,Books,West,2,873.84,0.2,UPI
+ORD00947,2024-12-05,CUST0251,Nikhil Iyer,C0020,Dupatta,Clothing,West,10,3168.41,0,Net Banking
+ORD01030,31/05/2023,CUST0081,Kavya Agarwal,E0002,Laptop,electronic,south,6,38557.78,0,Credit Card
+ORD00461,10/01/2023,CUST0245,Sunita Joshi,C0020,Dupatta,Clothing,West,7,3168.41,0.1,Cash on Delivery
+ORD01449,01-29-2024,CUST0003,Ravi Kumar,H&K0021,Mixer Grinder,Home & Kitchen,,5,11702.7,0,Cash on Delivery
+ORD01190,2024-07-23,CUST0246,Anjali Nair,S&F0041,Yoga Mat,Sports & Fitness,East,4,519.87,0.2,Credit Card
+ORD00688,07-Oct-2023,CUST0298,Vivaan Das,B0038,Excel Mastery,Books,,7,578.94,0.15,Net Banking
+ORD01028,2023-08-04,CUST0216,Pooja Das,C0016,Saree,Clothing,West,4,1391.32,0,Debit Card
+ORD00917,02/03/2024,CUST0214,Meera Kumar,B0034,SQL Pocket Guide,Books,South,5,235.25,0.2,Debit Card
+ORD00405,15-Sep-2023,CUST0040,Kavya Pandey,B0034,SQL Pocket Guide,Books,West,-7,235.25,,Cash on Delivery
+ORD00329,07/04/2024,CUST0030,Divya Iyer,E0001,Smartphone,Electronics,East,5,23104.98,0.05,Debit Card
+ORD00044,2024-11-05,CUST0023,Aditya Mehta,S&F0047,Badminton Racket,sports,North,9,2792.64,0.1,Net Banking
+ORD00443,08-Jul-2023,CUST0176,Neha Pillai,H&K0024,Water Purifier,Home & Kitchen,West,8,4671.09,0.2,Debit Card
+ORD00779,06-Oct-2024,CUST0213,Priya Kumar,H&K0024,Water Purifier,Home & Kitchen,,4,4671.09,0,Cash on Delivery
+ORD00417,26/01/2024,CUST0247,Rahul Tiwari,G0051,Basmati Rice 5kg,Groceries,Central,6,237.93,0,Net Banking
+ORD00269,13/01/2023,CUST0072,Nikhil Rao,E0008,USB Hub,Electronics,West,1,5694.8,0.05,Debit Card
+ORD01146,13/10/2024,CUST0222,Arjun Iyer,E0010,Monitor,Electronics,West,1,46373.18,0,Debit Card
+ORD01197,02-01-2023,CUST0151,Ajay Gupta,B0040,AI Fundamentals,Books,South,3,643.41,0.15,Credit Card
+ORD01462,06-04-2024,CUST0223,Vijay Das,S&F0048,Cycling Helmet,Sports & Fitness,central,9,7954.23,0,Cash on Delivery
+ORD00793,28-Sep-2023,CUST0203,Ritika Malhotra,G0056,Almonds 500g,Groceries,Central,10,185.12,,Net Banking
+ORD01439,2024-08-28,CUST0225,Ravi Nair,B0032,Python Crash Course,Books,West,7,806.79,0,Debit Card
+ORD00253,2023-06-11,CUST0086,Nikhil Chopra,H&K0024,Water Purifier,Home & Kitchen,East,5,4671.09,0,Cash on Delivery
+ORD00852,23-Jan-2024,CUST0099,Sneha Iyer,B0035,Machine Learning A-Z,Books,North,6,401.86,0.15,Cash on Delivery
+ORD01329,08/09/2023,CUST0237,Kavya Chopra,H&K0030,Wall Clock,Home & Kitchen,East,10,1758.73,0.25,Debit Card
+ORD00075,2024-11-03,CUST0130,Gaurav Singh,S&F0047,Badminton Racket,Sports & Fitness,SOUTH,10,2792.64,0,UPI
+ORD00526,09-Sep-2023,CUST0022,Vivaan Mehta,G0057,Cashews 250g,Groceries,East,9,106.66,0.2,Credit Card
+ORD00760,2023-11-06,CUST0203,Ritika Malhotra,G0052,Toor Dal 1kg,Groceries,Central,2,159.04,0,Debit Card
+ORD00070,21-Oct-2023,CUST0030,Divya Iyer,H&K0024,Water Purifier,Home & Kitchen,East,2,4671.09,0,Cash on Delivery
+ORD00149,28-Nov-2023,CUST0072,Nikhil Rao,B0031,Data Science Handbook,Books,West,4,950.87,0,UPI
+ORD01089,2024-04-01,CUST0250,Aarav Pillai,H&K0028,Curtain Pair,Home & Kitchen,Central,7,1185.39,0.1,UPI
+ORD01320,23-Jan-2024,CUST0276,Sneha Patel,E0009,Webcam,Electronics,South,10,39593.85,0,Credit Card
+ORD01196,01-Dec-2023,CUST0074,Ananya Mehta,E0002,Laptop,Electronics,South,10,38557.78,0.15,UPI
+ORD00150,08-19-2024,CUST0169,Ananya Iyer,C0020,Dupatta,Clothing,central,10,3168.41,0,UPI
+ORD00073,09-16-2024,CUST0269,Ritika Malhotra,B0034,SQL Pocket Guide,Books,Central,3,235.25,0.15,UPI
+ORD00555,04-23-2024,CUST0045,Priya Gupta,H&K0022,Pressure Cooker, Home & Kitchen,West,1,5891.56,0,Cash on Delivery
+ORD00643,10/10/2023,CUST0056,Swati Banerjee,C0011,Men's T-Shirt,Clothing,Central,2,3494.96,0,Net Banking
+ORD00649,01/09/2023,CUST0079,Aditya Verma,C0011,Men's T-Shirt,Clothing,East,2,3494.96,0,UPI
+ORD00567,21/03/2024,CUST0221,Amit Sharma,G0051,Basmati Rice 5kg,Groceries,East,10,237.93,0.15,Cash on Delivery
+ORD00907,07-May-2024,CUST0288,Ravi Singh,B0039,Database Design,Books,South,-2,873.84,0.15,Debit Card
+ORD01145,29-Aug-2023,CUST0248,Sanjay Singh,C0012,Women's Kurti,Clothing,South,9,928.29,0.1,Cash on Delivery
+ORD00102,27/05/2023,CUST0082,Vijay Kumar,E0002,Laptop, Electronics,Central,10,38557.78,0.25,Credit Card
+ORD01182,27/01/2024,CUST0254,Anjali Pillai,E0002,Laptop,Electronics,Central,7,38557.78,0.25,Credit Card
+ORD01339,14/09/2024,CUST0066,Ritika Kumar,E0010,Monitor,ELECTRONICS,South,5,46373.18,0.2,UPI
+ORD01424,17/09/2023,CUST0234,Vivaan Nair,G0055,Green Tea 100g,Groceries,,6,302.35,0.15,UPI
+ORD01186,16/06/2023,CUST0266,Kavya Reddy,C0017,Leggings,Clothing,South,7,2878.75,0.25,Debit Card
+ORD00680,04-Jul-2024,CUST0145,Vijay Kumar,C0011,Men's T-Shirt,Clothing,West,1,3494.96,0,Debit Card
+ORD00194,04-02-2023,CUST0053,Divya Sharma,E0002,Laptop,Electronics,EAST,6,38557.78,0,Cash on Delivery
+ORD01216,22/06/2023,CUST0261,Deepa Malhotra,S&F0049,Running Shoes,Sports,South,1,5979.94,0,Cash on Delivery
+ORD00492,06/11/2023,CUST0266,Kavya Reddy,E0009,Webcam,Electronics,South ,1,39593.85,0.1,Debit Card
+ORD00842,14/06/2024,CUST0189,Aditya Mehta,E0001,Smartphone,Electronics,East,10,23104.98,0,Credit Card
+ORD01368,01-05-2024,CUST0161,Ajay Patel,G0055,Green Tea 100g,Groceries,East,8,302.35,0.05,Debit Card
+ORD00813,22-Jul-2024,CUST0052,Arjun Chopra,C0016,Saree,Clothing,South,3,1391.32,0.1,Cash on Delivery
+ORD01317,08/10/2024,CUST0293,Karan Pillai,E0006,Bluetooth Speaker,Electronics,North,8,69006.98,0.15,Credit Card
+ORD00010,27-Apr-2023,CUST0048,Neha Nair,C0015,Jacket,Clothing,Central,8,608.87,0,Debit Card
+ORD00544,10-14-2024,CUST0287,Kavya Pillai,G0052,Toor Dal 1kg,Groceries,EAST,4,159.04,0,Debit Card
+ORD00900,30/07/2023,CUST0176,Neha Pillai,C0016,Saree,Clothing,West,9,1391.32,0,Debit Card
+ORD00273,02-Jun-2023,CUST0144,Vivaan Rao,H&K0029,Storage Box,Home & Kitchen,Central,1,14413.6,0.05,UPI
+ORD01078,03/09/2023,CUST0184,Deepa Reddy,C0012,Women's Kurti,Clothing,West,4,928.29,0.1,Debit Card
+ORD00837,05-Sep-2024,CUST0211,Ravi Nair,C0015,Jacket,Clothing,East,10,608.87,0,Net Banking
+ORD01287,30/01/2023,CUST0206,Rekha Gupta,B0038,Excel Mastery,Books,West,3,578.94,0,UPI
+ORD00013,02-Nov-2023,CUST0002,Sanjay Nair,C0019,Winter Coat,Clothing,South,-10,3061.41,0.25,Debit Card
+ORD00523,18/11/2024,CUST0212,Pooja Das,C0015,Jacket,Clothing,North,4,608.87,0.05,Credit Card
+ORD01131,15/09/2023,CUST0001,Deepa Singh,E0004,Smartwatch,Electronics,North,3,77257.06,0.15,UPI
+ORD00381,2023-03-26,CUST0165,Rahul Pandey,B0033,Business Analytics,Books,East,2,427.88,,Cash on Delivery
+ORD00012,05-20-2023,CUST0261,Deepa Malhotra,S&F0048,Cycling Helmet,Sports & Fitness,South,2,7954.23,0.1,Net Banking
+ORD01232,2024-10-02,CUST0275,  Vijay Sharma  ,C0014,Formal Shirt,Clothing,CENTRAL,2,4755.8,0.15,Debit Card
+ORD00825,20-Jul-2023,CUST0108,Neha Banerjee,E0001,Smartphone,Electronics,South,7,23104.98,0,UPI
+ORD01050,2024-11-29,CUST0135,Nikhil Nair,G0057,Cashews 250g,Groceries,,1,106.66,0,Debit Card
+ORD00137,23-Oct-2023,CUST0153,Rahul Reddy,S&F0050,Water Bottle,Sports & Fitness,West,4,8078.28,0.25,UPI
+ORD01053,2024-03-19,CUST0204,Swati Banerjee,S&F0050,Water Bottle,Sports & Fitness,West,4,8078.28,0.2,UPI
+ORD00151,06-13-2023,CUST0239,Aarav Das,C0020,Dupatta,Clothing,North,7,3168.41,0.1,Credit Card
+ORD00208,12-20-2023,CUST0257,Vijay Chopra,E0010,Monitor,Electronics,East,1,46373.18,0.25,Credit Card
+ORD00238,04-15-2023,CUST0046,Karan Patel,S&F0047,Badminton Racket,sports & fitness,West,2,2792.64,0.15,UPI
+ORD01338,12-Jun-2023,CUST0158,Suresh Pillai,S&F0046,Football,Sports & Fitness,South,10,2487.55,0.1,Net Banking
+ORD01162,2023-03-10,CUST0071,Anjali Pillai,G0052,Toor Dal 1kg,Groceries,West ,8,159.04,0.2,Net Banking
+ORD00854,2023-10-14,CUST0028,Karan Gupta,S&F0041,Yoga Mat,Sports & Fitness,Central,3,519.87,0.25,Debit Card
+ORD00424,04-Apr-2023,CUST0003,Ravi Kumar,G0052,Toor Dal 1kg,GROCERIES,North,3,159.04,0.25,Cash on Delivery
+ORD00597,07-09-2023,CUST0290,Ritika Gupta,G0052,Toor Dal 1kg,Groceries,South,2,159.04,0,UPI
+ORD00190,06-Apr-2024,CUST0140,Rahul Malhotra,G0051,Basmati Rice 5kg,Groceries,Central,8,237.93,0.05,UPI
+ORD00673,23-Dec-2023,CUST0009,Anjali Das,B0031,Data Science Handbook,Books,West,5,950.87,0.15,Debit Card
+ORD01091,2024-09-10,CUST0210,Divya Patel,C0019,Winter Coat,Clothings,East,9,3061.41,0.15,Net Banking
+ORD00992,07-Nov-2024,CUST0001,Deepa Singh,E0004,Smartwatch,Electronics,North,6,77257.06,0.05,UPI
+ORD00820,10-Jan-2023,CUST0003,Ravi Kumar,G0058,Honey 500g,Groceries,North,3,803.0,0.2,Cash on Delivery
+ORD00826,29/11/2024,CUST0290,  Ritika Gupta  ,S&F0044,Skipping Rope,Sports & Fitness,South ,10,8624.15,0,Credit Card
+ORD00383,2024-04-15,CUST0079,Aditya Verma,E0002,Laptop, Electronics,East,6,38557.78,0,Credit Card
+ORD01141,21/08/2024,CUST0063,Vivaan Mehta,S&F0048,Cycling Helmet,Sports & Fitness,Central,9,7954.23,0,Debit Card
+ORD00676,2023-04-21,CUST0022,Vivaan Mehta,C0013,Jeans,Clothing,EAST,1,4093.48,0,Net Banking
+ORD00457,11-30-2023,CUST0183,Rohit Pandey,G0056,Almonds 500g,Groceries, Central,8,185.12,0.25,Cash on Delivery
+ORD00202,2024-04-17,CUST0282,Anjali Mehta,E0002,Laptop,Electronics,East,4,38557.78,0.25,UPI
+ORD00819,15/04/2024,CUST0175,Pooja Singh,C0014,Formal Shirt,Clothing,EAST,10,4755.8,0.15,Credit Card
+ORD00192,2024-02-03,CUST0079,Aditya Verma,S&F0048,Cycling Helmet,SPORTS & FITNESS,East,6,7954.23,0.15,Credit Card
+ORD01185,28-Feb-2023,CUST0219,Rekha Pandey,G0051,Basmati Rice 5kg,Groceries,North,2,237.93,0.2,UPI
+ORD01076,06/02/2024,CUST0296,Arjun Sharma,G0051,Basmati Rice 5kg,groceries,Central,5,237.93,0,UPI
+ORD01252,12-02-2024,CUST0149,Suresh Das,B0034,SQL Pocket Guide,Books,West,4,235.25,0.15,Cash on Delivery
+ORD01307,2024-09-24,CUST0235,Pooja Joshi,S&F0045,Cricket Bat,Sports & Fitness,West ,4,897.56,0.25,Credit Card
+ORD01022,10/03/2023,CUST0245,Sunita Joshi,G0053,Mustard Oil 1L,groceries,West,2,263.57,0.2,UPI
+ORD00141,15-Oct-2024,CUST0272,Rahul Agarwal,C0015,Jacket,Clothing,South,4,608.87,0,Credit Card
+ORD01484,04-08-2024,CUST0214,Meera Kumar,H&K0030,Wall Clock,Home & Kitchen,South,8,1758.73,0.2,Net Banking
+ORD00520,27/01/2023,CUST0068,Rahul Nair,C0012,Women's Kurti,Clothing,Central,10,928.29,0.1,Cash on Delivery
+ORD00411,31/07/2024,CUST0208,Swati Nair,B0039,Database Design,Books,Central,1,873.84,0.1,Credit Card
+ORD00955,30-Jun-2024,CUST0151,Ajay Gupta,S&F0043,Dumbbell Set,Sports & Fitness,South,8,2970.64,0,Cash on Delivery
+ORD01008,18/08/2024,CUST0138,Vivaan Sharma,C0014,Formal Shirt,Clothing,East,7,4755.8,0,Net Banking
+ORD00681,20-Apr-2023,CUST0226,Amit Sharma,S&F0044,Skipping Rope,Sports & Fitness,West,3,8624.15,0.15,Net Banking
+ORD00270,2024-08-23,CUST0044,Ritika Verma,B0038,Excel Mastery,Books,North,5,578.94,0,Credit Card
+ORD00090,29-Sep-2024,CUST0215,Aditya Chopra,S&F0041,Yoga Mat,Sports & Fitness,West ,8,519.87,0,Credit Card
+ORD00067,02-Nov-2024,CUST0079,Aditya Verma,S&F0049,Running Shoes,Sports & Fitness,East,2,5979.94,0,Net Banking
+ORD01036,2024-03-10,CUST0191,Aarav Verma,S&F0042,Resistance Bands,SPORTS & FITNESS,SOUTH,4,3023.43,0.1,Credit Card
+ORD01473,2024-05-30,CUST0022,Vivaan Mehta,S&F0043,Dumbbell Set,Sports & Fitness,,4,2970.64,0.05,UPI
+ORD00719,02-Dec-2024,CUST0186,Neha Agarwal,G0058,Honey 500g,GROCERIES,South,2,803.0,0.05,Net Banking
+ORD00571,07-20-2023,CUST0296,Arjun Sharma,H&K0029,Storage Box,Home & Kitchen,Central,4,14413.6,0.15,UPI
+ORD00447,04-12-2023,CUST0025,  Deepa Rao  ,H&K0026,Dinner Set,Home & Kitchen,South,3,6603.8,0,Debit Card
+ORD01067,2023-10-19,CUST0224,Rekha Mehta,H&K0025,Air Fryer,Home & Kitchen,West,7,8951.32,0.1,Cash on Delivery
+ORD01351,03-29-2024,CUST0058,,S&F0047,Badminton Racket,Sports & Fitness,Central,4,2792.64,0.25,Credit Card
+ORD01445,10-Aug-2024,CUST0049,Ajay Sharma,H&K0026,Dinner Set, Home & Kitchen,North,7,6603.8,0.2,Net Banking
+ORD01029,2023-01-27,CUST0194,Sneha Iyer,S&F0047,Badminton Racket,Sports & Fitness,West ,7,2792.64,0.15,Credit Card
+ORD00109,05/01/2024,CUST0253,Sunita Mehta,E0002,Laptop,Electronics,NORTH,9,38557.78,0.15,Net Banking
+ORD01373,16-Mar-2023,CUST0098,Rohit Agarwal,S&F0049,Running Shoes,Sports & Fitness,West,7,5979.94,0.1,Net Banking
+ORD00991,10-15-2023,CUST0138,Vivaan Sharma,H&K0024,Water Purifier,Home & Kitchen,East,6,4671.09,0.2,Debit Card
+ORD00378,2024-09-25,CUST0151,Ajay Gupta,C0014,Formal Shirt,Clothings,South,9,4755.8,0.25,Cash on Delivery
+ORD01094,09-08-2024,CUST0198,Rahul Banerjee,C0019,Winter Coat,Clothing,West,4,3061.41,0.05,Credit Card
+ORD00538,11-07-2024,CUST0146,  Priya Verma  ,B0040,AI Fundamentals,Books,EAST,10,643.41,0,Net Banking
+ORD00726,10-16-2023,CUST0168,Rohit Tiwari,G0052,Toor Dal 1kg,Groceries,Central,4,159.04,0,Net Banking
+ORD00022,08-20-2024,CUST0124,,B0032,Python Crash Course,Books,North,3,806.79,0.05,Net Banking
+ORD01167,29/07/2023,CUST0031,Gaurav Das,E0009,Webcam,Electronics,South,9,39593.85,0.15,Credit Card
+ORD01485,26/06/2024,CUST0069,Ajay Tiwari,S&F0047,Badminton Racket,Sports & Fitness,West,4,2792.64,0.05,Debit Card
+ORD01247,21-Feb-2024,CUST0290,Ritika Gupta,B0039,Database Design,Books,South,1,873.84,0.1,Debit Card
+ORD00376,2024-12-25,CUST0184,Deepa Reddy,E0005,Earphones,Electronics,West,6,20572.03,0.05,Debit Card
+ORD01184,09-26-2023,CUST0173,Suresh Chopra,G0060,Oats 1kg,Groceries,North,10,833.03,0.05,Credit Card
+ORD01354,23/11/2023,CUST0250,Aarav Pillai,E0001,Smartphone,Electronics,Central,9,23104.98,0.25,Net Banking
+ORD00025,01-26-2024,CUST0055,  Gaurav Singh  ,C0016,Saree,Clothing,East,10,1391.32,0.15,Cash on Delivery
+ORD01120,2024-11-26,CUST0040,Kavya Pandey,C0011,Men's T-Shirt,Clothing,West,1,3494.96,0.15,Net Banking
+ORD00620,26/06/2024,CUST0099,,E0008,USB Hub,Electronics,North,2,5694.8,0.15,Cash on Delivery
+ORD00759,11-04-2024,CUST0208,  Swati Nair  ,G0056,Almonds 500g,Groceries,Central,10,185.12,0.25,UPI
+ORD00136,05-10-2024,CUST0136,Amit Nair,B0040,AI Fundamentals,Books,North,4,643.41,0.05,UPI
+ORD01305,2023-02-06,CUST0153,Rahul Reddy,S&F0041,Yoga Mat,Sports & Fitness,West,10,519.87,0,UPI
+ORD00169,06-26-2024,CUST0214,Meera Kumar,B0036,Statistics Textbook,Books,South,3,729.59,0.2,Debit Card
+ORD00104,2024-02-12,CUST0272,Rahul Agarwal,H&K0024,Water Purifier,Home&Kitchen,South,6,4671.09,0.1,Debit Card
+ORD00119,2023-12-20,CUST0164,Aarav Singh,S&F0047,Badminton Racket,Sports & Fitness,East,7,2792.64,0,UPI
+ORD00979,04-26-2024,CUST0129,Nikhil Das,C0015,Jacket,Clothing,East,7,608.87,0.15,UPI
+ORD00828,18-Oct-2024,CUST0002,Sanjay Nair,H&K0028,Curtain Pair,Home & Kitchen,South,1,1185.39,0.15,Net Banking
+ORD01371,12-01-2023,CUST0259,Aarav Chopra,G0056,Almonds 500g,Groceries,West,9,185.12,0.25,UPI
+ORD00731,24-Nov-2024,CUST0145,Vijay Kumar,S&F0047,Badminton Racket,Sports & Fitness,WEST,4,2792.64,0.2,Debit Card
+ORD00235,10-26-2024,CUST0191,Aarav Verma,S&F0043,Dumbbell Set,Sports & Fitness,South,3,2970.64,0,Net Banking
+ORD01417,2024-11-11,CUST0186,Neha Agarwal,C0016,Saree,Clothing,South,8,1391.32,0.2,Net Banking
+ORD00598,11/10/2023,CUST0233,Ajay Malhotra,G0060,Oats 1kg,Groceries,South,7,833.03,0.15,UPI
+ORD01069,10-Oct-2024,CUST0279,Deepa Agarwal,E0007,Power Bank,Electronics,West,8,9569.93,0,UPI
+ORD00349,2024-05-14,CUST0067,Nikhil Agarwal,B0031,Data Science Handbook, Books,Central,2,950.87,0.2,Net Banking
+ORD00229,14-Aug-2024,CUST0251,Nikhil Iyer,E0010,Monitor,electronics,West,5,46373.18,0.2,Net Banking
+ORD00188,2024-07-07,CUST0200,Gaurav Singh,S&F0044,Skipping Rope,Sports & Fitness,West,6,8624.15,,Debit Card
+ORD00310,2024-03-29,CUST0154,Mohit Mehta,S&F0048,Cycling Helmet,Sports & Fitness,East,6,7954.23,0.1,Net Banking
+ORD00555,04-23-2024,CUST0045,Priya Gupta,H&K0022,Pressure Cooker, Home & Kitchen,West,1,5891.56,0,Cash on Delivery
+ORD01040,05-27-2024,CUST0145,Vijay Kumar,H&K0026,Dinner Set,Home & Kitchen,West,-4,6603.8,0.15,Net Banking
+ORD00792,01-Apr-2024,CUST0244,Priya Agarwal,C0014,Formal Shirt,Clothing,North,2,4755.8,0.15,Cash on Delivery
+ORD00181,2024-05-29,CUST0147,  Suresh Verma  ,E0002,Laptop,Electronics,East,7,38557.78,0,Credit Card
+ORD00904,07-May-2024,CUST0104,Sneha Pillai,C0018,Sports Shorts,Clothing,South,2,2197.64,0.15,Net Banking
+ORD00827,06-19-2024,CUST0117,Sneha Reddy,G0057,Cashews 250g,Groceries,South,5,106.66,0.05,Credit Card
+ORD01090,2024-01-18,CUST0291,Sneha Agarwal,H&K0023,Non-Stick Pan,Home & Kitchen,East,2,13655.01,0.25,Debit Card
+ORD01321,02-Jul-2023,CUST0293,Karan Pillai,C0019,Winter Coat,Clothing,North,3,3061.41,0.2,Cash on Delivery
+ORD00397,2023-05-24,CUST0144,Vivaan Rao,G0055,Green Tea 100g,Groceries,Central,9,302.35,0.05,UPI
+ORD00006,04-10-2024,CUST0282,Anjali Mehta,E0003,Tablet,electronic,East,2,27586.12,0.15,UPI
+ORD00256,2023-03-21,CUST0139,Ritika Kumar,G0053,Mustard Oil 1L,Groceries,East,10,263.57,0.15,Credit Card
+ORD00498,20/06/2024,CUST0028,Karan Gupta,C0020,Dupatta,Clothing,Central,,3168.41,0.15,Cash on Delivery
+ORD00494,08-19-2024,CUST0136,  Amit Nair  ,H&K0024,Water Purifier,HOME & KITCHEN,North,4,4671.09,0.05,UPI
+ORD00204,04-Apr-2024,CUST0194,Sneha Iyer,E0005,Earphones,Electronics,West,10,20572.03,0.25,Cash on Delivery
+ORD00079,23/06/2024,CUST0277,Sanjay Chopra,G0054,Whole Wheat Flour 5kg,Groceries,West,1,191.54,0.15,Cash on Delivery
+ORD00858,2023-06-10,CUST0194,Sneha Iyer,B0037,Power BI Guide,books,West,6,314.36,0.1,Cash on Delivery
+ORD00159,2024-01-27,CUST0216,Pooja Das,H&K0024,Water Purifier,Home & Kitchen,West,8,4671.09,0.2,Net Banking
+ORD01072,2024-02-29,CUST0136,Amit Nair,C0020,Dupatta,CLOTHING,North,4,3168.41,0,Net Banking
+ORD00113,15/06/2024,CUST0116,Neha Reddy,H&K0023,Non-Stick Pan,Home & Kitchen,East,5,13655.01,0,UPI
+ORD00437,2023-07-27,CUST0106,Vivaan Reddy,C0015,Jacket,clothing,North,4,608.87,0.15,Debit Card
+ORD00340,27-Sep-2023,CUST0103,Nikhil Agarwal,S&F0050,Water Bottle,Sports & Fitness,SOUTH,9,8078.28,0.05,UPI
+ORD00616,18-Aug-2024,CUST0225,Ravi Nair,C0016,Saree,Clothing,WEST,1,1391.32,0,Credit Card
+ORD01070,04-28-2023,CUST0283,Nikhil Pandey,H&K0025,Air Fryer,Home & Kitchen,East,4,8951.32,0.25,Credit Card
+ORD00041,2023-05-29,CUST0002,Sanjay Nair,C0018,Sports Shorts,Clothing,south,3,2197.64,0.1,Debit Card
+ORD01308,08-Jun-2024,CUST0052,Arjun Chopra,H&K0025,Air Fryer,Home & Kitchen,South,2,8951.32,0.15,UPI
+ORD00875,11-Aug-2024,CUST0082,Vijay Kumar,B0039,Database Design,Books,central,5,873.84,0.05,Cash on Delivery
+ORD00301,30-Aug-2023,CUST0244,Priya Agarwal,B0037,Power BI Guide,Books,North,8,314.36,0.1,Credit Card
+ORD01357,10/06/2023,CUST0080,Aditya Banerjee,H&K0021,Mixer Grinder,Home & Kitchen,South,4,11702.7,0.2,Debit Card
+ORD00179,2023-08-12,CUST0078,Aditya Verma,E0001,Smartphone,Electronics,South,,23104.98,0.25,UPI
+ORD01441,29/01/2023,CUST0130,Gaurav Singh,G0058,Honey 500g,Groceries,South,10,803.0,0.25,Net Banking
+ORD00530,10/04/2024,CUST0104,Sneha Pillai,G0057,Cashews 250g,Groceries,south,2,106.66,0.1,UPI
+ORD01004,17/05/2023,CUST0143,Rekha Kumar,G0060,Oats 1kg,Groceries,CENTRAL,5,833.03,0,Debit Card
+ORD01419,22-Aug-2024,CUST0249,Arjun Singh,C0016,Saree,Clothing, Central,8,1391.32,0.05,Cash on Delivery
+ORD00600,22-Oct-2024,CUST0202,Vijay Tiwari,C0012,Women's Kurti,Clothing,East,8,928.29,0,Debit Card
+ORD01014,13-Dec-2023,CUST0278,Vijay Mehta,S&F0048,Cycling Helmet,Sports & Fitness,West,2,7954.23,0.05,Debit Card
+ORD01116,07-Feb-2024,CUST0208,Swati Nair,H&K0026,Dinner Set,Home & Kitchen,Central,2,6603.8,0.05,UPI
+ORD00949,2023-01-24,CUST0261,Deepa Malhotra,C0015,Jacket,Clothing,South,10,608.87,0.25,UPI
+ORD01231,13-Oct-2024,CUST0113,Ravi Pandey,H&K0022,Pressure Cooker,Home & Kitchen,Central,1,5891.56,0.1,Net Banking
+ORD00549,02-Jun-2023,CUST0182,Arjun Pillai,E0005,Earphones,Electronics,South,5,20572.03,0,UPI
+ORD01303,05-16-2024,CUST0021,Sunita Joshi,E0008,USB Hub,Electronics,North,8,5694.8,0.15,Credit Card
+ORD01000,12-Feb-2024,CUST0098,Rohit Agarwal,S&F0048,Cycling Helmet,Sports & Fitness,West,8,7954.23,0,Debit Card
+ORD01390,2023-09-29,CUST0192,Amit Tiwari,G0059,Olive Oil 500ml,Groceries,North,10,615.29,0.15,Credit Card
+ORD00714,04-25-2023,CUST0072,Nikhil Rao,C0016,Saree,Clothing,West ,10,1391.32,0,Cash on Delivery
+ORD01079,24/09/2023,CUST0194,Sneha Iyer,S&F0050,Water Bottle,Sports & Fitness,West,1,8078.28,0.1,Credit Card
+ORD01107,01-30-2024,CUST0240,Suresh Mehta,G0053,Mustard Oil 1L,Groceries,North,4,263.57,0.25,Credit Card
+ORD00186,2023-10-05,CUST0291,Sneha Agarwal,B0031,Data Science Handbook,Books,East,1,950.87,0,UPI
+ORD00515,27/01/2024,CUST0071,Anjali Pillai,E0006,Bluetooth Speaker,Electronics,West,9,69006.98,0.05,Net Banking
+ORD01331,2024-11-24,CUST0017,Kavya Verma,S&F0044,Skipping Rope,Sports & Fitness,West,7,8624.15,0.25,Net Banking
+ORD00456,23/08/2023,CUST0200,Gaurav Singh,C0020,Dupatta,CLOTHING,West ,4,3168.41,0.1,Net Banking
+ORD01080,2023-04-16,CUST0297,Priya Nair,G0056,Almonds 500g,GROCERIES,North,2,185.12,0.25,Cash on Delivery
+ORD00029,30/10/2023,CUST0047,Meera Tiwari,G0059,Olive Oil 500ml, Groceries,West,6,615.29,0.2,Debit Card
+ORD00800,12/12/2023,CUST0290,Ritika Gupta,H&K0029,Storage Box,Home & Kitchen,South,7,14413.6,0.25,Cash on Delivery
+ORD00692,2024-05-31,CUST0255,,B0032,Python Crash Course,Books,CENTRAL,5,806.79,0.15,Cash on Delivery
+ORD00884,11/03/2023,CUST0249,Arjun Singh,H&K0030,Wall Clock,Home & Kitchen,Central,2,1758.73,0.05,Net Banking
+ORD01464,2024-01-26,CUST0008,Aarav Das,E0003,Tablet,Electronics,South,4,27586.12,0,UPI
+ORD00132,2024-11-28,CUST0195,Meera Mehta,E0010,Monitor,Electronics,South,4,46373.18,0,Cash on Delivery
+ORD00701,2024-02-04,CUST0194,Sneha Iyer,B0037,Power BI Guide,Books,,6,314.36,0,Net Banking
+ORD01496,21/01/2023,CUST0245,Sunita Joshi,C0011,Men's T-Shirt,Clothing,WEST,10,3494.96,0.15,Net Banking
+ORD00098,26-Mar-2024,CUST0205,Swati Das,S&F0048,Cycling Helmet,Sports & Fitness,West,7,7954.23,0.15,Debit Card
+ORD00421,07-28-2023,CUST0204,Swati Banerjee,S&F0049,Running Shoes,Sports & Fitness,West,7,5979.94,0.25,Debit Card
+ORD00629,15/10/2024,CUST0081,Kavya Agarwal,G0051,Basmati Rice 5kg, Groceries,South,10,237.93,0,Cash on Delivery
+ORD00222,06-07-2024,CUST0254,Anjali Pillai,B0036,Statistics Textbook,Books,Central,2,729.59,0,UPI
+ORD00790,05-24-2023,CUST0294,Swati Joshi,S&F0044,Skipping Rope,Sports & Fitness,East,7,8624.15,0.05,Credit Card
+ORD00876,02-13-2024,CUST0229,Karan Das,E0005,Earphones,Electronics,North,10,20572.03,0.05,Cash on Delivery
+ORD00721,04-Feb-2023,CUST0209,Amit Mehta,G0051,Basmati Rice 5kg,Groceries,East,5,237.93,0,Net Banking
+ORD01193,11-21-2023,CUST0226,Amit Sharma,B0038,Excel Mastery,Books,WEST,1,578.94,0.05,Credit Card
+ORD01360,03-Mar-2024,CUST0202,Vijay Tiwari,S&F0049,Running Shoes,Sports & Fitness,East,1,5979.94,0.2,Credit Card
+ORD01415,2023-10-06,CUST0175,  Pooja Singh  ,G0057,Cashews 250g,Groceries,East,1,106.66,0.2,UPI
+ORD00331,24/07/2023,CUST0020,  Swati Tiwari  ,B0035,Machine Learning A-Z,books,East,6,401.86,0,UPI
+ORD00036,24-Aug-2024,CUST0277,Sanjay Chopra,H&K0027,Bedsheet Set,Home & Kitchen,West,3,8658.85,0.2,Credit Card
+ORD01113,02-20-2023,CUST0190,Ravi Joshi,E0007,Power Bank,Electronics,South,7,9569.93,0.2,Debit Card
+ORD01156,03-06-2024,CUST0197,Ritika Chopra,S&F0049,Running Shoes,Sports,South,2,5979.94,0,Cash on Delivery
+ORD00248,01-Dec-2023,CUST0080,Aditya Banerjee,B0035,Machine Learning A-Z,Books,South,7,401.86,0,UPI
+ORD00346,17-Dec-2023,CUST0048,Neha Nair,H&K0024,Water Purifier,Home & Kitchen,Central,3,4671.09,0,Net Banking
+ORD00768,03-Jun-2024,CUST0225,Ravi Nair,C0015,Jacket,Clothings,West,4,608.87,0.15,Cash on Delivery
+ORD00389,2023-01-06,CUST0064,Aditya Patel,E0003,Tablet,Electronics,West,10,27586.12,0.2,Cash on Delivery
+ORD01289,19/06/2023,CUST0235,Pooja Joshi,H&K0026,Dinner Set,Home & Kitchen,West,8,6603.8,0,Debit Card
+ORD01106,24-Oct-2024,CUST0125,Rekha Mehta,S&F0043,Dumbbell Set,Sports,East,4,2970.64,0,Credit Card
+ORD00945,03-13-2024,CUST0076,Sunita Das,H&K0025,Air Fryer,Home & Kitchen,South,3,8951.32,0,Credit Card
+ORD00647,09-24-2023,CUST0157,Ravi Joshi,C0011,Men's T-Shirt,Clothing,WEST,4,3494.96,0.25,UPI
+ORD00733,08-06-2023,CUST0204,Swati Banerjee,S&F0044,Skipping Rope,Sports,west,7,8624.15,0.2,Cash on Delivery
+ORD00851,2024-01-17,CUST0123,Sneha Banerjee,H&K0024,Water Purifier,Home&Kitchen,East,3,4671.09,0.2,Credit Card
+ORD00742,2024-06-04,CUST0087,Rohit Chopra,S&F0048,Cycling Helmet,Sports & Fitness,West,5,7954.23,0.05,Cash on Delivery
+ORD00252,27-Sep-2023,CUST0269,Ritika Malhotra,E0005,Earphones,Electronics, Central,10,20572.03,0,Net Banking
+ORD00085,03-23-2024,CUST0263,Deepa Nair,E0010,Monitor,Electronics,Central,2,46373.18,0.05,Net Banking
+ORD00095,05-May-2024,CUST0238,Swati Patel,S&F0045,Cricket Bat,sports & fitness,west,3,897.56,0,Credit Card
+ORD01115,2023-02-24,CUST0113,Ravi Pandey,E0008,USB Hub,Electronics,Central,1,5694.8,0.1,Debit Card
+ORD00259,13-Jul-2024,CUST0101,Meera Nair,S&F0047,Badminton Racket,SPORTS & FITNESS,West,4,2792.64,0,Credit Card
+ORD00487,10-02-2024,CUST0128,Karan Banerjee,B0037,Power BI Guide,Books,North,3,314.36,0.2,Credit Card
+ORD00089,09-15-2024,CUST0077,Sunita Mehta,B0036,Statistics Textbook,Books,north,9,729.59,0.2,Credit Card
+ORD00928,08-Aug-2024,CUST0267,Swati Patel,G0057,Cashews 250g,Groceries,East,9,106.66,0,Debit Card
+ORD00778,01-07-2023,CUST0213,Priya Kumar,S&F0050,Water Bottle,Sports & Fitness,SOUTH,4,8078.28,0.25,UPI
+ORD00500,2023-05-16,CUST0202,Vijay Tiwari,E0010,Monitor,Electronics,East,6,46373.18,0,Net Banking
+ORD01270,07-18-2023,CUST0143,  Rekha Kumar  ,G0055,Green Tea 100g,Groceries,Central,10,302.35,0,UPI
+ORD01215,09-23-2023,CUST0087,Rohit Chopra,C0019,Winter Coat,CLOTHING,West,10,3061.41,0,Debit Card
+ORD01124,26/05/2023,CUST0113,Ravi Pandey,S&F0043,Dumbbell Set,Sports & Fitness,Central,6,2970.64,0.25,Credit Card
+ORD00503,04-26-2023,CUST0295,Ravi Rao,E0006,Bluetooth Speaker,Electronics,South,7,69006.98,0.2,UPI
+ORD00702,11-14-2024,CUST0255,Mohit Singh,B0033,Business Analytics,Books,Central,6,427.88,0,Cash on Delivery
+ORD01119,2023-01-14,CUST0234,  Vivaan Nair  ,E0010,Monitor,Electronics,West,8,46373.18,0.2,UPI
+ORD00902,2023-04-04,CUST0105,Vivaan Pandey,E0009,Webcam,Electronics,Central,3,39593.85,0.05,Debit Card
+ORD00636,08-Dec-2024,CUST0037,Rekha Malhotra,H&K0025,Air Fryer,Home & Kitchen,South,6,8951.32,0,UPI
+ORD00602,24-May-2024,CUST0229,Karan Das,E0002,Laptop,Electronics,North,3,38557.78,0,Credit Card
+ORD00706,16/02/2024,CUST0103,Nikhil Agarwal,H&K0027,Bedsheet Set,Home & Kitchen,South,5,8658.85,0.25,Cash on Delivery
+ORD01010,05-17-2024,CUST0097,Aditya Mehta,B0037,Power BI Guide,Books,South,3,314.36,0.1,Credit Card
+ORD00101,2023-12-28,CUST0229,Karan Das,E0003,Tablet,electronic,North,10,27586.12,0.2,UPI
+ORD00789,06/01/2023,CUST0294,Swati Joshi,S&F0048,Cycling Helmet,Sports & Fitness,East,8,7954.23,0.15,Debit Card
+ORD00552,2023-02-08,CUST0192,Amit Tiwari,G0051,Basmati Rice 5kg,Groceries,North,4,237.93,0,Net Banking
+ORD01388,24/09/2024,CUST0151,Ajay Gupta,H&K0024,Water Purifier,Home & Kitchen,South,7,4671.09,0,Net Banking
+ORD00393,07-18-2023,CUST0036,Sneha Agarwal,G0058,Honey 500g,Groceries,West,6,803.0,0.25,Net Banking
+ORD00817,04-02-2023,CUST0036,Sneha Agarwal,C0020,Dupatta,Clothing,West,7,3168.41,0,Debit Card
+ORD00882,15-Feb-2023,CUST0107,Vivaan Pandey,B0033,Business Analytics,Books,West,8,427.88,0,Credit Card
+ORD00485,2024-01-13,CUST0213,Priya Kumar,G0053,Mustard Oil 1L,Groceries,South,1,263.57,0.1,Cash on Delivery
+ORD00718,22/10/2024,CUST0158,Suresh Pillai,E0002,Laptop,Electronics,South,10,38557.78,0,Credit Card
+ORD00262,28/03/2023,CUST0191,Aarav Verma,H&K0030,Wall Clock,Home & Kitchen,South,10,1758.73,0,Cash on Delivery
+ORD00032,2024-07-24,CUST0204,Swati Banerjee,G0055,Green Tea 100g,Groceries,WEST,6,302.35,0,Net Banking
+ORD00360,2023-07-15,CUST0235,Pooja Joshi,G0053,Mustard Oil 1L,Groceries,West,6,263.57,0,Net Banking
+ORD01236,28/05/2024,CUST0270,Karan Iyer,E0007,Power Bank,Electronics, East,7,9569.93,0.25,Credit Card
+ORD00512,11-Sep-2023,CUST0012,Anjali Chopra,E0003,Tablet,Electronics,East,9,27586.12,0.1,UPI
+ORD00033,26-Jan-2024,CUST0135,Nikhil Nair,B0038,Excel Mastery, Books,Central,6,578.94,0,Debit Card
+ORD00504,09-Nov-2023,CUST0013,Kavya Kumar,S&F0050,Water Bottle,Sports & Fitness,South,3,8078.28,0.15,Cash on Delivery
+ORD00696,01-22-2024,CUST0254,Anjali Pillai,B0038,Excel Mastery, Books,CENTRAL,10,578.94,0.15,UPI
+ORD00043,2023-03-07,CUST0270,Karan Iyer,E0008,USB Hub,Electronics,East,8,5694.8,0.25,UPI
+ORD00608,06/02/2023,CUST0098,  Rohit Agarwal  ,E0009,Webcam,Electronics,West ,4,39593.85,0,Cash on Delivery
+ORD00630,29-Apr-2024,CUST0111,Karan Patel,B0038,Excel Mastery,Books,South,8,578.94,0.1,Credit Card
+ORD00651,05-Nov-2023,CUST0084,Mohit Agarwal,B0035,Machine Learning A-Z,Books,West,2,401.86,0,Net Banking
+ORD00490,28/11/2023,CUST0221,Amit Sharma,G0053,Mustard Oil 1L,Groceries,East,10,263.57,0.05,Cash on Delivery
+ORD00942,24-Jun-2024,CUST0201,Priya Malhotra,E0005,Earphones, Electronics,Central,5,20572.03,0.1,Debit Card
+ORD00604,2023-08-20,CUST0036,Sneha Agarwal,B0035,Machine Learning A-Z,Books,West,1,401.86,0.2,Net Banking
+ORD01200,2024-08-11,CUST0290,Ritika Gupta,B0033,Business Analytics,Books,South,9,427.88,0.2,Cash on Delivery
+ORD01211,05-Jun-2023,CUST0261,Deepa Malhotra,E0006,Bluetooth Speaker,Electronics,South,1,69006.98,0.15,Net Banking
+ORD00313,2024-01-13,CUST0102,Arjun Chopra,C0018,Sports Shorts,Clothing,Central,8,2197.64,0.2,Credit Card
+ORD00214,04-15-2023,CUST0033,Ravi Verma,B0037,Power BI Guide,Books, East,9,314.36,0,UPI
+ORD00384,22-Aug-2023,CUST0295,  Ravi Rao  ,G0053,Mustard Oil 1L,Groceries,South,5,263.57,0.2,Net Banking
+ORD00398,01/02/2023,CUST0260,Ananya Chopra,S&F0041,Yoga Mat,Sports & Fitness,East,10,519.87,0.2,Cash on Delivery
+ORD00352,05-22-2024,CUST0241,Ritika Verma,G0055,Green Tea 100g,Groceries,North,3,302.35,0,Net Banking
+ORD00308,10-Feb-2024,CUST0206,Rekha Gupta,E0003,Tablet,Electronics,West,6,27586.12,0.05,Credit Card
+ORD01212,04-10-2023,CUST0144,Vivaan Rao,S&F0050,Water Bottle,sports,Central,4,8078.28,0.1,Net Banking
+ORD00715,17-Nov-2023,CUST0063,Vivaan Mehta,S&F0050,Water Bottle,Sports & Fitness,central,6,8078.28,0.2,Debit Card
+ORD00011,09/05/2024,CUST0140,Rahul Malhotra,H&K0027,Bedsheet Set,Home & Kitchen,Central,8,8658.85,0.05,Net Banking
+ORD01428,12/12/2023,CUST0249,Arjun Singh,H&K0023,Non-Stick Pan,Home & Kitchen,,8,13655.01,0.15,Debit Card
+ORD00678,12/10/2023,CUST0047,Meera Tiwari,E0010,Monitor,Electronics,West,10,,0.15,UPI
+ORD00367,2024-06-30,CUST0214,Meera Kumar,S&F0044,Skipping Rope,sports & fitness,south,5,8624.15,0.2,Credit Card
+ORD01100,11-02-2023,CUST0025,Deepa Rao,H&K0026,Dinner Set,Home & Kitchen,south,8,6603.8,0.25,Credit Card
+ORD00433,2024-04-16,CUST0235,Pooja Joshi,S&F0044,Skipping Rope,Sports & Fitness,West,10,8624.15,0,Net Banking
+ORD00122,12-Nov-2023,CUST0256,Mohit Verma,G0057,Cashews 250g,Groceries,East,8,106.66,0,Credit Card
+ORD00974,01-24-2024,CUST0217,Rohit Verma,B0032,Python Crash Course,Books,South,3,806.79,0.15,Credit Card
+ORD00464,07-12-2023,CUST0138,Vivaan Sharma,H&K0027,Bedsheet Set,HOME & KITCHEN,East,2,8658.85,0,Debit Card
+ORD00260,02/01/2023,CUST0005,Sunita Chopra,H&K0022,Pressure Cooker,Home & Kitchen,North,7,5891.56,0.1,Credit Card
+ORD00069,2023-10-09,CUST0156,Ajay Verma,G0051,Basmati Rice 5kg,Groceries,West,10,237.93,0,UPI
+ORD01259,21-Sep-2024,CUST0047,Meera Tiwari,G0060,Oats 1kg,Groceries,West,3,833.03,0,Debit Card
+ORD00697,2024-08-20,CUST0179,Rohit Iyer,G0052,Toor Dal 1kg,Groceries,South,1,159.04,0.15,Net Banking
+ORD00795,2024-12-12,CUST0271,Aarav Agarwal,E0008,USB Hub,Electronics,East,4,5694.8,0.25,Net Banking
+ORD00848,04/01/2024,CUST0300,Ananya Sharma,G0059,Olive Oil 500ml,Groceries,Central,1,615.29,0,Debit Card
+ORD00191,2024-09-25,CUST0195,Meera Mehta,E0006,Bluetooth Speaker,Electronics,South,5,69006.98,0.05,Credit Card
+ORD01059,05-01-2024,CUST0215,Aditya Chopra,B0031,Data Science Handbook,Books,West,9,950.87,0,Net Banking
+ORD00124,03/07/2024,CUST0241,  Ritika Verma  ,C0019,Winter Coat,Clothing,North,1,3061.41,0,Net Banking
+ORD01086,09-Dec-2024,CUST0113,Ravi Pandey,E0006,Bluetooth Speaker,Electronics, Central,3,69006.98,0.1,UPI
+ORD01180,26-May-2023,CUST0063,Vivaan Mehta,H&K0024,Water Purifier,Home & Kitchen,central,1,4671.09,0.05,Net Banking
+ORD00034,2023-03-06,CUST0114,Vivaan Tiwari,S&F0042,Resistance Bands,Sports,North,8,3023.43,0.1,Net Banking
+ORD01201,04-28-2024,CUST0027,Nikhil Nair,B0039,Database Design,Books,North,9,873.84,0.25,UPI
+ORD00392,04-11-2023,CUST0035,Sneha Pandey,C0017,Leggings,CLOTHING, East,4,2878.75,0.25,UPI
+ORD00198,08-Nov-2023,CUST0055,Gaurav Singh,E0009,Webcam,Electronics,East,1,39593.85,0.2,UPI
+ORD01466,03-08-2024,CUST0133,Kavya Pillai,G0057,Cashews 250g,Groceries,CENTRAL,10,106.66,0.1,Debit Card
+ORD00621,24-Feb-2023,CUST0107,Vivaan Pandey,C0018,Sports Shorts,Clothing,West,4,2197.64,0,Debit Card
+ORD00832,05-06-2024,CUST0050,Nikhil Das,E0002,Laptop,Electronics,East,7,38557.78,0,Cash on Delivery
+ORD00496,08-Apr-2023,CUST0296,Arjun Sharma,G0053,Mustard Oil 1L,groceries,Central,10,263.57,0.1,Credit Card
+ORD00628,04-21-2024,CUST0057,Sneha Kumar,G0055,Green Tea 100g,Groceries,East,8,302.35,0.2,Debit Card
+ORD00148,09-17-2024,CUST0099,Sneha Iyer,C0012,Women's Kurti,clothing,North,7,928.29,0.2,Cash on Delivery
+ORD01382,2023-05-08,CUST0195,  Meera Mehta  ,B0038,Excel Mastery,Books,South,2,578.94,0,Cash on Delivery
+ORD01015,2023-12-06,CUST0084,Mohit Agarwal,C0020,Dupatta,Clothing,West,8,3168.41,,Debit Card
+ORD01363,06-May-2024,CUST0083,Sunita Agarwal,H&K0021,Mixer Grinder,Home & Kitchen,South,10,11702.7,0.25,Credit Card
+ORD01034,2024-01-22,CUST0048,Neha Nair,B0034,SQL Pocket Guide,Books,Central,3,235.25,0.05,Net Banking
+ORD00002,02-10-2023,CUST0042,Suresh Mehta,B0039,Database Design,books,South,7,873.84,0.15,Cash on Delivery
+ORD01114,2024-09-14,CUST0142,Aarav Singh,B0034,SQL Pocket Guide,Books,North,8,235.25,0.2,Credit Card
+ORD00319,2024-10-24,CUST0192,Amit Tiwari,B0036,Statistics Textbook,Books,North,10,729.59,0.1,UPI
+ORD00930,2024-11-06,CUST0109,Vivaan Banerjee,C0011,Men's T-Shirt,Clothing,North,2,3494.96,0,Net Banking
+ORD00463,09-27-2023,CUST0194,Sneha Iyer,C0015,Jacket,Clothing,West,2,608.87,0.2,Debit Card
+ORD00286,2023-01-02,CUST0091,Sneha Joshi,S&F0047,Badminton Racket,Sports & Fitness,Central,10,2792.64,0.2,Cash on Delivery
+ORD01454,2024-11-05,CUST0233,Ajay Malhotra,G0060,Oats 1kg,Groceries,south,9,833.03,0.2,Net Banking
+ORD00720,03/04/2023,CUST0131,Kavya Singh,C0020,Dupatta,Clothing,North,4,3168.41,0.1,Debit Card
+ORD01279,22/08/2024,CUST0088,,E0003,Tablet,Electronics,North,7,27586.12,0,Cash on Delivery
+ORD01229,2023-10-02,CUST0015,Aditya Iyer,C0019,Winter Coat,Clothing,North,9,3061.41,0.05,Net Banking
+ORD00809,2024-09-21,CUST0087,  Rohit Chopra  ,E0004,Smartwatch,Electronics,west,6,77257.06,0,Credit Card
+ORD01098,2024-06-30,CUST0207,Divya Nair,E0003,Tablet,electronics,South,9,27586.12,0,UPI
+ORD00667,17-Jun-2023,CUST0070,Sneha Das,H&K0023,Non-Stick Pan,Home & Kitchen,South,1,13655.01,0.1,UPI
+ORD00240,2024-02-26,CUST0078,Aditya Verma,G0059,Olive Oil 500ml,Groceries,south,10,615.29,0.25,Debit Card
+ORD01002,09/06/2024,CUST0005,  Sunita Chopra  ,G0057,Cashews 250g,Groceries,,8,106.66,0.1,UPI
+ORD01233,2024-12-22,CUST0047,Meera Tiwari,S&F0050,Water Bottle,Sports & Fitness,West,6,8078.28,0.15,Cash on Delivery
+ORD00465,2024-09-29,CUST0140,Rahul Malhotra,S&F0045,Cricket Bat,Sports & Fitness,Central,8,897.56,0.05,UPI
+ORD00338,2024-12-12,CUST0079,Aditya Verma,C0014,Formal Shirt,Clothing,East,1,4755.8,0.1,Net Banking
+ORD00522,30/04/2024,CUST0199,Vivaan Das,B0032,Python Crash Course,books,South,3,806.79,0,Debit Card
+ORD00009,01-30-2023,CUST0249,Arjun Singh,E0008,USB Hub,Electronics,Central,10,5694.8,0.05,Debit Card
+ORD00213,29/08/2024,CUST0102,Arjun Chopra,H&K0029,Storage Box,Home & Kitchen,Central,7,14413.6,0.2,Credit Card
+ORD01218,18/03/2024,CUST0062,Rekha Pillai,H&K0029,Storage Box,Home & Kitchen,South,8,14413.6,0.1,Credit Card
+ORD01027,23/04/2023,CUST0243,Karan Kumar,E0009,Webcam,Electronics,South ,1,39593.85,0.15,UPI
+ORD00230,2024-01-13,CUST0143,Rekha Kumar,S&F0045,Cricket Bat,Sports & Fitness,Central,8,897.56,0.25,UPI
+ORD00859,08-24-2023,CUST0266,Kavya Reddy,H&K0023,Non-Stick Pan,Home & Kitchen,South,10,13655.01,0,Net Banking
+ORD00168,04-Sep-2023,CUST0276,Sneha Patel,B0031,Data Science Handbook,Books,South,4,950.87,0.1,Debit Card
+ORD00812,01-30-2023,CUST0034,Meera Nair,B0031,Data Science Handbook,Books,North,7,950.87,0.05,Credit Card
+ORD01447,2024-10-24,CUST0117,Sneha Reddy,H&K0023,Non-Stick Pan,Home & Kitchen,South ,2,13655.01,,Net Banking
+ORD00286,2023-01-02,CUST0091,Sneha Joshi,S&F0047,Badminton Racket,Sports & Fitness,Central,10,2792.64,0.2,Cash on Delivery
+ORD01171,01-Dec-2024,CUST0195,Meera Mehta,S&F0044,Skipping Rope,Sports & Fitness,South,1,8624.15,0.25,Credit Card
+ORD00700,11-Jun-2024,CUST0217,Rohit Verma,B0037,Power BI Guide,Books,South,7,314.36,0.1,Credit Card
+ORD00298,09/07/2023,CUST0279,Deepa Agarwal,H&K0025,Air Fryer,Home & Kitchen,West,6,8951.32,0.2,UPI
+ORD01038,2024-10-15,CUST0283,  Nikhil Pandey  ,C0013,Jeans,Clothing,East,1,4093.48,0.05,UPI
+ORD01306,01-Jul-2024,CUST0090,Mohit Singh,E0006,Bluetooth Speaker,Electronics,South,2,69006.98,0,Debit Card
+ORD00088,2024-12-23,CUST0072,  Nikhil Rao  ,S&F0049,Running Shoes,Sports & Fitness,west,8,5979.94,0.25,Cash on Delivery
+ORD01248,17-Apr-2024,CUST0121,Divya Tiwari,H&K0021,Mixer Grinder,Home & Kitchen,Central,8,11702.7,0,Credit Card
+ORD00924,2024-04-12,CUST0052,  Arjun Chopra  ,E0001,Smartphone,Electronics,South,7,23104.98,0,Credit Card
+ORD00956,2024-07-05,CUST0181,Meera Das,B0039,Database Design,Books,North,9,873.84,0.05,Credit Card
+ORD00735,15/01/2024,CUST0203,Ritika Malhotra,S&F0043,Dumbbell Set,Sports & Fitness,Central,3,2970.64,0,Cash on Delivery
+ORD00682,18/11/2023,CUST0058,,S&F0049,Running Shoes,Sports & Fitness,Central,2,5979.94,0.25,Credit Card
+ORD01276,05-16-2023,CUST0098,Rohit Agarwal,S&F0048,Cycling Helmet,Sports & Fitness,WEST,5,7954.23,0,Net Banking
+ORD00519,02-28-2024,CUST0164,Aarav Singh,G0057,Cashews 250g,Groceries,East,7,106.66,0.1,Net Banking
+ORD00178,04-Feb-2023,CUST0031,Gaurav Das,B0034,SQL Pocket Guide, Books,South,2,235.25,0,Credit Card
+ORD00885,01-19-2023,CUST0083,Sunita Agarwal,C0011,Men's T-Shirt, clothing ,South,10,3494.96,0,Debit Card
+ORD01311,2024-12-06,CUST0141,Anjali Chopra,S&F0048,Cycling Helmet,Sports & Fitness,Central,3,7954.23,0.1,Cash on Delivery
+ORD00836,27-Feb-2023,CUST0053,Divya Sharma,S&F0044,Skipping Rope,Sports & Fitness,East,9,8624.15,0,UPI
+ORD01499,09-28-2024,CUST0254,Anjali Pillai,E0002,Laptop,Electronics,Central,-10,38557.78,0.2,Debit Card
+ORD01372,2024-07-25,CUST0290,Ritika Gupta,E0006,Bluetooth Speaker,Electronics,South,2,69006.98,0,Cash on Delivery
+ORD00599,02-02-2024,CUST0032,Nikhil Reddy,H&K0025,Air Fryer,Home & Kitchen,north,6,8951.32,0,UPI
+ORD00712,2024-07-17,CUST0143,Rekha Kumar,S&F0043,Dumbbell Set,Sports,Central,3,2970.64,0,Net Banking
+ORD00958,17/07/2024,CUST0217,Rohit Verma,E0005,Earphones,Electronics,SOUTH,5,20572.03,0.1,Net Banking
+ORD00763,27/04/2024,CUST0228,Swati Malhotra,B0032,Python Crash Course,Books,South,1,806.79,0.25,Cash on Delivery
+ORD00823,2023-01-21,CUST0114,Vivaan Tiwari,S&F0048,Cycling Helmet,Sports & Fitness,North,5,7954.23,0.15,Debit Card
+ORD00357,2024-11-03,CUST0243,Karan Kumar,S&F0046,Football,Sports & Fitness,South,6,2487.55,0.25,Credit Card
+ORD00834,2023-04-08,CUST0225,Ravi Nair,S&F0049,Running Shoes,Sports & Fitness,,8,5979.94,0,Credit Card
+ORD00711,27/07/2024,CUST0238,Swati Patel,B0032,Python Crash Course,Books,WEST,7,806.79,0.2,Credit Card
+ORD00657,13-Nov-2024,CUST0262,Rohit Gupta,E0004,Smartwatch,Electronics,Central,6,77257.06,,Debit Card
+ORD00299,2023-08-20,CUST0239,Aarav Das,C0017,Leggings,Clothings,North,5,2878.75,0,Debit Card
+ORD00761,28/01/2023,CUST0097,Aditya Mehta,G0055,Green Tea 100g,Groceries,South,4,302.35,0.25,Debit Card
+ORD01478,2023-02-09,CUST0165,Rahul Pandey,H&K0024,Water Purifier,Home & Kitchen,East,3,4671.09,0,Debit Card
+ORD00336,2024-10-17,CUST0193,Divya Chopra,G0057,Cashews 250g,Groceries,Central,5,106.66,0,Cash on Delivery
+ORD00968,2023-10-10,CUST0258,Aditya Banerjee,C0019,Winter Coat,Clothing,East,7,3061.41,0.05,UPI
+ORD00935,02/01/2023,CUST0296,Arjun Sharma,S&F0048,Cycling Helmet,Sports & Fitness,Central,5,7954.23,0,Cash on Delivery
+ORD00753,02-Jun-2023,CUST0245,Sunita Joshi,C0020,Dupatta,Clothing,west,3,3168.41,0.1,Debit Card
+ORD00182,12-29-2023,CUST0270,Karan Iyer,C0017,Leggings,Clothing,East,5,2878.75,0.2,Credit Card
+ORD01420,13-Sep-2024,CUST0250,Aarav Pillai,B0036,Statistics Textbook,books,Central,10,729.59,0.2,Cash on Delivery
+ORD00587,28-Mar-2023,CUST0017,Kavya Verma,H&K0022,Pressure Cooker,Home & Kitchen,West,3,5891.56,0,Net Banking
+ORD00097,2024-01-01,CUST0098,Rohit Agarwal,C0019,Winter Coat,Clothing,West,1,3061.41,0.15,UPI
+ORD00475,31-Dec-2023,CUST0031,Gaurav Das,E0004,Smartwatch,Electronics,South,3,77257.06,0,Debit Card
+ORD01443,2024-01-02,CUST0028,Karan Gupta,S&F0046,Football,Sports & Fitness,Central,10,,0,Credit Card
+ORD00749,02/11/2023,CUST0079,Aditya Verma,E0008,USB Hub,Electronics,EAST,8,5694.8,0.2,UPI
+ORD01450,27/09/2024,CUST0097,Aditya Mehta,S&F0041,Yoga Mat,Sports & Fitness,South ,8,519.87,0,Cash on Delivery
+ORD00004,22-Aug-2024,CUST0143,Rekha Kumar,C0012,Women's Kurti,Clothing,Central,7,928.29,0.25,Credit Card
+ORD00918,06/07/2023,CUST0102,Arjun Chopra,B0032,Python Crash Course,Books,central,9,806.79,0,Net Banking
+ORD01144,2023-01-26,CUST0054,Neha Gupta,B0031,Data Science Handbook,Books,Central,9,950.87,0.25,Net Banking
+ORD01399,11-Feb-2024,CUST0122,Ananya Patel,C0011,Men's T-Shirt,Clothing,Central,6,3494.96,0,Cash on Delivery
+ORD00557,2023-06-11,CUST0140,Rahul Malhotra,E0010,Monitor,Electronics,Central,5,46373.18,0,Credit Card
+ORD01285,09-07-2023,CUST0205,Swati Das,B0031,Data Science Handbook,Books,West,5,950.87,0.15,Cash on Delivery
+ORD00548,11-25-2024,CUST0154,Mohit Mehta,B0037,Power BI Guide,Books,East,6,314.36,0,Debit Card
+ORD00416,2023-01-02,CUST0277,Sanjay Chopra,G0053,Mustard Oil 1L,Groceries,West,7,263.57,0.2,UPI
+ORD00982,2024-11-13,CUST0017,Kavya Verma,C0011,Men's T-Shirt,Clothing,West,4,3494.96,0.25,UPI
+ORD01242,08-Sep-2023,CUST0274,Kavya Tiwari,B0033,Business Analytics,Books,East,7,427.88,0,Net Banking
+ORD00576,23-Mar-2024,CUST0250,Aarav Pillai,S&F0043,Dumbbell Set,Sports & Fitness,Central,3,2970.64,0,Debit Card
+ORD01458,2024-03-12,CUST0150,Karan Kumar,S&F0041,Yoga Mat,Sports & Fitness,South,7,519.87,0.2,Net Banking
+ORD00091,05-28-2023,CUST0295,Ravi Rao,C0016,Saree,Clothing,South,5,1391.32,0.2,Credit Card
+ORD00028,2023-04-10,CUST0071,Anjali Pillai,S&F0041,Yoga Mat,Sports & Fitness,West,1,,0.1,Net Banking
+ORD00359,2023-09-18,CUST0210,Divya Patel,E0007,Power Bank,Electronics,East,10,9569.93,0.05,Debit Card
+ORD00845,13/02/2023,CUST0233,  Ajay Malhotra  ,G0057,Cashews 250g,Groceries,South,8,106.66,0.05,Credit Card
+ORD00954,2024-01-08,CUST0260,Ananya Chopra,C0020,Dupatta,Clothing, East,9,3168.41,0,Net Banking
+ORD00886,07/10/2023,CUST0006,Aarav Patel,S&F0044,Skipping Rope,Sports & Fitness,South ,3,8624.15,0.25,UPI
+ORD00307,09-15-2024,CUST0249,Arjun Singh,B0037,Power BI Guide,Books,Central,8,314.36,0,Debit Card
+ORD00077,05-11-2023,CUST0169,Ananya Iyer,G0053,Mustard Oil 1L,GROCERIES,Central,9,263.57,0,Net Banking
+ORD00062,17-Nov-2023,CUST0040,Kavya Pandey,G0056,Almonds 500g,Groceries,West,10,185.12,0.2,Cash on Delivery
+ORD00773,12-15-2023,CUST0250,Aarav Pillai,C0017,Leggings,Clothing,Central,6,2878.75,0,Cash on Delivery
+ORD00815,2024-04-20,CUST0022,Vivaan Mehta,E0001,Smartphone,electronic,East,10,23104.98,0.1,Debit Card
+ORD00134,05-22-2023,CUST0032,Nikhil Reddy,S&F0046,Football,Sports & Fitness,North,,2487.55,0.05,Cash on Delivery
+ORD00442,01-06-2024,CUST0052,Arjun Chopra,H&K0021,Mixer Grinder,Home & Kitchen,South,10,11702.7,0.1,Debit Card
+ORD00314,30/04/2024,CUST0229,Karan Das,C0012,Women's Kurti,Clothing,North,10,928.29,0.15,UPI
+ORD01472,12-11-2024,CUST0095,Mohit Das,E0006,Bluetooth Speaker,Electronics, North ,2,69006.98,0.05,Net Banking
+ORD00983,2024-02-14,CUST0066,Ritika Kumar,H&K0021,Mixer Grinder,Home & Kitchen,South,9,11702.7,0.2,Debit Card
+ORD00047,19-Dec-2024,CUST0051,Ritika Reddy,G0051,Basmati Rice 5kg,Groceries,North,2,237.93,0.05,Net Banking
+ORD00554,2023-02-07,CUST0068,Rahul Nair,C0014,Formal Shirt,clothing,,8,4755.8,0.2,Cash on Delivery
+ORD00560,09-02-2024,CUST0092,Divya Kumar,S&F0046,Football,Sports & Fitness,West,10,2487.55,0.25,Cash on Delivery
+ORD01142,2024-11-22,CUST0070,Sneha Das,C0015,Jacket,Clothing,South,3,608.87,0.1,UPI
+ORD00933,19/10/2024,CUST0196,Deepa Sharma,S&F0042,Resistance Bands,Sports & Fitness,North,9,3023.43,0.2,Debit Card
+ORD00481,2024-02-24,CUST0145,Vijay Kumar,H&K0021,Mixer Grinder,Home&Kitchen,West,6,11702.7,0,Credit Card
+ORD00177,22-Jun-2023,CUST0252,Anjali Joshi,H&K0030,Wall Clock,Home & Kitchen,North,6,1758.73,0,Debit Card
+ORD01219,22/03/2023,CUST0060,Karan Reddy,H&K0023,Non-Stick Pan,Home & Kitchen,West,4,13655.01,0,UPI
+ORD00030,28-May-2024,CUST0188,Neha Tiwari,B0034,SQL Pocket Guide,Books,East,5,235.25,0,UPI
+ORD00358,2024-10-10,CUST0175,Pooja Singh,H&K0023,Non-Stick Pan,Home & Kitchen,East,5,13655.01,0.15,Credit Card
+ORD01460,12/02/2023,CUST0029,Sanjay Mehta,B0034,SQL Pocket Guide,Books,South,4,235.25,0,UPI
+ORD00063,22-Jan-2023,CUST0059,Ritika Banerjee,H&K0026,Dinner Set,Home & Kitchen,North,6,6603.8,0,Cash on Delivery
+ORD01396,09-21-2024,CUST0207,Divya Nair,C0019,Winter Coat,Clothing,South,2,3061.41,0.05,Debit Card
+ORD01221,25/07/2024,CUST0163,Nikhil Das,C0013,Jeans,Clothing,East,1,4093.48,0,Debit Card
+ORD00936,09-Jan-2024,CUST0164,Aarav Singh,S&F0050,Water Bottle,sports,East,3,8078.28,0.05,Credit Card
+ORD00539,2024-01-24,CUST0166,,H&K0024,Water Purifier,Home & Kitchen, Central,2,4671.09,0.2,Cash on Delivery
+ORD01344,10-15-2024,CUST0236,Pooja Reddy,B0037,Power BI Guide,Books,West,1,314.36,0.05,Debit Card
+ORD00619,07-04-2023,CUST0020,Swati Tiwari,B0039,Database Design,Books,East,8,873.84,0,UPI
+ORD00246,03-Mar-2023,CUST0021,Sunita Joshi,G0060,Oats 1kg,Groceries,North,7,833.03,0.1,Cash on Delivery
+ORD00072,18/12/2023,CUST0231,Sunita Sharma,E0007,Power Bank,Electronics,North,2,9569.93,0,Credit Card
+ORD00610,31/10/2024,CUST0109,Vivaan Banerjee,G0052,Toor Dal 1kg,Groceries,North,9,159.04,0.25,Cash on Delivery
+ORD00046,10-10-2024,CUST0141,Anjali Chopra,B0040,AI Fundamentals,Books,Central,10,643.41,0.15,Net Banking
+ORD00856,09-May-2024,CUST0270,Karan Iyer,S&F0045,Cricket Bat,Sports & Fitness,East,8,897.56,0.25,UPI
+ORD00574,21-Mar-2024,CUST0208,Swati Nair,H&K0025,Air Fryer,HOME & KITCHEN,Central,9,8951.32,0.05,Debit Card
+ORD00156,12-Apr-2024,CUST0263,  Deepa Nair  ,H&K0027,Bedsheet Set,Home & Kitchen,Central,10,8658.85,0,Cash on Delivery
+ORD00764,08-Dec-2023,CUST0201,Priya Malhotra,E0004,Smartwatch,Electronics,Central,1,77257.06,0,Net Banking
+ORD01387,2024-06-15,CUST0005,Sunita Chopra,E0009,Webcam,ELECTRONICS,North,3,39593.85,0,Net Banking
+ORD00391,05-Jul-2023,CUST0100,Rahul Iyer,E0008,USB Hub,Electronics, North ,10,5694.8,0,Cash on Delivery
+ORD00441,2023-05-04,CUST0090,Mohit Singh,H&K0030,Wall Clock,Home&Kitchen,South,9,1758.73,0.25,UPI
+ORD01250,03-Oct-2024,CUST0254,Anjali Pillai,C0011,Men's T-Shirt,Clothing,Central,9,3494.96,0.25,Debit Card
+ORD00110,2024-05-05,CUST0204,Swati Banerjee,S&F0046,Football,SPORTS & FITNESS,West,9,2487.55,0.2,Net Banking
+ORD00200,01-Jul-2023,CUST0246,Anjali Nair,H&K0021,Mixer Grinder,Home & Kitchen,East,7,11702.7,0.15,UPI
+ORD00327,02-25-2023,CUST0153,Rahul Reddy,H&K0027,Bedsheet Set,Home & Kitchen,West,3,8658.85,0,Debit Card
+ORD01164,12-21-2024,CUST0129,Nikhil Das,H&K0025,Air Fryer,Home&Kitchen,East,6,8951.32,0,Debit Card
+ORD00782,10-18-2024,CUST0019,Aditya Das,S&F0043,Dumbbell Set,Sports & Fitness,East,3,2970.64,0,Cash on Delivery
+ORD00912,12-Nov-2024,CUST0015,Aditya Iyer,S&F0045,Cricket Bat,Sports & Fitness,north,3,897.56,0.1,Cash on Delivery
+ORD01210,23-Feb-2024,CUST0230,Gaurav Iyer,G0059,Olive Oil 500ml,Groceries,Central,8,615.29,0.2,UPI
+ORD01181,2024-08-25,CUST0139,Ritika Kumar,C0018,Sports Shorts,Clothing,East,7,2197.64,0.1,Credit Card
+ORD00562,08-26-2023,CUST0239,Aarav Das,B0031,Data Science Handbook,Books,North,4,950.87,0,Cash on Delivery
+ORD01386,2024-04-27,CUST0200,Gaurav Singh,G0057,Cashews 250g,groceries,West,1,106.66,0.1,UPI
+ORD00103,09-11-2024,CUST0291,Sneha Agarwal,E0003,Tablet,Electronics,east,3,27586.12,,UPI
+ORD00064,19-Apr-2023,CUST0046,Karan Patel,H&K0028,Curtain Pair,Home & Kitchen,West,4,1185.39,0.2,Cash on Delivery
+ORD00001,05-08-2023,CUST0148,Sneha Mehta,H&K0029,Storage Box,Home & Kitchen,North,8,14413.6,0.1,Net Banking
+ORD00220,21-May-2024,CUST0259,Aarav Chopra,S&F0042,Resistance Bands,Sports & Fitness,west,,3023.43,0.25,Net Banking
+ORD00160,31-Oct-2024,CUST0277,Sanjay Chopra,E0009,Webcam,Electronics,West,6,39593.85,0,Debit Card
+ORD01389,15/11/2024,CUST0078,  Aditya Verma  ,S&F0048,Cycling Helmet,sports & fitness,South,3,7954.23,0.15,Credit Card
+ORD01356,11-24-2023,CUST0257,Vijay Chopra,C0020,Dupatta,Clothing,East,9,3168.41,0.25,Credit Card
+ORD01149,12-Jan-2023,CUST0289,Pooja Singh,H&K0025,Air Fryer, Home & Kitchen,Central,10,8951.32,0.1,Credit Card
+ORD00984,2023-12-19,CUST0065,  Swati Patel  ,E0010,Monitor,Electronics,Central,9,46373.18,0,Debit Card
+ORD01255,2023-12-25,CUST0081,Kavya Agarwal,E0005,Earphones,Electronics,South,9,,0.05,UPI
+ORD00339,2023-04-18,CUST0071,Anjali Pillai,H&K0027,Bedsheet Set,Home & Kitchen,West,9,8658.85,0,UPI
+ORD00801,2024-04-05,CUST0236,Pooja Reddy,S&F0049,Running Shoes,Sports & Fitness,West,8,5979.94,0,UPI
+ORD00938,24-Nov-2023,CUST0018,Vijay Singh,B0039,Database Design,Books,West,5,873.84,0,UPI
+ORD01413,2024-10-14,CUST0168,Rohit Tiwari,E0001,Smartphone,Electronics,Central,2,23104.98,0.1,Cash on Delivery
+ORD01237,06/10/2023,CUST0127,Swati Das,E0003,Tablet,Electronics,East,2,27586.12,0.2,Net Banking
+ORD01024,31-Oct-2024,CUST0071,  Anjali Pillai  ,G0052,Toor Dal 1kg,Groceries,West,4,159.04,0.2,Net Banking
+ORD00423,2023-08-08,CUST0083,Sunita Agarwal,E0007,Power Bank,Electronics,South,9,9569.93,0.2,UPI
+ORD00684,30-Mar-2024,CUST0160,Meera Reddy,S&F0044,Skipping Rope,Sports & Fitness,EAST,4,8624.15,0.2,UPI
+ORD00371,25-Feb-2023,CUST0161,Ajay Patel,B0036,Statistics Textbook,Books,East,1,729.59,0.1,Debit Card
+ORD01498,2024-11-15,CUST0077,Sunita Mehta,E0008,USB Hub,Electronics,North,4,5694.8,0.15,UPI
+ORD00026,09-Jan-2023,CUST0203,Ritika Malhotra,C0018,Sports Shorts,Clothing,Central,10,2197.64,0,Cash on Delivery
+ORD00635,21-Dec-2024,CUST0071,Anjali Pillai,G0056,Almonds 500g,Groceries,West ,7,185.12,0,UPI
+ORD01266,01-14-2023,CUST0130,Gaurav Singh,B0033,Business Analytics,Books,South,10,427.88,0.1,Credit Card
+ORD01238,2023-03-17,CUST0044,Ritika Verma,E0005,Earphones,Electronics,North,9,20572.03,0.2,Credit Card
+ORD00445,18/03/2024,CUST0121,Divya Tiwari,B0036,Statistics Textbook,Books,CENTRAL,7,729.59,0.05,Debit Card
+ORD00517,22/05/2023,CUST0104,Sneha Pillai,G0056,Almonds 500g,Groceries,South,5,185.12,0,Net Banking
+ORD01161,07-14-2023,CUST0271,Aarav Agarwal,B0032,Python Crash Course,Books,East,4,806.79,0.25,Cash on Delivery
+ORD01257,27-Sep-2023,CUST0144,Vivaan Rao,C0012,Women's Kurti,Clothing,Central,10,928.29,0,Debit Card
+ORD00112,08/05/2023,CUST0029,Sanjay Mehta,G0054,Whole Wheat Flour 5kg,Groceries,South,9,191.54,0,UPI
+ORD00950,20/12/2024,CUST0248,Sanjay Singh,S&F0042,Resistance Bands,Sports,South,7,3023.43,0.1,Cash on Delivery
+ORD00740,04-29-2023,CUST0240,Suresh Mehta,H&K0028,Curtain Pair,Home & Kitchen,North,8,1185.39,0,Net Banking
+ORD00034,2023-03-06,CUST0114,Vivaan Tiwari,S&F0042,Resistance Bands,Sports,North,8,3023.43,0.1,Net Banking
+ORD00439,10-09-2023,CUST0295,Ravi Rao,G0056,Almonds 500g,Groceries,South,8,185.12,0,Cash on Delivery
+ORD00612,09-Oct-2024,CUST0008,Aarav Das,C0012,Women's Kurti,Clothing,South,1,928.29,0.1,Credit Card
+ORD01168,16-Sep-2024,CUST0289,Pooja Singh,G0058,Honey 500g,Groceries,Central,1,803.0,0.15,Credit Card
+ORD01261,02-07-2024,CUST0124,Priya Rao,B0036,Statistics Textbook,Books,North,7,729.59,0.2,Net Banking
+ORD00422,19/12/2023,CUST0158,Suresh Pillai,B0037,Power BI Guide,Books,South,7,314.36,0,Credit Card
+ORD00219,03/01/2024,CUST0028,Karan Gupta,G0056,Almonds 500g,Groceries,Central,1,185.12,0.25,Debit Card
+ORD01477,2024-12-02,CUST0030,Divya Iyer,E0008,USB Hub,Electronics,East,2,5694.8,0.2,Cash on Delivery
+ORD00086,01-18-2024,CUST0203,Ritika Malhotra,B0033,Business Analytics,Books,Central,4,427.88,0.2,Credit Card
+ORD00231,14-Apr-2024,CUST0048,Neha Nair,S&F0047,Badminton Racket,Sports & Fitness,Central,6,2792.64,0,Cash on Delivery
+ORD00379,29-Nov-2024,CUST0125,Rekha Mehta,E0003,Tablet,Electronics,East,-6,27586.12,0.2,Credit Card
+ORD00420,09-25-2023,CUST0300,Ananya Sharma,C0017,Leggings,Clothing,Central,9,2878.75,0.2,Cash on Delivery
+ORD00831,09/03/2024,CUST0116,Neha Reddy,S&F0045,Cricket Bat,Sports & Fitness, East,2,897.56,0.05,Debit Card
+ORD01049,2024-01-11,CUST0067,Nikhil Agarwal,H&K0029,Storage Box,Home & Kitchen,Central,9,14413.6,0.15,UPI
+ORD00913,15-Jun-2023,CUST0297,Priya Nair,S&F0043,Dumbbell Set,Sports & Fitness,North,1,2970.64,0,Credit Card
+ORD01379,24/08/2023,CUST0162,Suresh Banerjee,G0060,Oats 1kg,Groceries,West,4,833.03,0.05,UPI
+ORD00925,07-Apr-2024,CUST0128,Karan Banerjee,H&K0024,Water Purifier,Home & Kitchen, North ,10,4671.09,0.25,Cash on Delivery
+ORD00585,05-16-2023,CUST0143,  Rekha Kumar  ,C0017,Leggings,clothing,Central,10,2878.75,0.1,UPI
+ORD00245,2024-11-30,CUST0188,Neha Tiwari,B0035,Machine Learning A-Z,Books,east,3,401.86,0.25,Credit Card
+ORD00805,11-05-2024,CUST0010,Ravi Malhotra,E0008,USB Hub,Electronics,Central,9,5694.8,0,Credit Card
+ORD00534,17-Sep-2023,CUST0002,Sanjay Nair,B0040,AI Fundamentals,Books,SOUTH,1,643.41,0.25,Net Banking
+ORD00670,2024-07-01,CUST0186,Neha Agarwal,E0007,Power Bank, Electronics,South,10,9569.93,0.15,Debit Card
+ORD00401,10/06/2024,CUST0085,Sneha Singh,S&F0049,Running Shoes,Sports & Fitness,North,3,5979.94,0.25,Debit Card
+ORD00686,2024-02-09,CUST0062,Rekha Pillai,E0010,Monitor,Electronics,South,7,46373.18,0,Debit Card
+ORD00525,2023-11-17,CUST0195,Meera Mehta,S&F0047,Badminton Racket,Sports & Fitness,South,7,2792.64,0,Cash on Delivery
+ORD00413,2024-12-03,CUST0086,Nikhil Chopra,S&F0047,Badminton Racket,Sports & Fitness,East,6,2792.64,0.25,Cash on Delivery
+ORD00819,15/04/2024,CUST0175,Pooja Singh,C0014,Formal Shirt,Clothing,EAST,10,4755.8,0.15,Credit Card
+ORD00796,2023-05-02,CUST0190,Ravi Joshi,G0059,Olive Oil 500ml,Groceries,,10,615.29,0.2,Credit Card
+ORD01438,12-23-2023,CUST0117,Sneha Reddy,S&F0047,Badminton Racket,Sports & Fitness,South ,9,2792.64,0.05,Net Banking
+ORD00767,12-15-2024,CUST0178,Vijay Kumar,H&K0029,Storage Box,Home & Kitchen,South,7,14413.6,0,Debit Card
+ORD01140,31-Aug-2024,CUST0055,Gaurav Singh,H&K0022,Pressure Cooker,Home & Kitchen,East,2,5891.56,0.1,Cash on Delivery
+ORD01427,20-Feb-2024,CUST0047,Meera Tiwari,S&F0041,Yoga Mat,Sports & Fitness,West,6,519.87,0.25,Debit Card
+ORD00577,04-Jul-2023,CUST0218,  Swati Chopra  ,B0040,AI Fundamentals,Books,West,,643.41,0.2,Cash on Delivery
+ORD00016,07-Feb-2023,CUST0078,Aditya Verma,B0032,Python Crash Course,BOOKS,south,3,806.79,0.15,Credit Card
+ORD01402,11-10-2024,CUST0282,Anjali Mehta,H&K0030,Wall Clock, Home & Kitchen,East,2,1758.73,0.15,Cash on Delivery
+ORD00312,27/06/2023,CUST0292,Sanjay Pandey,E0002,Laptop,electronics,Central,4,38557.78,0.05,Credit Card
+ORD00436,07/07/2023,CUST0294,Swati Joshi,C0018,Sports Shorts,Clothing,East,4,2197.64,0.25,Debit Card
+ORD00814,26-May-2023,CUST0257,Vijay Chopra,C0014,Formal Shirt,Clothing,East,6,4755.8,0,Debit Card
+ORD00337,07-Dec-2024,CUST0011,Kavya Sharma,E0004,Smartwatch, Electronics,South,2,77257.06,0.2,Net Banking
+ORD01043,11-28-2024,CUST0111,Karan Patel,G0052,Toor Dal 1kg,Groceries,SOUTH,,159.04,0,Cash on Delivery
+ORD00754,2023-04-21,CUST0024,Meera Nair,B0033,Business Analytics,Books,West,9,427.88,0.2,Net Banking
+ORD01192,2024-09-24,CUST0090,Mohit Singh,E0010,Monitor,Electronics,South,1,46373.18,0.05,Credit Card
+ORD00166,28/02/2024,CUST0267,Swati Patel,C0015,Jacket,Clothing,East,5,608.87,0.1,Credit Card
+ORD00716,02-23-2024,CUST0141,Anjali Chopra,H&K0029,Storage Box,Home & Kitchen, Central,5,14413.6,0,Net Banking
+ORD00015,25-Feb-2024,CUST0197,  Ritika Chopra  ,C0015,Jacket,Clothing,South,1,608.87,0.15,Net Banking
+ORD01007,05/12/2024,CUST0299,Anjali Kumar,E0007,Power Bank,Electronics,West,7,9569.93,0.1,Cash on Delivery
+ORD01194,2023-02-15,CUST0277,Sanjay Chopra,S&F0046,Football,sports,west,10,,0.05,UPI
+ORD00471,2023-11-27,CUST0160,Meera Reddy,G0060,Oats 1kg,Groceries,East,3,833.03,0,Cash on Delivery
+ORD00428,14/02/2024,CUST0045,Priya Gupta,C0018,Sports Shorts,Clothing,West,6,2197.64,0.2,Net Banking
+ORD00074,2024-10-08,CUST0027,Nikhil Nair,G0051,Basmati Rice 5kg,Groceries,,6,237.93,0,UPI
+ORD01208,26/06/2024,CUST0068,Rahul Nair,B0033,Business Analytics,Books,Central,7,427.88,0.2,UPI
+ORD01488,29-Jan-2024,CUST0081,Kavya Agarwal,S&F0043,Dumbbell Set,sports & fitness,South,9,2970.64,0.2,Debit Card
+ORD00083,2023-07-24,CUST0215,,C0011,Men's T-Shirt,Clothing,West,10,3494.96,0,UPI
+ORD01330,10-Sep-2024,CUST0057,Sneha Kumar,G0052,Toor Dal 1kg,Groceries, East,6,159.04,0,Debit Card
+ORD01341,06-09-2023,CUST0177,Pooja Iyer,S&F0042,Resistance Bands,Sports & Fitness,East,10,3023.43,0.15,Cash on Delivery
+ORD00850,11-24-2024,CUST0011,Kavya Sharma,G0054,Whole Wheat Flour 5kg,Groceries,South,3,191.54,0.2,Credit Card
+ORD00049,2024-04-30,CUST0079,Aditya Verma,S&F0044,Skipping Rope,Sports & Fitness,East,2,8624.15,0,Credit Card
+ORD01304,01-25-2023,CUST0152,Rekha Chopra,S&F0050,Water Bottle,Sports & Fitness,NORTH,9,8078.28,0.1,Debit Card
+ORD00594,11-Jan-2023,CUST0161,Ajay Patel,B0036,Statistics Textbook,books,East,1,729.59,0,Credit Card
+ORD01045,04/10/2024,CUST0079,Aditya Verma,B0037,Power BI Guide,Books,East,8,314.36,0,Credit Card
+ORD01440,12-22-2023,CUST0030,Divya Iyer,G0058,Honey 500g, Groceries,East,8,-803.0,0,Credit Card
+ORD01298,2023-03-26,CUST0239,Aarav Das,G0052,Toor Dal 1kg,Groceries, North ,6,159.04,0,Net Banking
+ORD00794,16-Jun-2023,CUST0214,Meera Kumar,G0053,Mustard Oil 1L, Groceries,South,3,263.57,0,Net Banking
+ORD01352,06-30-2023,CUST0253,Sunita Mehta,S&F0041,Yoga Mat,Sports & Fitness,North,6,519.87,0.25,Cash on Delivery
+ORD00655,01/12/2023,CUST0183,Rohit Pandey,E0006,Bluetooth Speaker,Electronics,Central,1,69006.98,0.05,Cash on Delivery
+ORD01026,31/03/2023,CUST0113,Ravi Pandey,S&F0045,Cricket Bat,Sports & Fitness, Central,4,897.56,0.15,Credit Card
+ORD00282,01/07/2023,CUST0067,Nikhil Agarwal,H&K0022,Pressure Cooker,Home & Kitchen,Central,6,5891.56,0,Credit Card
+ORD00313,2024-01-13,CUST0102,Arjun Chopra,C0018,Sports Shorts,Clothing,Central,8,2197.64,0.2,Credit Card
+ORD00477,24-Dec-2024,CUST0021,Sunita Joshi,B0032,Python Crash Course,Books,North,8,806.79,0.1,Cash on Delivery
+ORD00449,26/11/2024,CUST0180,Karan Pandey,G0056,Almonds 500g,Groceries,East,10,185.12,0.05,Cash on Delivery
+ORD01281,29/04/2023,CUST0017,Kavya Verma,G0060,Oats 1kg,Groceries,West,9,833.03,,Net Banking
+ORD00087,2024-10-27,CUST0051,Ritika Reddy,G0054,Whole Wheat Flour 5kg,Groceries,North,6,191.54,0,Debit Card
+ORD00981,14-Jul-2023,CUST0102,Arjun Chopra,E0008,USB Hub,Electronics,Central,5,5694.8,0,Debit Card
+ORD00462,28/07/2024,CUST0097,Aditya Mehta,H&K0027,Bedsheet Set,Home & Kitchen,South,7,8658.85,0.2,Debit Card
+ORD01349,03/07/2024,CUST0238,Swati Patel,E0007,Power Bank,Electronics,West,1,9569.93,0.15,Credit Card
+ORD00050,05-14-2023,CUST0191,Aarav Verma,G0052,Toor Dal 1kg,Groceries,South,9,159.04,0,Cash on Delivery
+ORD01143,2023-03-10,CUST0103,Nikhil Agarwal,E0008,USB Hub,Electronics,South,1,5694.8,0,Cash on Delivery
+ORD00116,2024-10-28,CUST0296,Arjun Sharma,C0017,Leggings,Clothing,Central,4,,0.2,Cash on Delivery
+ORD00491,2024-04-08,CUST0131,Kavya Singh,H&K0024,Water Purifier,Home & Kitchen,North,8,4671.09,0.2,Credit Card
+ORD00466,15-Apr-2023,CUST0012,Anjali Chopra,C0012,Women's Kurti,Clothing,East,5,928.29,0.1,Debit Card
+ORD01384,2023-09-19,CUST0185,Divya Malhotra,B0031,Data Science Handbook,BOOKS,South,9,950.87,0,Net Banking
+ORD00237,09/01/2023,CUST0228,Swati Malhotra,E0001,Smartphone,Electronics,South,6,23104.98,0,Net Banking
+ORD00326,2024-09-27,CUST0299,Anjali Kumar,B0038,Excel Mastery,Books,West,2,578.94,0.25,Debit Card
+ORD00919,2024-02-23,CUST0099,Sneha Iyer,C0017,Leggings,Clothing,North,8,2878.75,0,Debit Card
+ORD00425,02-08-2023,CUST0041,Rekha Pandey,B0039,Database Design,Books,West,7,873.84,0.2,Cash on Delivery
+ORD00184,14-Oct-2024,CUST0244,Priya Agarwal,E0004,Smartwatch,Electronics,North,1,77257.06,0,Credit Card
+ORD01123,28-Dec-2023,CUST0235,Pooja Joshi,E0001,Smartphone,electronics,WEST,5,23104.98,0.15,Cash on Delivery
+ORD00318,12-Aug-2023,CUST0236,Pooja Reddy,C0017,Leggings,Clothing,West ,8,2878.75,0.1,Cash on Delivery
+ORD01378,09-08-2024,CUST0014,Ritika Reddy,B0035,Machine Learning A-Z,Books,North,1,401.86,0,Cash on Delivery
+ORD01497,14/12/2023,CUST0291,Sneha Agarwal,H&K0023,Non-Stick Pan, Home & Kitchen,East,2,13655.01,0.15,Credit Card
+ORD01075,22/11/2023,CUST0089,Vivaan Iyer,H&K0026,Dinner Set,Home&Kitchen,East,9,6603.8,0,Net Banking
+ORD00128,30/04/2024,CUST0171,Anjali Chopra,G0052,Toor Dal 1kg,Groceries,North,9,159.04,0.25,Debit Card
+ORD01117,2023-10-22,CUST0178,Vijay Kumar,S&F0041,Yoga Mat,Sports & Fitness,South,10,519.87,0.1,Credit Card
+ORD00821,01-Feb-2023,CUST0040,Kavya Pandey,B0035,Machine Learning A-Z,Books,West,8,401.86,0,UPI
+ORD01009,05-May-2024,CUST0076,Sunita Das,G0058,Honey 500g,Groceries,South,2,803.0,0.25,Debit Card
+ORD00143,20/10/2023,CUST0148,Sneha Mehta,H&K0021,Mixer Grinder,Home & Kitchen,North,1,11702.7,0,Cash on Delivery
+ORD00704,2024-08-15,CUST0048,Neha Nair,S&F0046,Football,Sports & Fitness,Central,2,2487.55,0.15,UPI
+ORD00846,07-May-2024,CUST0110,Ajay Gupta,C0016,Saree,Clothing,North,6,1391.32,0.2,Debit Card
+ORD01432,15-Jul-2024,CUST0021,Sunita Joshi,C0016,Saree,Clothing,North,3,1391.32,0.1,Credit Card
+ORD00693,05-Apr-2024,CUST0061,Aarav Singh,H&K0025,Air Fryer,Home&Kitchen,East,6,8951.32,0.2,Net Banking
+ORD00732,06-Apr-2024,CUST0121,Divya Tiwari,B0040,AI Fundamentals,BOOKS,CENTRAL,4,643.41,0.15,Cash on Delivery
+ORD00738,17-Nov-2023,CUST0136,Amit Nair,B0034,SQL Pocket Guide,Books,North,7,235.25,0,UPI
+ORD00189,23-Mar-2024,CUST0028,Karan Gupta,E0007,Power Bank,Electronics,Central,4,9569.93,0,UPI
+ORD00950,20/12/2024,CUST0248,Sanjay Singh,S&F0042,Resistance Bands,Sports,South,7,3023.43,0.1,Cash on Delivery
+ORD00335,01-23-2023,CUST0068,Rahul Nair,C0014,Formal Shirt,Clothing,Central,10,4755.8,0,Credit Card
+ORD01071,22/10/2024,CUST0212,Pooja Das,G0059,Olive Oil 500ml,Groceries,North,7,615.29,0,UPI
+ORD00210,2023-04-10,CUST0179,Rohit Iyer,B0031,Data Science Handbook,Books,South,8,950.87,0.25,UPI
+ORD00311,11/05/2024,CUST0209,Amit Mehta,S&F0048,Cycling Helmet,sports, East,9,7954.23,0.15,Credit Card
+ORD00287,08-02-2024,CUST0114,Vivaan Tiwari,S&F0041,Yoga Mat,Sports & Fitness,North,2,519.87,0.25,Debit Card
+ORD00140,29/07/2024,CUST0276,Sneha Patel,C0018,Sports Shorts,Clothing,South,5,2197.64,0,Credit Card
+ORD00131,30-Apr-2024,CUST0014,Ritika Reddy,B0039,Database Design,Books,North,5,873.84,0.05,Credit Card
+ORD01018,26/04/2023,CUST0197,Ritika Chopra,S&F0044,Skipping Rope,SPORTS & FITNESS,South,8,8624.15,0,Credit Card
+ORD00271,2023-12-06,CUST0066,Ritika Kumar,E0006,Bluetooth Speaker,Electronics,South,2,69006.98,0,Net Banking
+ORD00115,2024-10-01,CUST0088,Ajay Verma,S&F0043,Dumbbell Set,Sports & Fitness,north,10,2970.64,0.15,Cash on Delivery
+ORD01048,05-24-2023,CUST0227,Pooja Iyer,S&F0042,Resistance Bands,Sports & Fitness,South,2,3023.43,0.25,Credit Card
+ORD00081,17/09/2024,CUST0122,Ananya Patel,H&K0029,Storage Box,Home & Kitchen,Central,5,14413.6,0.25,Debit Card
+ORD01165,2024-02-13,CUST0257,Vijay Chopra,C0020,Dupatta,Clothing,East,10,3168.41,0,Cash on Delivery
+ORD01159,2024-06-25,CUST0083,Sunita Agarwal,H&K0028,Curtain Pair,Home & Kitchen,South,4,1185.39,0,Cash on Delivery
+ORD01336,12-06-2024,CUST0176,Neha Pillai,C0019,Winter Coat,Clothing,West,8,3061.41,0.15,Net Banking
+ORD00580,2024-06-23,CUST0041,Rekha Pandey,E0010,Monitor,Electronics,West,5,46373.18,0.25,Cash on Delivery
+ORD01377,30/12/2023,CUST0295,Ravi Rao,G0060,Oats 1kg,Groceries,,10,833.03,0,Debit Card
+ORD00071,08-Aug-2024,CUST0022,Vivaan Mehta,H&K0029,Storage Box,Home & Kitchen,East,4,14413.6,0.15,Cash on Delivery
+ORD01256,10/11/2023,CUST0219,Rekha Pandey,B0038,Excel Mastery,books,north,6,578.94,0.2,UPI
+ORD01348,07/11/2023,CUST0068,Rahul Nair,B0034,SQL Pocket Guide,Books,Central,1,235.25,0.05,Debit Card
+ORD00365,07-20-2024,CUST0161,Ajay Patel,S&F0046,Football,Sports & Fitness,East,4,2487.55,0.05,Debit Card
+ORD00811,06-04-2024,CUST0122,Ananya Patel,B0032,Python Crash Course,BOOKS,Central,9,806.79,0.2,Credit Card
+ORD00664,12-05-2024,CUST0252,Anjali Joshi,G0059,Olive Oil 500ml,Groceries,North,4,615.29,0,Credit Card
+ORD01324,11-Apr-2023,CUST0089,Vivaan Iyer,S&F0044,Skipping Rope,Sports & Fitness,east,7,8624.15,0.2,Net Banking
+ORD00890,01/12/2023,CUST0056,Swati Banerjee,G0053,Mustard Oil 1L,Groceries,Central,6,263.57,0.05,Cash on Delivery
+ORD01288,11-10-2024,CUST0072,Nikhil Rao,E0009,Webcam,Electronics,WEST,6,39593.85,0,Credit Card
+ORD00053,09-28-2024,CUST0288,Ravi Singh,S&F0050,Water Bottle,SPORTS & FITNESS,South,10,8078.28,0,Cash on Delivery
+ORD01127,11-13-2023,CUST0214,Meera Kumar,C0018,Sports Shorts,Clothing,SOUTH,4,2197.64,0,Cash on Delivery
+ORD00769,20/11/2024,CUST0200,Gaurav Singh,H&K0027,Bedsheet Set,Home & Kitchen,,6,8658.85,0.25,Debit Card
+ORD00646,08-30-2024,CUST0168,Rohit Tiwari,B0032,Python Crash Course,Books,Central,9,806.79,0.25,Net Banking
+ORD00291,2024-12-04,CUST0296,Arjun Sharma,S&F0042,Resistance Bands,Sports & Fitness,central,4,3023.43,0,Net Banking
+ORD00756,02-07-2024,CUST0094,Ravi Patel,G0054,Whole Wheat Flour 5kg,Groceries,West,1,191.54,0,Net Banking
+ORD00978,2023-03-28,CUST0252,Anjali Joshi,C0013,Jeans,Clothing, North ,9,4093.48,0,Net Banking
+ORD01132,21/07/2023,CUST0074,Ananya Mehta,S&F0047,Badminton Racket,SPORTS & FITNESS,,7,2792.64,0,UPI
+ORD01465,2024-02-04,CUST0170,Sneha Nair,C0012,Women's Kurti,Clothing,North,4,928.29,0.15,Net Banking
+ORD00108,06/01/2024,CUST0090,Mohit Singh,G0051,Basmati Rice 5kg,Groceries,South,9,237.93,0.05,Credit Card
+ORD00254,01-13-2023,CUST0023,Aditya Mehta,G0055,Green Tea 100g,Groceries,North,4,-302.35,0,Net Banking
+ORD00035,10-Apr-2023,CUST0253,Sunita Mehta,E0008,USB Hub,Electronics,North,4,5694.8,0,Net Banking
+ORD00662,05-17-2024,CUST0149,Suresh Das,B0036,Statistics Textbook,Books,West,1,729.59,0.1,Cash on Delivery
+ORD00264,01/12/2023,CUST0202,Vijay Tiwari,S&F0045,Cricket Bat,sports & fitness, East,,897.56,0.25,UPI
+ORD01202,09-06-2023,CUST0125,Rekha Mehta,H&K0022,Pressure Cooker,Home & Kitchen,east,6,5891.56,0.05,Net Banking
+ORD00334,16-May-2024,CUST0069,Ajay Tiwari,H&K0022,Pressure Cooker,Home&Kitchen,West,6,5891.56,0.05,Debit Card
+ORD00584,03-Nov-2024,CUST0294,Swati Joshi,E0004,Smartwatch,electronics,East,5,77257.06,0,UPI
+ORD00929,23-Apr-2024,CUST0281,Arjun Mehta,G0056,Almonds 500g,Groceries,West,3,185.12,0.25,Credit Card
+ORD00354,25-May-2024,CUST0230,Gaurav Iyer,E0006,Bluetooth Speaker,Electronics,CENTRAL,8,69006.98,0.15,Credit Card
+ORD00691,07-Nov-2023,CUST0168,Rohit Tiwari,E0010,Monitor,Electronics,Central,10,46373.18,0,Credit Card
+ORD01422,2024-10-24,CUST0021,Sunita Joshi,H&K0023,Non-Stick Pan,Home & Kitchen,North,8,13655.01,0.25,Cash on Delivery
+ORD00934,12-15-2023,CUST0058,Ritika Gupta,E0006,Bluetooth Speaker, Electronics,Central,10,69006.98,0.05,Credit Card
+ORD00561,21-Apr-2024,CUST0274,Kavya Tiwari,E0006,Bluetooth Speaker, Electronics,East,10,69006.98,0,Credit Card
+ORD00221,02-03-2023,CUST0113,Ravi Pandey,C0019,Winter Coat,Clothing,Central,5,3061.41,0.05,Cash on Delivery
+ORD01404,08/04/2024,CUST0178,Vijay Kumar,C0020,Dupatta,Clothing,South,7,3168.41,0,Cash on Delivery
+ORD00910,22-Mar-2024,CUST0084,Mohit Agarwal,C0013,Jeans,Clothing,West,5,4093.48,0.15,Cash on Delivery
+ORD01217,03-12-2024,CUST0145,Vijay Kumar,B0037,Power BI Guide,Books,West,8,314.36,0,Net Banking
+ORD00322,06/02/2023,CUST0199,Vivaan Das,S&F0048,Cycling Helmet,Sports & Fitness,South,10,7954.23,0.05,UPI
+ORD01138,09-06-2023,CUST0155,Rahul Singh,G0051,Basmati Rice 5kg,GROCERIES,West ,10,237.93,0.15,Debit Card
+ORD00783,11-08-2023,CUST0284,Amit Das,G0056,Almonds 500g,Groceries,Central,6,185.12,0.15,Credit Card
+ORD01282,2024-11-05,CUST0289,Pooja Singh,H&K0025,Air Fryer,Home & Kitchen,Central,10,8951.32,0,UPI
+ORD00915,2024-01-27,CUST0273,Suresh Nair,S&F0043,Dumbbell Set,SPORTS & FITNESS,East,10,2970.64,0.1,Net Banking
+ORD00303,2023-07-17,CUST0109,Vivaan Banerjee,G0052,Toor Dal 1kg,Groceries,North,3,159.04,0,Net Banking
+ORD00953,10-30-2024,CUST0295,  Ravi Rao  ,C0014,Formal Shirt,Clothing,south,3,4755.8,0,Cash on Delivery
+ORD00755,2023-09-18,CUST0130,Gaurav Singh,H&K0023,Non-Stick Pan,HOME & KITCHEN,South,10,13655.01,0,Cash on Delivery
+ORD00162,2023-12-21,CUST0127,Swati Das,H&K0030,Wall Clock,HOME & KITCHEN,East,3,1758.73,0.1,Debit Card
+ORD00864,18/02/2024,CUST0178,Vijay Kumar,G0051,Basmati Rice 5kg,Groceries,South,7,237.93,0,Net Banking
+ORD01319,17-Mar-2024,CUST0181,Meera Das,B0037,Power BI Guide,Books,North,7,314.36,0,UPI
+ORD01335,10-Apr-2023,CUST0108,Neha Banerjee,C0017,Leggings,Clothing,South,6,2878.75,0,Net Banking
+ORD00060,02-Dec-2023,CUST0131,Kavya Singh,C0019,Winter Coat,Clothing,North,2,3061.41,0,Net Banking
+ORD00052,04-21-2023,CUST0247,Rahul Tiwari,C0015,Jacket,Clothing,Central,6,608.87,0.15,Credit Card
+ORD00607,2024-02-04,CUST0154,Mohit Mehta,S&F0045,Cricket Bat,Sports & Fitness,East,2,897.56,0.15,Net Banking
+ORD00296,2024-11-08,CUST0151,Ajay Gupta,G0053,Mustard Oil 1L,groceries,South,10,263.57,0.25,Debit Card
+ORD00419,08-Jan-2023,CUST0061,Aarav Singh,B0034,SQL Pocket Guide,Books,East,7,235.25,0.05,UPI
+ORD00535,25-Aug-2024,CUST0122,Ananya Patel,C0014,Formal Shirt,clothing,Central,8,4755.8,0.25,Net Banking
+ORD00611,2023-05-25,CUST0037,Rekha Malhotra,E0003,Tablet,Electronics,South,8,27586.12,0,Net Banking
+ORD00023,22-Oct-2023,CUST0239,Aarav Das,G0058,Honey 500g,Groceries,North,9,803.0,0,Credit Card
+ORD00867,05-12-2023,CUST0296,Arjun Sharma,G0056,Almonds 500g,Groceries,Central,5,185.12,0,Net Banking
+ORD00771,08-29-2023,CUST0253,Sunita Mehta,C0020,Dupatta,Clothing,North,4,3168.41,0,Credit Card
+ORD00509,04-21-2024,CUST0139,Ritika Kumar,E0004,Smartwatch,Electronics,East,1,77257.06,0,Net Banking
+ORD00579,2023-02-08,CUST0188,Neha Tiwari,E0003,Tablet,Electronics,East,10,27586.12,0.25,UPI
+ORD01033,29-Dec-2024,CUST0233,Ajay Malhotra,B0036,Statistics Textbook,Books,South,5,729.59,0.1,Debit Card
+ORD01073,06-Sep-2024,CUST0266,Kavya Reddy,G0053,Mustard Oil 1L,Groceries,South,6,263.57,0.15,Debit Card
+ORD00400,04-20-2024,CUST0149,Suresh Das,E0009,Webcam,Electronics,West,9,39593.85,0,Net Banking
+ORD00125,16/02/2023,CUST0207,Divya Nair,H&K0024,Water Purifier,Home & Kitchen,South,7,4671.09,0,Cash on Delivery
+ORD00606,2024-04-15,CUST0175,Pooja Singh,E0006,Bluetooth Speaker,Electronics,East,5,69006.98,0.05,Debit Card
+ORD00247,09-22-2024,CUST0275,Vijay Sharma,B0035,Machine Learning A-Z,books,Central,3,401.86,0.1,Credit Card
+ORD01240,10-08-2023,CUST0012,Anjali Chopra,C0020,Dupatta,Clothing,East,8,3168.41,,Credit Card
+ORD01224,05/12/2024,CUST0020,Swati Tiwari,H&K0027,Bedsheet Set,Home & Kitchen,East,5,8658.85,0.2,Cash on Delivery
+ORD00386,2024-05-29,CUST0038,  Kavya Kumar  ,H&K0023,Non-Stick Pan,Home & Kitchen,South,2,13655.01,0.1,UPI
+ORD01323,04-05-2024,CUST0238,Swati Patel,C0019,Winter Coat,Clothings,West,3,3061.41,0,Net Banking
+ORD00410,08-09-2024,CUST0263,Deepa Nair,E0003,Tablet,Electronics,Central,3,27586.12,0,Debit Card
+ORD01099,05-Nov-2023,CUST0213,Priya Kumar,S&F0047,Badminton Racket,SPORTS & FITNESS,South,5,2792.64,0.15,UPI
+ORD01239,08-25-2024,CUST0078,Aditya Verma,E0007,Power Bank,Electronics,South,7,9569.93,0.05,Cash on Delivery
+ORD00644,03-02-2024,CUST0012,Anjali Chopra,C0019,Winter Coat,Clothing,East,9,3061.41,0,Net Banking
+ORD00993,09-16-2023,CUST0221,Amit Sharma,C0012,Women's Kurti,clothing,East,8,928.29,0.15,UPI
+ORD00656,27-Mar-2023,CUST0101,Meera Nair,E0002,Laptop,Electronics,West,9,38557.78,0.25,Credit Card
+ORD00559,2023-02-21,CUST0277,,H&K0029,Storage Box,home & kitchen,WEST,3,14413.6,0,Net Banking
+ORD00300,26-Aug-2024,CUST0212,Pooja Das,S&F0049,Running Shoes,Sports & Fitness,North,4,5979.94,0,Net Banking
+ORD01151,2024-12-24,CUST0108,Neha Banerjee,H&K0023,Non-Stick Pan,Home & Kitchen,South,9,13655.01,0.2,Cash on Delivery
+ORD00989,23-Sep-2024,CUST0219,Rekha Pandey,E0002,Laptop,Electronics,North,4,38557.78,0,Credit Card
+ORD01272,2023-10-01,CUST0076,Sunita Das,S&F0047,Badminton Racket,Sports & Fitness,South,2,2792.64,0,Net Banking
+ORD00730,21/05/2024,CUST0137,Aditya Chopra,C0019,Winter Coat,Clothing,East,7,3061.41,0,Net Banking
+ORD00671,15/12/2023,CUST0249,Arjun Singh,H&K0027,Bedsheet Set,Home & Kitchen,Central,3,8658.85,0,Debit Card
+ORD00007,09/07/2024,CUST0001,Deepa Singh,S&F0043,Dumbbell Set,Sports & Fitness,North,8,2970.64,0.2,Credit Card
+ORD01297,25-Sep-2023,CUST0247,Rahul Tiwari,E0003,Tablet,Electronics,Central,7,27586.12,0,Debit Card
+ORD00458,28-Aug-2024,CUST0277,Sanjay Chopra,C0012,Women's Kurti,Clothing,West,10,928.29,0.25,Cash on Delivery
+ORD00506,10-22-2023,CUST0076,Sunita Das,G0056,Almonds 500g,Groceries,south,1,185.12,0.15,Credit Card
+ORD00971,08/05/2023,CUST0273,Suresh Nair,S&F0045,Cricket Bat,Sports & Fitness,East,7,897.56,0,Cash on Delivery
+ORD00121,13/06/2023,CUST0215,Aditya Chopra,C0016,Saree,Clothing,West,6,1391.32,0.15,Debit Card
+ORD00746,08-05-2024,CUST0167,Rohit Rao,S&F0047,Badminton Racket,Sports & Fitness,east,3,2792.64,0.05,Credit Card
+ORD00294,12-06-2023,CUST0028,Karan Gupta,E0007,Power Bank,Electronics,Central,4,9569.93,0.05,Net Banking
+ORD00566,06-12-2023,CUST0125,Rekha Mehta,B0036,Statistics Textbook,Books,East,8,729.59,0.2,Credit Card
+ORD00396,2024-04-01,CUST0246,Anjali Nair,H&K0030,Wall Clock,Home & Kitchen,,6,1758.73,0.1,Net Banking
+ORD00798,08-26-2024,CUST0073,Rekha Banerjee,G0051,Basmati Rice 5kg,Groceries,West,7,237.93,0,UPI
+ORD00921,08/01/2023,CUST0137,Aditya Chopra,S&F0049,Running Shoes,Sports & Fitness, East,10,5979.94,0,Credit Card
+ORD00051,2023-02-22,CUST0217,Rohit Verma,G0056,Almonds 500g,Groceries,South,5,185.12,0.1,UPI
+ORD00545,11-28-2023,CUST0260,Ananya Chopra,B0036,Statistics Textbook,Books,East,1,729.59,0,UPI
+ORD01235,2023-08-09,CUST0170,Sneha Nair,H&K0027,Bedsheet Set,Home & Kitchen,North,9,8658.85,0.05,Credit Card
+ORD00948,2024-10-09,CUST0196,Deepa Sharma,C0018,Sports Shorts,clothing,North,8,2197.64,0.15,Credit Card
+ORD01006,11/01/2023,CUST0030,Divya Iyer,S&F0041,Yoga Mat,Sports & Fitness, East,6,519.87,0.05,UPI
+ORD01084,09-06-2024,CUST0248,Sanjay Singh,B0040,AI Fundamentals,Books,South,9,643.41,0,Debit Card
+ORD00167,19-Dec-2023,CUST0254,Anjali Pillai,E0004,Smartwatch,electronic,Central,7,,0.15,Net Banking
+ORD00659,29-Mar-2024,CUST0213,  Priya Kumar  ,G0052,Toor Dal 1kg, Groceries,South,5,159.04,0,Net Banking
+ORD01278,30-Dec-2023,CUST0048,Neha Nair,B0032,Python Crash Course,Books,Central,10,806.79,0.15,UPI
+ORD00304,2024-09-01,CUST0076,Sunita Das,G0054,Whole Wheat Flour 5kg,Groceries,South,5,191.54,0.15,Credit Card
+ORD00787,01-29-2023,CUST0082,Vijay Kumar,E0002,Laptop,Electronics,Central,9,38557.78,0.1,Debit Card
+ORD00196,02/10/2023,CUST0138,Vivaan Sharma,C0020,Dupatta,Clothing,East,8,3168.41,0,Credit Card
+ORD01047,04-02-2023,CUST0187,Nikhil Patel,H&K0023,Non-Stick Pan,Home & Kitchen,East,2,13655.01,0,Net Banking
+ORD00642,13/04/2024,CUST0034,  Meera Nair  ,C0013,Jeans,Clothing,North,2,4093.48,0,Net Banking
+ORD00040,07-21-2024,CUST0106,,E0005,Earphones,Electronics,North,4,20572.03,0.05,Debit Card
+ORD00963,16/08/2023,CUST0051,,H&K0025,Air Fryer,Home & Kitchen,North,7,8951.32,0,Credit Card
+ORD01154,18/02/2024,CUST0300,Ananya Sharma,B0040,AI Fundamentals,Books,Central,2,643.41,0,Credit Card
+ORD01001,2024-09-13,CUST0200,Gaurav Singh,H&K0026,Dinner Set,Home & Kitchen,West,5,6603.8,0.05,Debit Card
+ORD00511,20/11/2023,CUST0051,Ritika Reddy,G0058,Honey 500g,Groceries,North,8,803.0,0,Debit Card
+ORD00486,15-Jun-2024,CUST0040,Kavya Pandey,C0014,Formal Shirt,Clothing,West,,4755.8,0,Debit Card
+ORD01249,16-Jun-2024,CUST0007,Ravi Banerjee,C0011,Men's T-Shirt,Clothing,CENTRAL,2,3494.96,0,Debit Card
+ORD01215,09-23-2023,CUST0087,Rohit Chopra,C0019,Winter Coat,CLOTHING,West,10,3061.41,0,Debit Card
+ORD00469,14/09/2023,CUST0093,Rahul Nair,C0013,Jeans,Clothing,West,7,4093.48,0,Credit Card
+ORD01173,2023-03-01,CUST0176,Neha Pillai,H&K0028,Curtain Pair,Home & Kitchen,West,4,1185.39,0.05,Credit Card
+ORD01296,10-31-2024,CUST0174,Nikhil Reddy,H&K0025,Air Fryer,Home & Kitchen,Central,3,8951.32,0.2,Debit Card
+ORD00660,07-Nov-2023,CUST0074,Ananya Mehta,C0014,Formal Shirt, clothing ,South,8,4755.8,0.15,Credit Card
+ORD00261,26/05/2023,CUST0252,Anjali Joshi,E0004,Smartwatch,Electronics,North,5,77257.06,0,Credit Card
+ORD00399,06-Jul-2024,CUST0279,Deepa Agarwal,G0058,Honey 500g,Groceries,West,8,803.0,0,UPI
+ORD01431,2024-01-30,CUST0204,Swati Banerjee,E0009,Webcam,Electronics,West,2,39593.85,0.1,Cash on Delivery
+ORD00679,2024-08-06,CUST0124,Priya Rao,B0033,Business Analytics,Books,North,2,427.88,0,Cash on Delivery
+ORD01183,02-23-2023,CUST0221,Amit Sharma,B0035,Machine Learning A-Z,Books,East,5,401.86,0,Cash on Delivery
+ORD00698,02-27-2023,CUST0211,Ravi Nair,H&K0023,Non-Stick Pan,Home & Kitchen,East,4,13655.01,0.05,Debit Card
+ORD01137,2024-04-17,CUST0216,Pooja Das,H&K0027,Bedsheet Set,Home & Kitchen,West,1,8658.85,0,Net Banking
+ORD00575,03/03/2024,CUST0185,Divya Malhotra,G0054,Whole Wheat Flour 5kg, Groceries,South ,3,191.54,0.1,Debit Card
+ORD00976,11-Aug-2023,CUST0292,Sanjay Pandey,H&K0026,Dinner Set,home & kitchen,Central,5,6603.8,0,Net Banking
+ORD01299,10-Apr-2024,CUST0197,Ritika Chopra,S&F0044,Skipping Rope,Sports & Fitness,South,1,8624.15,0.25,Net Banking
+ORD00641,05-06-2023,CUST0257,Vijay Chopra,B0034,SQL Pocket Guide,Books,East,8,235.25,0.1,Net Banking
+ORD00479,2024-04-09,CUST0278,Vijay Mehta,H&K0024,Water Purifier,Home & Kitchen,West,1,4671.09,0.2,Debit Card
+ORD01410,16-Nov-2023,CUST0285,Suresh Chopra,S&F0043,Dumbbell Set,sports,Central,4,2970.64,0,Credit Card
+ORD00669,06-21-2023,CUST0049,Ajay Sharma,B0039,Database Design,Books,North,9,873.84,0.15,UPI
+ORD00429,04-03-2023,CUST0036,Sneha Agarwal,G0059,Olive Oil 500ml,Groceries,West,9,615.29,0.1,Cash on Delivery
+ORD00505,2024-12-02,CUST0120,Pooja Patel,C0013,Jeans,Clothing,North,6,4093.48,0,Credit Card
+ORD00855,04-Jun-2024,CUST0034,Meera Nair,C0011,Men's T-Shirt,Clothing,North,7,3494.96,0.15,Net Banking
+ORD00758,2024-07-01,CUST0055,Gaurav Singh,H&K0028,Curtain Pair,HOME & KITCHEN,East,1,1185.39,0,Net Banking
+ORD00916,03/08/2023,CUST0138,Vivaan Sharma,S&F0048,Cycling Helmet,Sports & Fitness,east,7,7954.23,0.1,Credit Card
+ORD00037,07-Dec-2024,CUST0144,Vivaan Rao,E0003,Tablet,Electronics,Central,6,27586.12,0.05,Net Banking
+ORD00130,12-06-2023,CUST0009,Anjali Das,H&K0024,Water Purifier,Home & Kitchen,West,2,4671.09,0.2,Cash on Delivery
+ORD00970,19/05/2024,CUST0147,Suresh Verma,B0036,Statistics Textbook,Books,East,1,729.59,0.2,Cash on Delivery
+ORD01158,24-Jul-2023,CUST0294,Swati Joshi,B0036,Statistics Textbook,Books,East,4,729.59,0.1,Net Banking
+ORD00757,29/09/2023,CUST0231,Sunita Sharma,B0040,AI Fundamentals, Books,North,6,643.41,0,Debit Card
+ORD00263,03-21-2024,CUST0291,Sneha Agarwal,E0004,Smartwatch,Electronics,East,3,77257.06,0.05,UPI
+ORD01411,13/06/2023,CUST0125,Rekha Mehta,H&K0026,Dinner Set,Home & Kitchen,East,7,6603.8,0.2,Cash on Delivery
+ORD00765,07-Feb-2023,CUST0284,Amit Das,C0019,Winter Coat,Clothing,central,,3061.41,0.2,Net Banking
+ORD00699,2023-11-09,CUST0034,Meera Nair,G0056,Almonds 500g,Groceries, North ,2,,0.15,Debit Card
+ORD00578,01-08-2023,CUST0218,Swati Chopra,B0039,Database Design,Books,West,10,873.84,0.25,Debit Card
+ORD01085,01-24-2023,CUST0016,Suresh Rao,B0035,Machine Learning A-Z,books,central,9,401.86,,Debit Card
+ORD00266,2023-11-12,CUST0107,Vivaan Pandey,H&K0029,Storage Box,Home & Kitchen,West,8,14413.6,0.1,Credit Card
+ORD01227,2024-04-02,CUST0148,Sneha Mehta,H&K0027,Bedsheet Set,Home & Kitchen,North,6,8658.85,0.05,Net Banking
+ORD00250,13-Jan-2023,CUST0090,Mohit Singh,E0008,USB Hub,Electronics,South,3,,0,Debit Card
+ORD01253,05-19-2023,CUST0170,Sneha Nair,G0060,Oats 1kg,Groceries,North,3,833.03,0.25,Credit Card
+ORD00879,2024-11-05,CUST0235,Pooja Joshi,H&K0025,Air Fryer,Home & Kitchen,West,3,8951.32,0,Net Banking
+ORD01267,02-Oct-2024,CUST0130,Gaurav Singh,C0018,Sports Shorts,Clothing,South,1,2197.64,0,Net Banking
+ORD01401,12-12-2023,CUST0264,Mohit Das,G0060,Oats 1kg,Groceries,West,6,833.03,0,UPI
+ORD00637,08-01-2023,CUST0278,Vijay Mehta,B0037,Power BI Guide,Books,WEST,2,314.36,0.15,Credit Card
+ORD01292,2024-04-28,CUST0109,Vivaan Banerjee,G0059,Olive Oil 500ml,Groceries,North,7,615.29,0.25,Debit Card
+ORD00694,24/12/2024,CUST0156,Ajay Verma,G0057,Cashews 250g,Groceries,West,3,106.66,0.25,Net Banking
+ORD00802,2023-08-27,CUST0210,Divya Patel,H&K0025,Air Fryer,Home & Kitchen,East,7,8951.32,0.15,Cash on Delivery
+ORD01294,09-15-2024,CUST0014,Ritika Reddy,C0015,Jacket,Clothing,North,3,608.87,0.05,UPI
+ORD00631,2024-08-16,CUST0168,Rohit Tiwari,H&K0028,Curtain Pair,Home & Kitchen,CENTRAL,4,1185.39,0,Cash on Delivery
+ORD00027,12-27-2023,CUST0118,Kavya Iyer,B0039,Database Design,Books,South,4,873.84,0.05,Cash on Delivery
+ORD01005,27-Mar-2023,CUST0189,Aditya Mehta,H&K0021,Mixer Grinder,Home & Kitchen,East,9,11702.7,0.1,Debit Card
+ORD00853,09-22-2024,CUST0024,Meera Nair,S&F0049,Running Shoes,Sports & Fitness,West,10,5979.94,0.05,Cash on Delivery
+ORD00444,06/04/2024,CUST0206,Rekha Gupta,C0018,Sports Shorts,Clothing,West,3,2197.64,0,Cash on Delivery
+ORD01013,2023-09-12,CUST0023,Aditya Mehta,E0009,Webcam,Electronics,north,2,39593.85,0.1,Debit Card
+ORD01063,06-20-2023,CUST0280,Mohit Sharma,S&F0050,Water Bottle,Sports & Fitness,North,10,8078.28,0.2,Debit Card
+ORD00482,2023-04-20,CUST0017,Kavya Verma,C0013,Jeans,Clothing,West,8,4093.48,0.05,Credit Card
+ORD00290,28-Feb-2024,CUST0086,Nikhil Chopra,G0057,Cashews 250g,GROCERIES,East,8,106.66,0.2,UPI
+ORD00593,04-17-2024,CUST0300,Ananya Sharma,H&K0026,Dinner Set,Home & Kitchen,Central,4,6603.8,0.05,Cash on Delivery
+ORD01245,13-Sep-2023,CUST0251,Nikhil Iyer,B0038,Excel Mastery,Books,West,2,578.94,0,Net Banking
+ORD00977,29/12/2023,CUST0169,Ananya Iyer,C0020,Dupatta,Clothing,CENTRAL,2,3168.41,0,UPI
+ORD01446,2023-07-01,CUST0160,Meera Reddy,H&K0023,Non-Stick Pan,Home & Kitchen,East,7,13655.01,0.1,Net Banking
+ORD00663,03-Jan-2023,CUST0115,Rohit Pandey,E0002,Laptop, Electronics,Central,3,38557.78,0.1,UPI
+ORD00138,05-05-2023,CUST0141,Anjali Chopra,C0019,Winter Coat,Clothing,Central,10,3061.41,0.2,Net Banking
+ORD00218,10-22-2024,CUST0276,Sneha Patel,S&F0045,Cricket Bat,SPORTS & FITNESS,South,3,897.56,0,Net Banking
+ORD00724,2024-02-15,CUST0070,Sneha Das,E0001,Smartphone,ELECTRONICS,South,4,23104.98,0.1,UPI
+ORD00123,28-Dec-2023,CUST0111,Karan Patel,B0038,Excel Mastery,Books,South,1,578.94,0,UPI
+ORD01364,2023-10-14,CUST0250,Aarav Pillai,C0016,Saree,Clothings,Central,10,1391.32,0.2,Credit Card
+ORD00999,01-23-2023,CUST0258,Aditya Banerjee,G0051,Basmati Rice 5kg, Groceries, East,3,237.93,0.1,Debit Card
+ORD00328,11-20-2023,CUST0235,Pooja Joshi,E0010,Monitor,Electronics,West,3,46373.18,0,Net Banking
+ORD00892,2024-02-03,CUST0162,Suresh Banerjee,E0001,Smartphone,Electronics,West,4,23104.98,0.25,Debit Card
+ORD00887,03-28-2024,CUST0273,,C0014,Formal Shirt,Clothing,East,1,4755.8,,Net Banking
+ORD01023,23-Nov-2023,CUST0198,Rahul Banerjee,H&K0023,Non-Stick Pan,Home & Kitchen,West,8,13655.01,0.2,Net Banking
+ORD01483,07-08-2024,CUST0211,Ravi Nair,S&F0046,Football,Sports & Fitness,East,4,2487.55,0.2,Debit Card
+ORD01243,18/08/2023,CUST0056,Swati Banerjee,H&K0029,Storage Box,Home & Kitchen,Central,10,14413.6,0,Net Banking
+ORD00997,05-11-2023,CUST0079,Aditya Verma,E0003,Tablet,Electronics,East,4,27586.12,0.2,Cash on Delivery
+ORD00390,27/02/2024,CUST0177,  Pooja Iyer  ,C0014,Formal Shirt,Clothing,East,9,4755.8,0,Debit Card
+ORD00467,05-20-2024,CUST0078,  Aditya Verma  ,E0001,Smartphone,Electronics,South,4,23104.98,0.15,Net Banking
+ORD00569,04-Sep-2024,CUST0208,Swati Nair,E0005,Earphones,Electronics,central,2,20572.03,0.2,UPI
+ORD01126,04-05-2024,CUST0279,Deepa Agarwal,G0058,Honey 500g,Groceries,West,9,803.0,0,UPI
+ORD00622,22-Oct-2024,CUST0023,Aditya Mehta,E0004,Smartwatch,Electronics,North,6,77257.06,0.1,Debit Card
+ORD00325,12-06-2023,CUST0158,Suresh Pillai,H&K0027,Bedsheet Set,Home & Kitchen,south,6,8658.85,0.1,Cash on Delivery
+ORD00804,25/09/2024,CUST0044,Ritika Verma,C0013,Jeans,Clothing,North,9,4093.48,0,Cash on Delivery
+ORD01019,05/01/2024,CUST0171,Anjali Chopra,E0008,USB Hub,Electronics,North,2,5694.8,0,Cash on Delivery
+ORD00045,2023-04-21,CUST0219,Rekha Pandey,S&F0044,Skipping Rope,Sports & Fitness,north,8,8624.15,0.25,Credit Card
+ORD00406,08/05/2024,CUST0250,Aarav Pillai,G0051,Basmati Rice 5kg,Groceries,Central,10,237.93,0,Cash on Delivery

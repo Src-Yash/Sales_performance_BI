@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales Performance Dashboard | Power BI & Analytics</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#1E3A8A',
+              blue: '#3B82F6',
+              emerald: '#10B981',
+              red: '#EF4444',
+              slate: '#0F172A',
+              lightBg: '#F8FAFC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F8FAFC;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    }
+    .kpi-card {
+      transition: all 0.2s ease-in-out;
+    }
+    .kpi-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: #CBD5E1;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- TOP HEADER -->
+  <header class="bg-gradient-to-r from-blue-950 via-blue-900 to-indigo-900 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-lg bg-blue-500/20 flex items-center justify-center border border-blue-400/30 text-amber-400 text-xl font-bold">
+          <i class="fa-solid fa-chart-column"></i>
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight text-white flex items-center gap-2">
+            Sales Performance Dashboard
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Live BI</span>
+          </h1>
+          <p class="text-xs text-blue-200">End-to-End Analytics: Python • Oracle SQL • Power BI</p>
+        </div>
+      </div>
+
+      <!-- Header Action Controls -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+        <!-- Dashboard Mode Switcher -->
+        <div class="bg-blue-950/80 p-1 rounded-lg border border-blue-700/50 flex text-xs font-medium">
+          <button id="viewNativeBtn" onclick="switchMainView('native')" class="px-3 py-1.5 rounded-md bg-blue-600 text-white shadow-sm flex items-center gap-1.5 transition">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Interactive Web Dashboard</span>
+          </button>
+          <button id="viewPowerBiBtn" onclick="switchMainView('powerbi')" class="px-3 py-1.5 rounded-md text-blue-200 hover:text-white flex items-center gap-1.5 transition">
+            <i class="fa-solid fa-table-columns text-amber-400"></i>
+            <span>Power BI Embed View</span>
+          </button>
+        </div>
+
+        <a href="https://github.com/Src-Yash/Sales_performance_BI" target="_blank" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-semibold flex items-center gap-1.5 transition">
+          <i class="fa-brands fa-github text-sm"></i>
+          <span class="hidden sm:inline">GitHub Repository</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WRAPPER -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 space-y-5">
+
+    <!-- VIEW 1: NATIVE INTERACTIVE BI DASHBOARD -->
+    <div id="nativeDashboardContainer" class="space-y-5">
+
+      <!-- GLOBAL FILTER / SLICER BAR -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-filter text-blue-600"></i>
+            <span class="font-bold text-sm text-slate-800">Global Report Slicers</span>
+            <span id="activeFilterBadge" class="text-xs bg-blue-50 text-blue-700 font-medium px-2 py-0.5 rounded-full border border-blue-200">All 1,500 Orders</span>
+          </div>
+          <button onclick="resetFilters()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 flex items-center gap-1 transition">
+            <i class="fa-solid fa-arrows-rotate"></i>
+            <span>Reset All Filters</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3">
+          <!-- Year Slicer -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Calendar Year</label>
+            <select id="slicerYear" onchange="applyFilters()" class="w-full text-xs bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="ALL">All Years (2023 - 2024)</option>
+              <option value="2023">2023</option>
+              <option value="2024">2024</option>
+            </select>
+          </div>
+
+          <!-- Region Slicer -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Region</label>
+            <select id="slicerRegion" onchange="applyFilters()" class="w-full text-xs bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="ALL">All Regions</option>
+              <option value="Central">Central</option>
+              <option value="East">East</option>
+              <option value="North">North</option>
+              <option value="South">South</option>
+              <option value="West">West</option>
+            </select>
+          </div>
+
+          <!-- Category Slicer -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Product Category</label>
+            <select id="slicerCategory" onchange="applyFilters()" class="w-full text-xs bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="ALL">All Categories</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Groceries">Groceries</option>
+              <option value="Clothing">Clothing</option>
+              <option value="Books">Books</option>
+              <option value="Home & Kitchen">Home & Kitchen</option>
+              <option value="Sports & Fitness">Sports & Fitness</option>
+              <option value="Beauty & Personal Care">Beauty & Personal Care</option>
+            </select>
+          </div>
+
+          <!-- Payment Method Slicer -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Payment Method</label>
+            <select id="slicerPayment" onchange="applyFilters()" class="w-full text-xs bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="ALL">All Methods</option>
+              <option value="UPI">UPI</option>
+              <option value="Credit Card">Credit Card</option>
+              <option value="Cash on Delivery">Cash on Delivery</option>
+              <option value="Net Banking">Net Banking</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 KPI CARDS (Executive Row) -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+        <!-- Net Sales -->
+        <div class="kpi-card bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm border-l-4 border-l-blue-700">
+          <div class="flex items-center justify-between text-slate-500 mb-1">
+            <span class="text-xs font-semibold">Total Net Sales</span>
+            <i class="fa-solid fa-indian-rupee-sign text-blue-600 text-xs"></i>
+          </div>
+          <div id="kpiNetSales" class="text-base sm:text-lg font-bold text-slate-900">₹0.00</div>
+          <p class="text-[11px] text-emerald-600 font-medium flex items-center gap-1 mt-0.5">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <span>YoY: +16.19%</span>
+          </p>
+        </div>
+
+        <!-- Gross Sales -->
+        <div class="kpi-card bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm border-l-4 border-l-slate-600">
+          <div class="flex items-center justify-between text-slate-500 mb-1">
+            <span class="text-xs font-semibold">Gross Sales</span>
+            <i class="fa-solid fa-receipt text-slate-600 text-xs"></i>
+          </div>
+          <div id="kpiGrossSales" class="text-base sm:text-lg font-bold text-slate-900">₹0.00</div>
+          <p class="text-[11px] text-slate-500 font-medium mt-0.5">Before Discounts</p>
+        </div>
+
+        <!-- Total Discount -->
+        <div class="kpi-card bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm border-l-4 border-l-amber-500">
+          <div class="flex items-center justify-between text-slate-500 mb-1">
+            <span class="text-xs font-semibold">Total Discounts</span>
+            <i class="fa-solid fa-tags text-amber-500 text-xs"></i>
+          </div>
+          <div id="kpiDiscount" class="text-base sm:text-lg font-bold text-slate-900">₹0.00</div>
+          <p id="kpiDiscountRate" class="text-[11px] text-amber-600 font-medium mt-0.5">Avg Rate: 10.0%</p>
+        </div>
+
+        <!-- Total Orders -->
+        <div class="kpi-card bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm border-l-4 border-l-indigo-600">
+          <div class="flex items-center justify-between text-slate-500 mb-1">
+            <span class="text-xs font-semibold">Total Orders</span>
+            <i class="fa-solid fa-cart-shopping text-indigo-600 text-xs"></i>
+          </div>
+          <div id="kpiOrders" class="text-base sm:text-lg font-bold text-slate-900">0</div>
+          <p class="text-[11px] text-slate-500 font-medium mt-0.5">Transactions</p>
+        </div>
+
+        <!-- Total Units -->
+        <div class="kpi-card bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm border-l-4 border-l-emerald-600">
+          <div class="flex items-center justify-between text-slate-500 mb-1">
+            <span class="text-xs font-semibold">Units Sold</span>
+            <i class="fa-solid fa-boxes-stacked text-emerald-600 text-xs"></i>
+          </div>
+          <div id="kpiUnits" class="text-base sm:text-lg font-bold text-slate-900">0</div>
+          <p class="text-[11px] text-slate-500 font-medium mt-0.5">Items Delivered</p>
+        </div>
+
+        <!-- Average Order Value -->
+        <div class="kpi-card bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm border-l-4 border-l-purple-600">
+          <div class="flex items-center justify-between text-slate-500 mb-1">
+            <span class="text-xs font-semibold">Avg Order Value</span>
+            <i class="fa-solid fa-scale-balanced text-purple-600 text-xs"></i>
+          </div>
+          <div id="kpiAOV" class="text-base sm:text-lg font-bold text-slate-900">₹0.00</div>
+          <p class="text-[11px] text-slate-500 font-medium mt-0.5">Per Order Net</p>
+        </div>
+      </div>
+
+      <!-- PAGE TAB CONTROLS (3 Report Pages) -->
+      <div class="flex border-b border-slate-200 space-x-1 sm:space-x-4 bg-white rounded-xl px-4 py-2 shadow-sm">
+        <button onclick="switchTab('page1')" id="tabBtn1" class="tab-btn px-3 py-2 text-xs sm:text-sm font-bold text-blue-700 border-b-2 border-blue-700 flex items-center gap-2">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Page 1: Executive Overview</span>
+        </button>
+        <button onclick="switchTab('page2')" id="tabBtn2" class="tab-btn px-3 py-2 text-xs sm:text-sm font-semibold text-slate-500 hover:text-slate-800 border-b-2 border-transparent flex items-center gap-2">
+          <i class="fa-solid fa-box-open"></i>
+          <span>Page 2: Products & Category Deep Dive</span>
+        </button>
+        <button onclick="switchTab('page3')" id="tabBtn3" class="tab-btn px-3 py-2 text-xs sm:text-sm font-semibold text-slate-500 hover:text-slate-800 border-b-2 border-transparent flex items-center gap-2">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>Page 3: Regional & Discount Analysis</span>
+        </button>
+      </div>
+
+      <!-- TAB CONTENT 1: Executive Overview -->
+      <div id="tabContent1" class="tab-content space-y-4">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <!-- Monthly Trend (Span 2) -->
+          <div class="lg:col-span-2 bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-chart-area text-blue-600"></i>
+                Monthly Net Sales Trend (2023 - 2024)
+              </h3>
+              <span class="text-xs font-medium text-slate-500">Values in ₹</span>
+            </div>
+            <div class="relative h-64 sm:h-72">
+              <canvas id="monthlyTrendChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Category Donut -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-chart-pie text-emerald-600"></i>
+                Category Contribution
+              </h3>
+              <span class="text-xs font-medium text-slate-500">Net Sales %</span>
+            </div>
+            <div class="relative h-64 sm:h-72 flex items-center justify-center">
+              <canvas id="categoryDonutChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Regional Sales -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-earth-asia text-indigo-600"></i>
+                Net Sales by Region
+              </h3>
+              <span class="text-xs font-medium text-slate-500">₹ Lakhs</span>
+            </div>
+            <div class="relative h-60">
+              <canvas id="regionalBarChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Top 5 Products -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-trophy text-amber-500"></i>
+                Top 5 Revenue-Driving Products
+              </h3>
+              <span class="text-xs font-medium text-slate-500">Net Revenue (₹)</span>
+            </div>
+            <div class="relative h-60">
+              <canvas id="top5ProductsChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB CONTENT 2: Products & Category Deep Dive -->
+      <div id="tabContent2" class="tab-content hidden space-y-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Top 10 by Revenue -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-ranking-star text-blue-600"></i>
+                Top 10 Products by Net Revenue
+              </h3>
+              <span class="text-xs font-medium text-slate-500">₹ Lakhs</span>
+            </div>
+            <div class="relative h-72">
+              <canvas id="top10RevenueChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Top 10 by Volume -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-cubes-stacked text-emerald-600"></i>
+                Top 10 Products by Volume (Units Sold)
+              </h3>
+              <span class="text-xs font-medium text-slate-500">Units</span>
+            </div>
+            <div class="relative h-72">
+              <canvas id="top10VolumeChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Matrix Data Table -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+            <div>
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-table text-indigo-600"></i>
+                Detailed Product Performance & Transaction Matrix
+              </h3>
+              <p class="text-xs text-slate-500">Searchable and sorted transaction records from cleaned dataset</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="relative">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
+                <input type="text" id="tableSearchInput" oninput="filterTable()" placeholder="Search product, category, customer..." class="text-xs pl-8 pr-3 py-1.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-48 sm:w-64 bg-slate-50">
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto custom-scrollbar border border-slate-200 rounded-lg">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
+                  <th class="py-2.5 px-3">Order ID</th>
+                  <th class="py-2.5 px-3">Date</th>
+                  <th class="py-2.5 px-3">Product Name</th>
+                  <th class="py-2.5 px-3">Category</th>
+                  <th class="py-2.5 px-3">Region</th>
+                  <th class="py-2.5 px-3 text-right">Qty</th>
+                  <th class="py-2.5 px-3 text-right">Unit Price</th>
+                  <th class="py-2.5 px-3 text-right">Disc %</th>
+                  <th class="py-2.5 px-3 text-right">Net Sales (₹)</th>
+                  <th class="py-2.5 px-3">Payment</th>
+                </tr>
+              </thead>
+              <tbody id="transactionTableBody" class="divide-y divide-slate-100 text-slate-600">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Table Pagination -->
+          <div class="flex items-center justify-between mt-3 text-xs text-slate-500">
+            <span id="tablePaginationInfo">Showing 1 to 10 of 1,500 entries</span>
+            <div class="flex items-center space-x-1">
+              <button onclick="changeTablePage(-1)" class="px-2.5 py-1 rounded border border-slate-300 hover:bg-slate-50 text-slate-700 disabled:opacity-40" id="prevPageBtn">Prev</button>
+              <span id="currentPageNum" class="px-2 font-bold text-slate-800">1</span>
+              <button onclick="changeTablePage(1)" class="px-2.5 py-1 rounded border border-slate-300 hover:bg-slate-50 text-slate-700 disabled:opacity-40" id="nextPageBtn">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB CONTENT 3: Regional & Discount Analysis -->
+      <div id="tabContent3" class="tab-content hidden space-y-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Discount Bracket Impact -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-percent text-amber-500"></i>
+                Discount Rate vs Net Sales Realization
+              </h3>
+              <span class="text-xs font-medium text-slate-500">Impact Breakdown</span>
+            </div>
+            <div class="relative h-64">
+              <canvas id="discountImpactChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Payment Method Breakdown -->
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-wallet text-purple-600"></i>
+                Payment Gateway Share
+              </h3>
+              <span class="text-xs font-medium text-slate-500">Revenue Contribution</span>
+            </div>
+            <div class="relative h-64 flex items-center justify-center">
+              <canvas id="paymentDonutChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Regional Performance Summary Card -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4">
+          <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-map text-blue-600"></i>
+            Regional Diagnostic Metrics Matrix
+          </h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
+                  <th class="py-2.5 px-3">Region</th>
+                  <th class="py-2.5 px-3 text-right">Orders</th>
+                  <th class="py-2.5 px-3 text-right">Units Sold</th>
+                  <th class="py-2.5 px-3 text-right">Gross Sales (₹)</th>
+                  <th class="py-2.5 px-3 text-right">Discounts (₹)</th>
+                  <th class="py-2.5 px-3 text-right">Net Revenue (₹)</th>
+                  <th class="py-2.5 px-3 text-right">AOV (₹)</th>
+                  <th class="py-2.5 px-3 text-right">Effective Disc %</th>
+                </tr>
+              </thead>
+              <tbody id="regionalMatrixBody" class="divide-y divide-slate-100 text-slate-600">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- VIEW 2: POWER BI EMBED VIEW -->
+    <div id="powerBiViewContainer" class="hidden space-y-4">
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+          <div>
+            <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+              <i class="fa-solid fa-table-columns text-amber-500"></i>
+              Microsoft Power BI Service Live Embed
+            </h2>
+            <p class="text-xs text-slate-500 mt-0.5">Embed your published Power BI report directly into this project via the public or enterprise web link.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="openPowerBiGuideModal()" class="px-3 py-1.5 rounded-lg bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 text-xs font-semibold flex items-center gap-1.5 transition">
+              <i class="fa-solid fa-circle-question"></i>
+              <span>How to publish & get embed URL</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- URL Input Form -->
+        <div class="mt-4 bg-slate-50 rounded-lg p-3 border border-slate-200 flex flex-col sm:flex-row gap-2">
+          <div class="flex-1">
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Power BI Publish-to-Web URL (or iframe src):</label>
+            <input type="url" id="pbiEmbedUrlInput" placeholder="https://app.powerbi.com/view?r=..." class="w-full text-xs px-3 py-2 border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+          </div>
+          <div class="flex items-end">
+            <button onclick="updatePowerBiIframe()" class="w-full sm:w-auto px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm transition">
+              <i class="fa-solid fa-check"></i>
+              <span>Update Embed</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Power BI Iframe Container -->
+        <div class="mt-4 relative w-full aspect-video min-h-[500px] bg-slate-900 rounded-lg overflow-hidden border border-slate-300 shadow-inner">
+          <iframe id="powerBiFrame" class="w-full h-full border-0" allowFullScreen="true" src=""></iframe>
+          
+          <!-- Fallback placeholder if no iframe loaded yet -->
+          <div id="pbiPlaceholder" class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white">
+            <div class="w-16 h-16 rounded-2xl bg-amber-500/20 border border-amber-400/30 flex items-center justify-center text-amber-400 text-3xl mb-4">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Connect Your Power BI Service Report</h3>
+            <p class="text-xs text-slate-300 max-w-lg mb-4">
+              Follow our guide in <code class="bg-blue-900/60 px-1.5 py-0.5 rounded text-amber-300">powerbi/POWERBI_GUIDE.md</code> to publish your report to Power BI Web (app.powerbi.com), copy the public embed link, and paste it above to display your live report right here!
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              <button onclick="openPowerBiGuideModal()" class="px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-bold shadow transition flex items-center gap-1.5">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Read Publish Guide</span>
+              </button>
+              <button onclick="switchMainView('native')" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-semibold border border-white/20 transition flex items-center gap-1.5">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Switch to Web Dashboard</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT ARTIFACTS & LINKS DRAWER -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4">
+      <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3 flex items-center gap-1.5">
+        <i class="fa-solid fa-folder-tree text-blue-600"></i>
+        <span>Project Assets & Documentation</span>
+      </h3>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+        <a href="data/processed/sales_clean.csv" download class="p-2.5 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 transition flex items-center gap-2 group">
+          <i class="fa-solid fa-file-csv text-emerald-600 text-lg"></i>
+          <div>
+            <div class="font-bold text-slate-800 group-hover:text-blue-700">sales_clean.csv</div>
+            <div class="text-[11px] text-slate-500">1,500 Validated Rows</div>
+          </div>
+        </a>
+
+        <a href="sql/03_analysis_queries.sql" target="_blank" class="p-2.5 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 transition flex items-center gap-2 group">
+          <i class="fa-solid fa-database text-blue-600 text-lg"></i>
+          <div>
+            <div class="font-bold text-slate-800 group-hover:text-blue-700">Oracle SQL Scripts</div>
+            <div class="text-[11px] text-slate-500">20 Business Queries</div>
+          </div>
+        </a>
+
+        <a href="powerbi/DAX_MEASURES.md" target="_blank" class="p-2.5 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 transition flex items-center gap-2 group">
+          <i class="fa-solid fa-calculator text-amber-500 text-lg"></i>
+          <div>
+            <div class="font-bold text-slate-800 group-hover:text-blue-700">DAX Measures</div>
+            <div class="text-[11px] text-slate-500">15 Formulas & Guide</div>
+          </div>
+        </a>
+
+        <a href="reports/BUSINESS_INSIGHTS.md" target="_blank" class="p-2.5 rounded-lg border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 transition flex items-center gap-2 group">
+          <i class="fa-solid fa-lightbulb text-purple-600 text-lg"></i>
+          <div>
+            <div class="font-bold text-slate-800 group-hover:text-blue-700">Executive Insights</div>
+            <div class="text-[11px] text-slate-500">Strategic Takeaways</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-200 mt-auto py-4 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>© 2024-2026 Sales Performance BI Analytics Project • Yash Srivastava</p>
+      <div class="flex items-center space-x-4">
+        <span>Hosted live on <a href="https://github.com/Src-Yash/Sales_performance_BI" class="text-blue-600 font-semibold hover:underline">GitHub Pages</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- POWER BI PUBLISH GUIDE MODAL -->
+  <div id="guideModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 shadow-2xl border border-slate-200 relative max-h-[90vh] overflow-y-auto custom-scrollbar">
+      <button onclick="closePowerBiGuideModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-lg">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-500 flex items-center justify-center text-xl font-bold">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-slate-900">How to Publish Power BI to Web</h3>
+          <p class="text-xs text-slate-500">Step-by-step instructions to embed your .pbix report online</p>
+        </div>
+      </div>
+
+      <div class="space-y-3 text-xs text-slate-700">
+        <div class="p-3 bg-blue-50 rounded-lg border border-blue-200">
+          <span class="font-bold text-blue-900">Step 1: Open in Power BI Desktop</span>
+          <p class="mt-1 text-slate-600">Open Power BI Desktop with your report built using the instructions in <code class="bg-white px-1 py-0.5 rounded">powerbi/POWERBI_GUIDE.md</code>.</p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200">
+          <span class="font-bold text-slate-900">Step 2: Publish to Power BI Service</span>
+          <p class="mt-1 text-slate-600">Click <strong>Home → Publish</strong>. Choose <strong>My Workspace</strong> (or your team workspace) and wait for the upload to complete.</p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200">
+          <span class="font-bold text-slate-900">Step 3: Generate Public Embed Link</span>
+          <p class="mt-1 text-slate-600">Open <a href="https://app.powerbi.com" target="_blank" class="text-blue-600 underline">app.powerbi.com</a>, open your report, then click: <br><strong>File → Embed report → Publish to web (public)</strong>. Click Create embed code & Publish.</p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200">
+          <span class="font-bold text-slate-900">Step 4: Paste Link into this Project</span>
+          <p class="mt-1 text-slate-600">Copy the URL link (e.g. <code class="bg-white px-1 py-0.5 rounded text-blue-600">https://app.powerbi.com/view?r=...</code>), paste it into the <strong>Power BI Embed View</strong> tab input field above, and click <strong>Update Embed</strong>. Your Power BI report will render live!</p>
+        </div>
+      </div>
+
+      <div class="mt-5 flex justify-end">
+        <button onclick="closePowerBiGuideModal()" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white rounded-lg text-xs font-semibold">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT: DATA PROCESSING & VISUALIZATION LOGIC -->
+  <script src="sales_data.js"></script>
+  <script>
+    // State
+    let rawData = window.SALES_DATA || [];
+    let filteredData = [...rawData];
+    let charts = {};
+    let currentTab = 'page1';
+    let tableCurrentPage = 1;
+    const tablePageSize = 10;
+    let tableFilteredData = [];
+
+    // Currency Formatter INR
+    function formatINR(val) {
+      if (val >= 10000000) return '₹' + (val / 10000000).toFixed(2) + ' Cr';
+      if (val >= 100000) return '₹' + (val / 100000).toFixed(2) + ' L';
+      return '₹' + Math.round(val).toLocaleString('en-IN');
+    }
+
+    function formatNumber(val) {
+      return Number(val).toLocaleString('en-IN');
+    }
+
+    // Initialize Dashboard
+    document.addEventListener('DOMContentLoaded', () => {
+      // Check stored Power BI embed url
+      const savedPbiUrl = localStorage.getItem('powerbi_embed_url');
+      if (savedPbiUrl) {
+        document.getElementById('pbiEmbedUrlInput').value = savedPbiUrl;
+        loadPowerBiFrame(savedPbiUrl);
+      }
+
+      applyFilters();
+    });
+
+    // View Switching
+    function switchMainView(view) {
+      const nativeContainer = document.getElementById('nativeDashboardContainer');
+      const pbiContainer = document.getElementById('powerBiViewContainer');
+      const nativeBtn = document.getElementById('viewNativeBtn');
+      const pbiBtn = document.getElementById('viewPowerBiBtn');
+
+      if (view === 'powerbi') {
+        nativeContainer.classList.add('hidden');
+        pbiContainer.classList.remove('hidden');
+        pbiBtn.className = "px-3 py-1.5 rounded-md bg-amber-500 text-slate-950 font-bold shadow-sm flex items-center gap-1.5 transition";
+        nativeBtn.className = "px-3 py-1.5 rounded-md text-blue-200 hover:text-white flex items-center gap-1.5 transition";
+      } else {
+        pbiContainer.classList.add('hidden');
+        nativeContainer.classList.remove('hidden');
+        nativeBtn.className = "px-3 py-1.5 rounded-md bg-blue-600 text-white shadow-sm flex items-center gap-1.5 transition";
+        pbiBtn.className = "px-3 py-1.5 rounded-md text-blue-200 hover:text-white flex items-center gap-1.5 transition";
+      }
+    }
+
+    // Modal controls
+    function openPowerBiGuideModal() {
+      document.getElementById('guideModal').classList.remove('hidden');
+    }
+    function closePowerBiGuideModal() {
+      document.getElementById('guideModal').classList.add('hidden');
+    }
+
+    // Power BI Embed update
+    function updatePowerBiIframe() {
+      const input = document.getElementById('pbiEmbedUrlInput').value.trim();
+      if (!input) {
+        alert('Please enter a valid Power BI Embed or Publish-to-Web URL');
+        return;
+      }
+      localStorage.setItem('powerbi_embed_url', input);
+      loadPowerBiFrame(input);
+    }
+
+    function loadPowerBiFrame(url) {
+      const frame = document.getElementById('powerBiFrame');
+      const placeholder = document.getElementById('pbiPlaceholder');
+      frame.src = url;
+      placeholder.classList.add('hidden');
+    }
+
+    // Tab Switching
+    function switchTab(tabId) {
+      currentTab = tabId;
+      ['page1', 'page2', 'page3'].forEach((t, i) => {
+        const btn = document.getElementById(`tabBtn${i+1}`);
+        const content = document.getElementById(`tabContent${i+1}`);
+        if (t === tabId) {
+          content.classList.remove('hidden');
+          btn.className = "tab-btn px-3 py-2 text-xs sm:text-sm font-bold text-blue-700 border-b-2 border-blue-700 flex items-center gap-2";
+        } else {
+          content.classList.add('hidden');
+          btn.className = "tab-btn px-3 py-2 text-xs sm:text-sm font-semibold text-slate-500 hover:text-slate-800 border-b-2 border-transparent flex items-center gap-2";
+        }
+      });
+      // trigger resize for Chart.js
+      window.dispatchEvent(new Event('resize'));
+    }
+
+    // Filter Logic
+    function applyFilters() {
+      const year = document.getElementById('slicerYear').value;
+      const region = document.getElementById('slicerRegion').value;
+      const category = document.getElementById('slicerCategory').value;
+      const payment = document.getElementById('slicerPayment').value;
+
+      filteredData = rawData.filter(row => {
+        if (year !== 'ALL' && String(row.Year) !== year) return false;
+        if (region !== 'ALL' && row.Region !== region) return false;
+        if (category !== 'ALL' && row.Category !== category) return false;
+        if (payment !== 'ALL' && row.PaymentMethod !== payment) return false;
+        return true;
+      });
+
+      document.getElementById('activeFilterBadge').innerText = `${formatNumber(filteredData.length)} of ${formatNumber(rawData.length)} Orders`;
+
+      updateKPICards();
+      renderAllCharts();
+      filterTable();
+      renderRegionalMatrix();
+    }
+
+    function resetFilters() {
+      document.getElementById('slicerYear').value = 'ALL';
+      document.getElementById('slicerRegion').value = 'ALL';
+      document.getElementById('slicerCategory').value = 'ALL';
+      document.getElementById('slicerPayment').value = 'ALL';
+      applyFilters();
+    }
+
+    // KPI Computation
+    function updateKPICards() {
+      let netSales = 0, grossSales = 0, totalDisc = 0, totalUnits = 0;
+      const orders = filteredData.length;
+
+      filteredData.forEach(r => {
+        netSales += Number(r.NetSales) || 0;
+        grossSales += Number(r.GrossSales) || 0;
+        totalDisc += Number(r.DiscountAmount) || 0;
+        totalUnits += Number(r.Quantity) || 0;
+      });
+
+      const aov = orders > 0 ? (netSales / orders) : 0;
+      const effectiveDiscRate = grossSales > 0 ? ((totalDisc / grossSales) * 100).toFixed(1) : '0.0';
+
+      document.getElementById('kpiNetSales').innerText = formatINR(netSales);
+      document.getElementById('kpiGrossSales').innerText = formatINR(grossSales);
+      document.getElementById('kpiDiscount').innerText = formatINR(totalDisc);
+      document.getElementById('kpiDiscountRate').innerText = `Avg Rate: ${effectiveDiscRate}%`;
+      document.getElementById('kpiOrders').innerText = formatNumber(orders);
+      document.getElementById('kpiUnits').innerText = formatNumber(totalUnits);
+      document.getElementById('kpiAOV').innerText = formatINR(aov);
+    }
+
+    // Render Charts
+    function renderAllCharts() {
+      renderMonthlyTrend();
+      renderCategoryDonut();
+      renderRegionalBar();
+      renderTop5Products();
+      renderTop10Revenue();
+      renderTop10Volume();
+      renderDiscountImpact();
+      renderPaymentDonut();
+    }
+
+    // 1. Monthly Trend
+    function renderMonthlyTrend() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        const ym = `${r.Year}-${String(r.Month).padStart(2, '0')}`;
+        grouped[ym] = (grouped[ym] || 0) + Number(r.NetSales);
+      });
+      const sortedKeys = Object.keys(grouped).sort();
+      const labels = sortedKeys;
+      const data = sortedKeys.map(k => (grouped[k] / 100000).toFixed(2)); // In Lakhs
+
+      if (charts.monthlyTrend) charts.monthlyTrend.destroy();
+      const ctx = document.getElementById('monthlyTrendChart').getContext('2d');
+      const gradient = ctx.createLinearGradient(0, 0, 0, 300);
+      gradient.addColorStop(0, 'rgba(59, 130, 246, 0.4)');
+      gradient.addColorStop(1, 'rgba(59, 130, 246, 0.0)');
+
+      charts.monthlyTrend = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Net Sales (₹ Lakhs)',
+            data,
+            borderColor: '#1E3A8A',
+            borderWidth: 2.5,
+            backgroundColor: gradient,
+            fill: true,
+            tension: 0.3,
+            pointBackgroundColor: '#3B82F6',
+            pointRadius: 3
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => `Net Sales: ₹${ctx.parsed.y} L`
+              }
+            }
+          },
+          scales: {
+            y: {
+              grid: { color: '#F1F5F9' },
+              ticks: { callback: v => `₹${v}L` }
+            },
+            x: { grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // 2. Category Donut
+    function renderCategoryDonut() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        grouped[r.Category] = (grouped[r.Category] || 0) + Number(r.NetSales);
+      });
+      const labels = Object.keys(grouped);
+      const data = labels.map(k => grouped[k]);
+      const palette = ['#1E3A8A', '#3B82F6', '#10B981', '#F59E0B', '#8B5CF6', '#EC4899', '#64748B'];
+
+      if (charts.categoryDonut) charts.categoryDonut.destroy();
+      const ctx = document.getElementById('categoryDonutChart').getContext('2d');
+      charts.categoryDonut = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels,
+          datasets: [{
+            data,
+            backgroundColor: palette,
+            borderWidth: 2,
+            borderColor: '#FFFFFF'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => ` ${ctx.label}: ${formatINR(ctx.parsed)}`
+              }
+            }
+          },
+          cutout: '62%'
+        }
+      });
+    }
+
+    // 3. Regional Bar
+    function renderRegionalBar() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        grouped[r.Region] = (grouped[r.Region] || 0) + Number(r.NetSales);
+      });
+      const labels = Object.keys(grouped).sort();
+      const data = labels.map(k => (grouped[k] / 100000).toFixed(2));
+
+      if (charts.regionalBar) charts.regionalBar.destroy();
+      const ctx = document.getElementById('regionalBarChart').getContext('2d');
+      charts.regionalBar = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Net Sales (₹ Lakhs)',
+            data,
+            backgroundColor: '#3B82F6',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => `Net Sales: ₹${ctx.parsed.y} Lakhs` } }
+          },
+          scales: {
+            y: { grid: { color: '#F1F5F9' }, ticks: { callback: v => `₹${v}L` } },
+            x: { grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // 4. Top 5 Products
+    function renderTop5Products() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        grouped[r.ProductName] = (grouped[r.ProductName] || 0) + Number(r.NetSales);
+      });
+      const sorted = Object.entries(grouped).sort((a,b) => b[1] - a[1]).slice(0, 5);
+      const labels = sorted.map(s => s[0]);
+      const data = sorted.map(s => (s[1] / 100000).toFixed(2));
+
+      if (charts.top5Products) charts.top5Products.destroy();
+      const ctx = document.getElementById('top5ProductsChart').getContext('2d');
+      charts.top5Products = new Chart(ctx, {
+        type: 'bar',
+        indexAxis: 'y',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Revenue (₹ Lakhs)',
+            data,
+            backgroundColor: '#10B981',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => `Revenue: ₹${ctx.parsed.x} Lakhs` } }
+          },
+          scales: {
+            x: { grid: { color: '#F1F5F9' }, ticks: { callback: v => `₹${v}L` } },
+            y: { grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // 5. Top 10 Revenue
+    function renderTop10Revenue() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        grouped[r.ProductName] = (grouped[r.ProductName] || 0) + Number(r.NetSales);
+      });
+      const sorted = Object.entries(grouped).sort((a,b) => b[1] - a[1]).slice(0, 10);
+      const labels = sorted.map(s => s[0]);
+      const data = sorted.map(s => (s[1] / 100000).toFixed(2));
+
+      if (charts.top10Revenue) charts.top10Revenue.destroy();
+      const ctx = document.getElementById('top10RevenueChart').getContext('2d');
+      charts.top10Revenue = new Chart(ctx, {
+        type: 'bar',
+        indexAxis: 'y',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Revenue (₹ Lakhs)',
+            data,
+            backgroundColor: '#1E3A8A',
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => `Revenue: ₹${ctx.parsed.x} Lakhs` } }
+          },
+          scales: {
+            x: { grid: { color: '#F1F5F9' }, ticks: { callback: v => `₹${v}L` } },
+            y: { grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // 6. Top 10 Volume
+    function renderTop10Volume() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        grouped[r.ProductName] = (grouped[r.ProductName] || 0) + Number(r.Quantity);
+      });
+      const sorted = Object.entries(grouped).sort((a,b) => b[1] - a[1]).slice(0, 10);
+      const labels = sorted.map(s => s[0]);
+      const data = sorted.map(s => s[1]);
+
+      if (charts.top10Volume) charts.top10Volume.destroy();
+      const ctx = document.getElementById('top10VolumeChart').getContext('2d');
+      charts.top10Volume = new Chart(ctx, {
+        type: 'bar',
+        indexAxis: 'y',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Units Sold',
+            data,
+            backgroundColor: '#10B981',
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => `Quantity: ${ctx.parsed.x} units` } }
+          },
+          scales: {
+            x: { grid: { color: '#F1F5F9' } },
+            y: { grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // 7. Discount Impact
+    function renderDiscountImpact() {
+      const brackets = { '0% (No Disc)': 0, '5% - 10%': 0, '15% - 20%': 0, '25%+': 0 };
+      filteredData.forEach(r => {
+        const d = Number(r.Discount);
+        if (d === 0) brackets['0% (No Disc)'] += Number(r.NetSales);
+        else if (d <= 0.10) brackets['5% - 10%'] += Number(r.NetSales);
+        else if (d <= 0.20) brackets['15% - 20%'] += Number(r.NetSales);
+        else brackets['25%+'] += Number(r.NetSales);
+      });
+
+      const labels = Object.keys(brackets);
+      const data = labels.map(k => (brackets[k] / 100000).toFixed(2));
+
+      if (charts.discountImpact) charts.discountImpact.destroy();
+      const ctx = document.getElementById('discountImpactChart').getContext('2d');
+      charts.discountImpact = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Net Sales (₹ Lakhs)',
+            data,
+            backgroundColor: ['#10B981', '#3B82F6', '#F59E0B', '#EF4444'],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => `Sales: ₹${ctx.parsed.y} Lakhs` } }
+          },
+          scales: {
+            y: { grid: { color: '#F1F5F9' }, ticks: { callback: v => `₹${v}L` } },
+            x: { grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // 8. Payment Donut
+    function renderPaymentDonut() {
+      const grouped = {};
+      filteredData.forEach(r => {
+        grouped[r.PaymentMethod] = (grouped[r.PaymentMethod] || 0) + Number(r.NetSales);
+      });
+      const labels = Object.keys(grouped);
+      const data = labels.map(k => grouped[k]);
+      const colors = ['#8B5CF6', '#3B82F6', '#10B981', '#F59E0B'];
+
+      if (charts.paymentDonut) charts.paymentDonut.destroy();
+      const ctx = document.getElementById('paymentDonutChart').getContext('2d');
+      charts.paymentDonut = new Chart(ctx, {
+        type: 'pie',
+        data: {
+          labels,
+          datasets: [{
+            data,
+            backgroundColor: colors,
+            borderWidth: 2,
+            borderColor: '#FFFFFF'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } },
+            tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${formatINR(ctx.parsed)}` } }
+          }
+        }
+      });
+    }
+
+    // Regional Matrix Table
+    function renderRegionalMatrix() {
+      const regMap = {};
+      filteredData.forEach(r => {
+        if (!regMap[r.Region]) {
+          regMap[r.Region] = { orders: 0, units: 0, gross: 0, disc: 0, net: 0 };
+        }
+        regMap[r.Region].orders += 1;
+        regMap[r.Region].units += Number(r.Quantity);
+        regMap[r.Region].gross += Number(r.GrossSales);
+        regMap[r.Region].disc += Number(r.DiscountAmount);
+        regMap[r.Region].net += Number(r.NetSales);
+      });
+
+      const tbody = document.getElementById('regionalMatrixBody');
+      tbody.innerHTML = '';
+      Object.keys(regMap).sort().forEach(reg => {
+        const item = regMap[reg];
+        const aov = item.orders > 0 ? (item.net / item.orders) : 0;
+        const discRate = item.gross > 0 ? ((item.disc / item.gross) * 100).toFixed(1) : 0;
+        const tr = document.createElement('tr');
+        tr.className = "hover:bg-slate-50 transition";
+        tr.innerHTML = `
+          <td class="py-2.5 px-3 font-semibold text-slate-800">${reg}</td>
+          <td class="py-2.5 px-3 text-right font-medium">${formatNumber(item.orders)}</td>
+          <td class="py-2.5 px-3 text-right font-medium">${formatNumber(item.units)}</td>
+          <td class="py-2.5 px-3 text-right">${formatINR(item.gross)}</td>
+          <td class="py-2.5 px-3 text-right text-amber-600">${formatINR(item.disc)}</td>
+          <td class="py-2.5 px-3 text-right font-bold text-blue-700">${formatINR(item.net)}</td>
+          <td class="py-2.5 px-3 text-right">${formatINR(aov)}</td>
+          <td class="py-2.5 px-3 text-right font-semibold">${discRate}%</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Table Pagination & Search
+    function filterTable() {
+      const search = (document.getElementById('tableSearchInput')?.value || '').toLowerCase();
+      tableFilteredData = filteredData.filter(r => {
+        if (!search) return true;
+        return (
+          r.OrderID.toLowerCase().includes(search) ||
+          r.ProductName.toLowerCase().includes(search) ||
+          r.Category.toLowerCase().includes(search) ||
+          r.CustomerName.toLowerCase().includes(search) ||
+          r.Region.toLowerCase().includes(search) ||
+          r.PaymentMethod.toLowerCase().includes(search)
+        );
+      });
+      tableCurrentPage = 1;
+      renderTable();
+    }
+
+    function changeTablePage(delta) {
+      const maxPages = Math.ceil(tableFilteredData.length / tablePageSize) || 1;
+      tableCurrentPage = Math.max(1, Math.min(maxPages, tableCurrentPage + delta));
+      renderTable();
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById('transactionTableBody');
+      tbody.innerHTML = '';
+      const total = tableFilteredData.length;
+      const maxPages = Math.ceil(total / tablePageSize) || 1;
+      const start = (tableCurrentPage - 1) * tablePageSize;
+      const end = Math.min(start + tablePageSize, total);
+      const pageSlice = tableFilteredData.slice(start, end);
+
+      pageSlice.forEach(row => {
+        const tr = document.createElement('tr');
+        tr.className = "hover:bg-slate-50 transition";
+        tr.innerHTML = `
+          <td class="py-2 px-3 font-mono font-medium text-blue-700">${row.OrderID}</td>
+          <td class="py-2 px-3 text-slate-500">${row.OrderDate}</td>
+          <td class="py-2 px-3 font-medium text-slate-800">${row.ProductName}</td>
+          <td class="py-2 px-3"><span class="px-2 py-0.5 rounded-full text-[10px] bg-slate-100 text-slate-700 border border-slate-200">${row.Category}</span></td>
+          <td class="py-2 px-3">${row.Region}</td>
+          <td class="py-2 px-3 text-right font-medium">${row.Quantity}</td>
+          <td class="py-2 px-3 text-right">₹${Number(row.UnitPrice).toLocaleString('en-IN', {maximumFractionDigits: 2})}</td>
+          <td class="py-2 px-3 text-right text-amber-600 font-medium">${(Number(row.Discount)*100).toFixed(0)}%</td>
+          <td class="py-2 px-3 text-right font-bold text-slate-900">₹${Number(row.NetSales).toLocaleString('en-IN', {maximumFractionDigits: 2})}</td>
+          <td class="py-2 px-3"><span class="px-2 py-0.5 rounded text-[10px] bg-blue-50 text-blue-700">${row.PaymentMethod}</span></td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById('tablePaginationInfo').innerText = total > 0 ? `Showing ${start + 1} to ${end} of ${formatNumber(total)} entries` : 'No matching records';
+      document.getElementById('currentPageNum').innerText = `${tableCurrentPage} / ${maxPages}`;
+      document.getElementById('prevPageBtn').disabled = (tableCurrentPage <= 1);
+      document.getElementById('nextPageBtn').disabled = (tableCurrentPage >= maxPages);
+    }
+  </script>
+</body>
+</html>
